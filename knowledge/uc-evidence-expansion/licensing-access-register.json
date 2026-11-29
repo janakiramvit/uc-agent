@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-f7b2e7cb04d4",
-  "generatedAt": "2026-11-28T21:39:07Z",
+  "runId": "uc-exp-331ca1ce087e",
+  "generatedAt": "2026-11-29T21:38:22Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -4875,6 +4875,28 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-11-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-343",
+      "title": "Sequentially responsive nanodroplets restore immune-microbial homeostasis in ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.mtbio.2026.103823",
+      "doi": "10.1016/j.mtbio.2026.103823",
+      "pubmedId": "43107129",
+      "statedLicence": "cc by",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-11-29",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",

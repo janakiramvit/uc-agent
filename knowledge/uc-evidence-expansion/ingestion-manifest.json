@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-f7b2e7cb04d4",
-  "generatedAt": "2026-11-28T21:39:07Z",
+  "runId": "uc-exp-331ca1ce087e",
+  "generatedAt": "2026-11-29T21:38:22Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -1554,6 +1554,13 @@
       "pubmedId": "43102811",
       "doi": "10.1007/s40266-026-01346-1",
       "canonicalUrl": "https://doi.org/10.1007/s40266-026-01346-1",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-343",
+      "pubmedId": "43107129",
+      "doi": "10.1016/j.mtbio.2026.103823",
+      "canonicalUrl": "https://doi.org/10.1016/j.mtbio.2026.103823",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],
