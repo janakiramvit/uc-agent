@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-331ca1ce087e",
-  "generatedAt": "2026-11-29T21:38:22Z",
+  "runId": "uc-exp-ca8f427dba3c",
+  "generatedAt": "2026-12-01T04:33:50Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -4897,6 +4897,292 @@
       "redistributionPermitted": "permitted_open_licence",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-11-29",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-345",
+      "title": "A Phase III, Multicenter, Double-Blind Placebo-Controlled Study to Assess the Efficacy and Safety of Subcutaneous Induction Therapy With Afimkibart in Patients With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07846683",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-346",
+      "title": "A Prediction Model for Week-4 Non-response to 5-ASA in Moderate Ulcerative Colitis: A Multicenter Prospective Study",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07964424",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-347",
+      "title": "CP101 for the Treatment of Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT05852574",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-348",
+      "title": "Differential Segmental Healing in Patients with Inflammatory Bowel Disease",
+      "canonicalUrl": "https://doi.org/10.4103/aam.aam_639_26",
+      "doi": "10.4103/aam.aam_639_26",
+      "pubmedId": "43107624",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-349",
+      "title": "Gut Environmental Factors Associated with Clinical Outcomes after Fecal Microbiota Transplantation in Patients with Ulcerative Colitis",
+      "canonicalUrl": "https://doi.org/10.3349/ymj.2026.1301",
+      "doi": "10.3349/ymj.2026.1301",
+      "pubmedId": "43109530",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-350",
+      "title": "Uncovering the Bioactive Constituents of Gegen-Qinlian Decoction and Its Modified Formula for Alleviating Ulcerative Colitis Through an Integrated Strategy Combining UHPLC-QTOF-MS/MS-based Metabolic Profiling, Network Pharmacology, and In Vitro Functional Validation",
+      "canonicalUrl": "https://doi.org/10.1002/jssc.70594",
+      "doi": "10.1002/jssc.70594",
+      "pubmedId": "43108492",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-351",
+      "title": "Low-dose tacrolimus suppositories with protocolized therapeutic drug monitoring for refractory localized ulcerative colitis: A retrospective cohort study",
+      "canonicalUrl": "https://doi.org/10.1097/MD.0000000000051692",
+      "doi": "10.1097/MD.0000000000051692",
+      "pubmedId": "43112071",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-352",
+      "title": "Bromelain supplementation in ulcerative colitis with and without primary sclerosing cholangitis management: a randomized, placebo-controlled, clinical trial",
+      "canonicalUrl": "https://doi.org/10.1007/s00394-026-04168-4",
+      "doi": "10.1007/s00394-026-04168-4",
+      "pubmedId": "43111620",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-353",
+      "title": "Intestinal ultrasound assessment in pediatric ulcerative colitis: Bowel wall thickness and submucosal index as markers of disease activity",
+      "canonicalUrl": "https://doi.org/10.1002/jpn3.70700",
+      "doi": "10.1002/jpn3.70700",
+      "pubmedId": "43109304",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-354",
+      "title": "Structural analysis of Pogostemon cablin polysaccharide PCPB-1 and its alleviation of DSS-induced ulcerative colitis by ameliorating bile acid metabolism and regulating macrophage polarization",
+      "canonicalUrl": "https://doi.org/10.1016/j.ijbiomac.2026.155463",
+      "doi": "10.1016/j.ijbiomac.2026.155463",
+      "pubmedId": "43110291",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-355",
+      "title": "Therapeutic Effects and Mechanistic Insights of Salvia miltiorrhiza-Derived Interventions in Experimental Ulcerative Colitis: A Systematic Review and Meta-Analysis of Animal Studies",
+      "canonicalUrl": "https://doi.org/10.1016/j.jep.2026.122711",
+      "doi": "10.1016/j.jep.2026.122711",
+      "pubmedId": "43110069",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-356",
+      "title": "Agreement of Step Counting Between a Fitness Tracker and a Medical Device in Patients With Ulcerative Colitis: Prospective Observational Study",
+      "canonicalUrl": "https://doi.org/10.2196/106910",
+      "doi": "10.2196/106910",
+      "pubmedId": "43108548",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-357",
+      "title": "Targeting phosphodiesterase 4 in inflammatory bowel disease: from inflammation to fibrosis",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag163",
+      "doi": "10.1093/ecco-jcc/jjag163",
+      "pubmedId": "43111855",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-01",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
