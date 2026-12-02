@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-ca8f427dba3c",
-  "generatedAt": "2026-12-01T04:33:50Z",
+  "runId": "uc-exp-85d02b7e9648",
+  "generatedAt": "2026-12-02T12:23:03Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -5183,6 +5183,468 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-359",
+      "title": "Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial",
+      "canonicalUrl": "https://doi.org/10.1016/S0140-6736(26)02036-2",
+      "doi": "10.1016/S0140-6736(26)02036-2",
+      "pubmedId": "43112882",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-360",
+      "title": "Development and External Validation of a Machine Learning Model for Pre-Endoscopic Prediction of Montreal Disease Extent (E1/E2/E3) in Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07721987",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-361",
+      "title": "CNTO1959ISD3001: A Phase 3, Multicenter, Open-label, Basket, Long-term Extension Study to Evaluate the Safety of Guselkumab in Pediatric Participants With Crohn's Disease, Ulcerative Colitis, or Juvenile Psoriatic Arthritis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06663332",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-362",
+      "title": "Formula-to-Syndrome Effect and Pharmacomicrobiomics Mechanism of Colon Delivery of Baitouweng Decoction for Treating Large Intestine Damp-heat Syndrome of Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06421818",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-363",
+      "title": "78934804UCO3001: A Phase 3 Randomized, Double-blind, and Active Controlled, Multicenter Study to Evaluate the Efficacy and Safety of JNJ-78934804 in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07577856",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-364",
+      "title": "Prospective Study of the Natural History, Immunological and Genetic Characteristics of Preclinical Inflammatory Bowel Disease",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT05698745",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-365",
+      "title": "Real-world Observational Study of Guselkumab Persistence in Patients With Crohn's Disease and Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07746765",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-366",
+      "title": "A Novel Simplified Endoscopic Score aiMed at Evaluating Ulcerative cOlitis Activity Through TXI, RDI and NBI Vascular Assessment and at prEdicting Clinical Outcome and Its Applicability in an arTificial Intelligence System: the MONET Study",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06709209",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-367",
+      "title": "[Curcumin promotes intestinal barrier repair in mice with ulcerative colitis by regulating gut microbiota and tryptophan metabolism]",
+      "canonicalUrl": "https://doi.org/10.12122/j.issn.1673-4254.2026.11.16",
+      "doi": "10.12122/j.issn.1673-4254.2026.11.16",
+      "pubmedId": "43113286",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-368",
+      "title": "GPR91 activates Src-HIF-1α signaling to promote glycolytic metabolism of macrophages in mice with ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.intimp.2026.117740",
+      "doi": "10.1016/j.intimp.2026.117740",
+      "pubmedId": "43118511",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-369",
+      "title": "MR1-dependent activation of non-MAIT T cells in ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1172/jci.insight.200665",
+      "doi": "10.1172/jci.insight.200665",
+      "pubmedId": "43117780",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-370",
+      "title": "Epidemiology of Inflammatory Bowel Disease in Slovenia: An Update From Ur-Care Registry",
+      "canonicalUrl": "https://doi.org/10.2478/sjph-2026-0026",
+      "doi": "10.2478/sjph-2026-0026",
+      "pubmedId": "43116356",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-371",
+      "title": "Pre-Treatment Histopathological Features Are Associated with Ustekinumab Efficacy in Ulcerative Colitis: A Retrospective Pilot Study",
+      "canonicalUrl": "https://doi.org/10.1159/ddi/acnag003",
+      "doi": "10.1159/ddi/acnag003",
+      "pubmedId": "43117763",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-372",
+      "title": "Stage-specific IgA/IgG plasma cell patterns in ulcerative colitis rectal mucosa: An exploratory pilot study",
+      "canonicalUrl": "https://doi.org/10.1186/s12876-026-05332-0",
+      "doi": "10.1186/s12876-026-05332-0",
+      "pubmedId": "43114178",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-373",
+      "title": "Prevalence and Impact of Malnutrition on Outcomes in Inflammatory Bowel Disease: Insights From a Global Cohort Study",
+      "canonicalUrl": "https://doi.org/10.1097/MCG.0000000000002480",
+      "doi": "10.1097/MCG.0000000000002480",
+      "pubmedId": "43120659",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-374",
+      "title": "Pythium insidiosum ulcerative colitis in a cat",
+      "canonicalUrl": "https://doi.org/10.1007/s11259-026-11656-9",
+      "doi": "10.1007/s11259-026-11656-9",
+      "pubmedId": "43120132",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-375",
+      "title": "Non-invasive monitoring in inflammatory bowel disease",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag158",
+      "doi": "10.1093/ecco-jcc/jjag158",
+      "pubmedId": "43121093",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-376",
+      "title": "Molecular and risk stratification in inflammatory bowel diseases: from biomarkers to precision medicine",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag164",
+      "doi": "10.1093/ecco-jcc/jjag164",
+      "pubmedId": "43121091",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-377",
+      "title": "Advanced combination treatment and selected emerging therapeutic strategies in inflammatory bowel disease",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag170",
+      "doi": "10.1093/ecco-jcc/jjag170",
+      "pubmedId": "43121089",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-378",
+      "title": "Target-driven management in inflammatory bowel disease: how deep should disease control go?",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag178",
+      "doi": "10.1093/ecco-jcc/jjag178",
+      "pubmedId": "43121086",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-379",
+      "title": "Building evidence on the association between hair micronutrient concentrations and disease activity in ulcerative colitis through hair trace element profiling: an exploratory analysis",
+      "canonicalUrl": "https://doi.org/10.3389/fnut.2026.1956694",
+      "doi": "10.3389/fnut.2026.1956694",
+      "pubmedId": "43121350",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-02",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
