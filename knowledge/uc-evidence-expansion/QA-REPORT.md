@@ -1,6 +1,6 @@
 # UC Evidence-Discovery — QA Report
 
-**Run ID:** `uc-exp-85d02b7e9648` · **Generated:** 2026-12-02T12:23:04Z
+**Run ID:** `uc-exp-9235afb46294` · **Generated:** 2026-12-03T16:25:48Z
 
 > Automated QA only. Automated QA does NOT constitute clinical approval.
 
@@ -8,7 +8,7 @@
 
 | # | Check | Result | Detail |
 |---|---|---|---|
-| QA-01 | Every candidate claim references a known source | **PASS** | 193 claims / 256 sources |
+| QA-01 | Every candidate claim references a known source | **PASS** | 198 claims / 272 sources |
 | QA-02 | Every claim has a non-empty exact excerpt and locator | **PASS** | checked |
 | QA-03 | Every claim is marked mechanically extracted / abstract_only | **FAIL** | checked |
 | QA-04 | DOI (when present) is well-formed; every source has an identifier | **PASS** | checked |
@@ -23,7 +23,7 @@
 | QA-13 | No secret / token / connection-string pattern in outputs | **PASS** | regex scan |
 | QA-14 | targetIndex is NONE (no promotion) | **PASS** | checked |
 | QA-15 | No Reddit URL / handle in any output | **PASS** | regex scan |
-| QA-16 | No candidate claim is attached to a trial registry source (trials are never treatment-effect claims) | **PASS** | 77 trial source(s) |
+| QA-16 | No candidate claim is attached to a trial registry source (trials are never treatment-effect claims) | **PASS** | 84 trial source(s) |
 | QA-17 | Every source's evidenceType (when present) is one of the four separate evidence types | **PASS** | checked |
 | QA-18 | No PDF link or downloaded-file field is stored on any source | **PASS** | checked |
 | QA-19 | Every extracted claim is flagged as requiring full-text verification | **PASS** | checked |
