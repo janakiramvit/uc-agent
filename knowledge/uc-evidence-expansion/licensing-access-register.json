@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-9235afb46294",
-  "generatedAt": "2026-12-03T16:25:47Z",
+  "runId": "uc-exp-501e971cc436",
+  "generatedAt": "2026-12-04T21:55:17Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -5997,6 +5997,490 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-03",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-398",
+      "title": "Validation of Endoscopic Scoring Systems in Inflammatory Bowel Disease: A Prospective Cohort Study",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07975162",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-399",
+      "title": "Development of Novel Fecal Microbial Biomarkers for Inflammatory Bowel Disease",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT05598489",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-400",
+      "title": "A Phase 2, Multicenter, Randomized, Double-Blind, Active-Controlled Study of LY4268989 (MORF-057) Co-Administered With Mirikizumab in Adults With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07186101",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-401",
+      "title": "A Phase III Randomized Double-Blind Multi-Center Treat-Through Study to Evaluate the Pharmacokinetics, Safety and Efficacy of Induction and Maintenance Therapy With Afimkibart (RO7790121) in Children Aged 2 - 17 Years With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07158242",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-402",
+      "title": "Clinical Study to Evaluate Safety and Efficacy of Rupatadine as Adjunct Therapy in Patients With Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07975864",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-403",
+      "title": "Prospective Observational Study Of Upadacitinib in Ulcerative Colitis in China",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06838845",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-404",
+      "title": "A Phase 2 Platform Basket Study Evaluating Advanced Therapies in Subjects With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07697456",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-405",
+      "title": "A PHASE 2 OPEN-LABEL, SINGLE ARM STUDY TO EVALUATE THE EFFICACY, PHARMACOKINETICS, AND SAFETY OF ETRASIMOD IN PEDIATRIC PARTICIPANTS WITH MODERATELY TO SEVERELY ACTIVE ULCERATIVE COLITIS",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07470879",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-406",
+      "title": "Infliximab versus vedolizumab after failure of a first anti-TNF agent for moderate-to-severe ulcerative colitis (EFFICACI): a multicentre, double-blind, randomised controlled trial",
+      "canonicalUrl": "https://doi.org/10.1016/S2468-1253(26)00277-3",
+      "doi": "10.1016/S2468-1253(26)00277-3",
+      "pubmedId": "43132088",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-407",
+      "title": "TRIOCOL - The study of health-related quality of life, function and satisfaction in patients with ulcerative colitis choosing continued advanced medical therapy or colectomy after failing previous advanced medical therapies: Study protocol",
+      "canonicalUrl": "https://doi.org/10.1371/journal.pone.0363900",
+      "doi": "10.1371/journal.pone.0363900",
+      "pubmedId": "43131208",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-408",
+      "title": "Magnetically Anchored, Enzyme- and NIR-Responsive 3D-Printed Oral Platform for Colon-Retentive Therapy of Ulcerative Colitis",
+      "canonicalUrl": "https://doi.org/10.1002/advs.79083",
+      "doi": "10.1002/advs.79083",
+      "pubmedId": "43130673",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-409",
+      "title": "Exploring the relevance of the matrix metalloproteinase family in ulcerative colitis patients",
+      "canonicalUrl": "https://doi.org/10.1093/pcmedi/pbag034",
+      "doi": "10.1093/pcmedi/pbag034",
+      "pubmedId": "43128993",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-410",
+      "title": "Clinical Efficacy, Treatment Persistence, and the Role of Clinical Decision Support Tools in Vedolizumab and Ustekinumab for Inflammatory Bowel Disease",
+      "canonicalUrl": "https://doi.org/10.1002/jgh3.70514",
+      "doi": "10.1002/jgh3.70514",
+      "pubmedId": "43128630",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-411",
+      "title": "Real-world vedolizumab trough levels sustain long-term residual regulatory T cell homing in a tertiary center cohort",
+      "canonicalUrl": "https://doi.org/10.1177/17562848261510915",
+      "doi": "10.1177/17562848261510915",
+      "pubmedId": "43129256",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-412",
+      "title": "Trained myeloid immunity and neutrophil effector programs in periodontitis and ulcerative colitis: a proposed connection",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.2012921",
+      "doi": "10.3389/fimmu.2026.2012921",
+      "pubmedId": "43129402",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-413",
+      "title": "Neutrophil percentage to albumin ratio and fecal calprotectin for distinguishing established inflammatory bowel disease from healthy controls",
+      "canonicalUrl": "https://doi.org/10.3389/fmed.2026.1933932",
+      "doi": "10.3389/fmed.2026.1933932",
+      "pubmedId": "43129393",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-414",
+      "title": "Successful Long-Term Vancomycin Therapy in an Adult With Primary Sclerosing Cholangitis",
+      "canonicalUrl": "https://doi.org/10.7759/cureus.119009",
+      "doi": "10.7759/cureus.119009",
+      "pubmedId": "43129817",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-415",
+      "title": "Anti-tumour necrosis factor treatment durability in paediatric and adult patients with inflammatory bowel disease",
+      "canonicalUrl": "https://doi.org/10.1002/jpn3.70715",
+      "doi": "10.1002/jpn3.70715",
+      "pubmedId": "43133925",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-416",
+      "title": "Regulome-guided drug repurposing identifies a losartan-tacrolimus combination for ulcerative colitis: from in silico ceRNA networks to exploratory in vivo outcomes",
+      "canonicalUrl": "https://doi.org/10.3389/fphar.2026.1918387",
+      "doi": "10.3389/fphar.2026.1918387",
+      "pubmedId": "43135057",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-417",
+      "title": "Concomitant CMV colitis in patients with moderate to severe ulcerative colitis admitted to a tertiary hospital in Iran: a retrospective study of frequency, risk factors, and subsequent clinical outcome",
+      "canonicalUrl": "https://doi.org/10.1186/s12876-026-05257-8",
+      "doi": "10.1186/s12876-026-05257-8",
+      "pubmedId": "43133247",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-418",
+      "title": "Circulating sex hormone-related biomarkers and risk of inflammatory bowel disease: a prospective cohort study in the UK Biobank",
+      "canonicalUrl": "https://doi.org/10.1186/s12876-026-05314-2",
+      "doi": "10.1186/s12876-026-05314-2",
+      "pubmedId": "43133195",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-419",
+      "title": "Goblet cell heterogeneity and plasticity in ulcerative colitis: implications for mucus barrier reconstitution",
+      "canonicalUrl": "https://doi.org/10.1186/s13578-026-01634-8",
+      "doi": "10.1186/s13578-026-01634-8",
+      "pubmedId": "43133577",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-04",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
