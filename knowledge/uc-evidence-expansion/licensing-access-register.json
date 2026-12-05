@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-501e971cc436",
-  "generatedAt": "2026-12-04T21:55:17Z",
+  "runId": "uc-exp-b484ed1f5035",
+  "generatedAt": "2026-12-05T21:48:41Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -6481,6 +6481,116 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-04",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-421",
+      "title": "Mitochondrial energy metabolism-related transcriptional states are associated with mucosal inflammation and immune features in Ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1371/journal.pone.0364116",
+      "doi": "10.1371/journal.pone.0364116",
+      "pubmedId": "43138334",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-05",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-422",
+      "title": "Real-world achievement of deep remission and barriers to its attainment in inflammatory bowel disease: A single-center prospective cohort study",
+      "canonicalUrl": "https://doi.org/10.1007/s12664-026-02095-0",
+      "doi": "10.1007/s12664-026-02095-0",
+      "pubmedId": "43140028",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-05",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-423",
+      "title": "Hainan Rauvolfia Pectic Polysaccharide-Loaded Hydrogel Alleviates Experimental Ulcerative Colitis in Mice",
+      "canonicalUrl": "https://doi.org/10.1016/j.biocel.2026.107086",
+      "doi": "10.1016/j.biocel.2026.107086",
+      "pubmedId": "43139203",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-05",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-424",
+      "title": "The epidemiology burden and management of inflammatory bowel diseases: a decade of insights from the epi-IIRN nationwide cohort",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag202",
+      "doi": "10.1093/ecco-jcc/jjag202",
+      "pubmedId": "43138783",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-05",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-425",
+      "title": "Efficacy and safety of subcutaneous guselkumab induction and maintenance therapy through 1 year in moderately to severely active ulcerative colitis: phase 3 ASTRO study results",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag191",
+      "doi": "10.1093/ecco-jcc/jjag191",
+      "pubmedId": "43138782",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-05",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",

@@ -1,7 +1,7 @@
 # UC Evidence-Discovery — Daily Run Report
 
-**Run ID:** `uc-exp-501e971cc436` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/47432637259 · **Date:** 2026-12-04
-**Run status:** `completed`
+**Run ID:** `uc-exp-b484ed1f5035` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/47573041023 · **Date:** 2026-12-05
+**Run status:** `partial`
 
 > Automated discovery + staging only. Nothing here is clinically approved. All new records are
 > `pending_clinical_review`. No application code, deployment, Vercel config, Supabase table, or
@@ -11,21 +11,21 @@
 
 | Limit | Ceiling | This run |
 |---|---|---|
-| Internal research | 450s soft / 540s finalize | 221.3s |
-| Discovery queries | 40 | 15 |
-| Records screened | 200 | 77 |
-| New sources accepted | 40 | 22 |
-| Candidate excerpts | 100 | 23 |
+| Internal research | 450s soft / 540s finalize | 140.6s |
+| Discovery queries | 40 | 16 |
+| Records screened | 200 | 409 |
+| New sources accepted | 40 | 5 |
+| Candidate excerpts | 100 | 7 |
 | PDFs archived | 0 (policy) | 0 |
 
 ## Dispositions
 
 | Disposition | Count |
 |---|---|
-| accepted | 22 |
-| deferred | 3 |
-| duplicate | 33 |
-| rejected | 19 |
+| accepted | 5 |
+| deferred | 62 |
+| duplicate | 257 |
+| rejected | 85 |
 
 ## QA
 
@@ -36,12 +36,12 @@
 
 ```json
 {
-  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-420/CLM-430 onward.",
+  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-426/CLM-438 onward.",
   "topicId": "T-UCX-03",
   "searchId": null,
   "cursor": 0,
-  "firstNewSourceId": "SRC-420",
-  "firstNewClaimId": "CLM-430",
+  "firstNewSourceId": "SRC-426",
+  "firstNewClaimId": "CLM-438",
   "doNot": [
     "approve any source or claim",
     "download a PDF whose redistribution licence is not established",

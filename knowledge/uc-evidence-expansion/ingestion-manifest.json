@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-501e971cc436",
-  "generatedAt": "2026-12-04T21:55:17Z",
+  "runId": "uc-exp-b484ed1f5035",
+  "generatedAt": "2026-12-05T21:48:41Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -2065,6 +2065,41 @@
       "pubmedId": "43133577",
       "doi": "10.1186/s13578-026-01634-8",
       "canonicalUrl": "https://doi.org/10.1186/s13578-026-01634-8",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-421",
+      "pubmedId": "43138334",
+      "doi": "10.1371/journal.pone.0364116",
+      "canonicalUrl": "https://doi.org/10.1371/journal.pone.0364116",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-422",
+      "pubmedId": "43140028",
+      "doi": "10.1007/s12664-026-02095-0",
+      "canonicalUrl": "https://doi.org/10.1007/s12664-026-02095-0",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-423",
+      "pubmedId": "43139203",
+      "doi": "10.1016/j.biocel.2026.107086",
+      "canonicalUrl": "https://doi.org/10.1016/j.biocel.2026.107086",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-424",
+      "pubmedId": "43138783",
+      "doi": "10.1093/ecco-jcc/jjag202",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag202",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-425",
+      "pubmedId": "43138782",
+      "doi": "10.1093/ecco-jcc/jjag191",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag191",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],
