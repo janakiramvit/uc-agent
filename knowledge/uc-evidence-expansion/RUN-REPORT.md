@@ -1,6 +1,6 @@
 # UC Evidence-Discovery — Daily Run Report
 
-**Run ID:** `uc-exp-b484ed1f5035` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/47573041023 · **Date:** 2026-12-05
+**Run ID:** `uc-exp-d624fc0047d0` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/47705214077 · **Date:** 2026-12-06
 **Run status:** `partial`
 
 > Automated discovery + staging only. Nothing here is clinically approved. All new records are
@@ -11,9 +11,9 @@
 
 | Limit | Ceiling | This run |
 |---|---|---|
-| Internal research | 450s soft / 540s finalize | 140.6s |
+| Internal research | 450s soft / 540s finalize | 172.2s |
 | Discovery queries | 40 | 16 |
-| Records screened | 200 | 409 |
+| Records screened | 200 | 239 |
 | New sources accepted | 40 | 5 |
 | Candidate excerpts | 100 | 7 |
 | PDFs archived | 0 (policy) | 0 |
@@ -23,9 +23,9 @@
 | Disposition | Count |
 |---|---|
 | accepted | 5 |
-| deferred | 62 |
-| duplicate | 257 |
-| rejected | 85 |
+| deferred | 29 |
+| duplicate | 180 |
+| rejected | 25 |
 
 ## QA
 
@@ -36,12 +36,12 @@
 
 ```json
 {
-  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-426/CLM-438 onward.",
+  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-432/CLM-446 onward.",
   "topicId": "T-UCX-03",
   "searchId": null,
   "cursor": 0,
-  "firstNewSourceId": "SRC-426",
-  "firstNewClaimId": "CLM-438",
+  "firstNewSourceId": "SRC-432",
+  "firstNewClaimId": "CLM-446",
   "doNot": [
     "approve any source or claim",
     "download a PDF whose redistribution licence is not established",

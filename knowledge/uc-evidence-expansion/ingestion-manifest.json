@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-b484ed1f5035",
-  "generatedAt": "2026-12-05T21:48:41Z",
+  "runId": "uc-exp-d624fc0047d0",
+  "generatedAt": "2026-12-06T21:42:14Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -2100,6 +2100,41 @@
       "pubmedId": "43138782",
       "doi": "10.1093/ecco-jcc/jjag191",
       "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag191",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-427",
+      "pubmedId": "43144399",
+      "doi": "10.14740/jocmr6723",
+      "canonicalUrl": "https://doi.org/10.14740/jocmr6723",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-428",
+      "pubmedId": "43144403",
+      "doi": "10.7759/cureus.119190",
+      "canonicalUrl": "https://doi.org/10.7759/cureus.119190",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-429",
+      "pubmedId": "43141896",
+      "doi": "10.1177/17562848261492841",
+      "canonicalUrl": "https://doi.org/10.1177/17562848261492841",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-430",
+      "pubmedId": "43140535",
+      "doi": "10.3389/fgstr.2026.1934357",
+      "canonicalUrl": "https://doi.org/10.3389/fgstr.2026.1934357",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-431",
+      "pubmedId": "43143152",
+      "doi": "10.1016/j.jconrel.2026.115615",
+      "canonicalUrl": "https://doi.org/10.1016/j.jconrel.2026.115615",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],

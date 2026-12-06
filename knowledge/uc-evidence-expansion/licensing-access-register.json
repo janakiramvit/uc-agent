@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-b484ed1f5035",
-  "generatedAt": "2026-12-05T21:48:41Z",
+  "runId": "uc-exp-d624fc0047d0",
+  "generatedAt": "2026-12-06T21:42:14Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -6591,6 +6591,116 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-05",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-427",
+      "title": "Helicobacter pylori Infection, Inflammatory Markers, and Extra-Intestinal Manifestations in Inflammatory Bowel Disease: A Cross-Sectional Multivariable Analysis",
+      "canonicalUrl": "https://doi.org/10.14740/jocmr6723",
+      "doi": "10.14740/jocmr6723",
+      "pubmedId": "43144399",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-06",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-428",
+      "title": "Presumed Bergeyella zoohelcum Bacteremia of Uncertain Source in a Patient With Cirrhosis and Concurrent Lower-Extremity Cellulitis",
+      "canonicalUrl": "https://doi.org/10.7759/cureus.119190",
+      "doi": "10.7759/cureus.119190",
+      "pubmedId": "43144403",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-06",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-429",
+      "title": "Real-world comparison of second-line infliximab and jak inhibitors for ulcerative colitis after first-line vedolizumab: A comparative multicenter study",
+      "canonicalUrl": "https://doi.org/10.1177/17562848261492841",
+      "doi": "10.1177/17562848261492841",
+      "pubmedId": "43141896",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-06",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-430",
+      "title": "Epithelial Myosin 5b is downregulated in ulcerative colitis and colorectal cancer",
+      "canonicalUrl": "https://doi.org/10.3389/fgstr.2026.1934357",
+      "doi": "10.3389/fgstr.2026.1934357",
+      "pubmedId": "43140535",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-06",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-431",
+      "title": "Dual-targeting engineered probiotic-mesalazine conjugates for sustained, ROS-responsive, integrated therapy of ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.jconrel.2026.115615",
+      "doi": "10.1016/j.jconrel.2026.115615",
+      "pubmedId": "43143152",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-06",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
