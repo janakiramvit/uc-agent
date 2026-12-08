@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-d624fc0047d0",
-  "generatedAt": "2026-12-06T21:42:14Z",
+  "runId": "uc-exp-e6ec33c3898a",
+  "generatedAt": "2026-12-08T03:26:01Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -2135,6 +2135,34 @@
       "pubmedId": "43143152",
       "doi": "10.1016/j.jconrel.2026.115615",
       "canonicalUrl": "https://doi.org/10.1016/j.jconrel.2026.115615",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-433",
+      "pubmedId": "",
+      "doi": "",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT00001184",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-434",
+      "pubmedId": "",
+      "doi": "",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07248644",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-435",
+      "pubmedId": "43145829",
+      "doi": "10.1111/apt.71132",
+      "canonicalUrl": "https://doi.org/10.1111/apt.71132",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-436",
+      "pubmedId": "43146626",
+      "doi": "10.1159/dig/acmag035",
+      "canonicalUrl": "https://doi.org/10.1159/dig/acmag035",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],

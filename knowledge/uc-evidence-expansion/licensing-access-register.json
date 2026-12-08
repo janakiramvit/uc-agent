@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-d624fc0047d0",
-  "generatedAt": "2026-12-06T21:42:14Z",
+  "runId": "uc-exp-e6ec33c3898a",
+  "generatedAt": "2026-12-08T03:26:01Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -6701,6 +6701,94 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-06",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-433",
+      "title": "A Natural History Study of the Immune Regulation of Idiopathic Inflammatory Bowel Diseases: Crohn's Disease, Ulcerative Colitis, and Other Inflammatory Conditions of the Gut",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT00001184",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-08",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-434",
+      "title": "Switching to Mesalazine Monotherapy vs Continuing Thiopurines in Older Patients With Ulcerative Colitis in Sustained Remission: A Multicenter Randomized Controlled Trial (IDEA)",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07248644",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-08",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-435",
+      "title": "Machine-Learning Based Stratification Identifies Treatment Trajectory Subtypes and Unmet Need in Inflammatory Bowel Diseases",
+      "canonicalUrl": "https://doi.org/10.1111/apt.71132",
+      "doi": "10.1111/apt.71132",
+      "pubmedId": "43145829",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-08",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-436",
+      "title": "Prospective Assessment of Reactogenicity and Disease Activity After Recombinant Zoster Vaccination in Japanese Patients With Inflammatory Bowel Disease",
+      "canonicalUrl": "https://doi.org/10.1159/dig/acmag035",
+      "doi": "10.1159/dig/acmag035",
+      "pubmedId": "43146626",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-08",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
