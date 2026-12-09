@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-e6ec33c3898a",
-  "generatedAt": "2026-12-08T03:26:01Z",
+  "runId": "uc-exp-a556b85dc4c6",
+  "generatedAt": "2026-12-09T00:37:00Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -6789,6 +6789,204 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-08",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-438",
+      "title": "Anti-TNF combination therapy with immunomodulators vs anti-TNF monotherapy in pediatric inflammatory bowel disease: a systematic review and meta-analysis",
+      "canonicalUrl": "https://doi.org/10.1007/s00431-026-07687-8",
+      "doi": "10.1007/s00431-026-07687-8",
+      "pubmedId": "43153018",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-09",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-439",
+      "title": "An Open Label Effectiveness Trial of the SEAMUS Diet to Induce Remission in Patients With Mild to Moderately Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07979361",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-09",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-440",
+      "title": "Differential Responses of Rheumatoid Arthritis and Ulcerative Colitis to Upadacitinib Dose Reduction in the Same Patient: A Case Report",
+      "canonicalUrl": "https://doi.org/10.1093/mrcr/rxag121",
+      "doi": "10.1093/mrcr/rxag121",
+      "pubmedId": "43152769",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-09",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-441",
+      "title": "Post-Marketing Surveillance (Usage Results Study) of Vedolizumab Subcutaneous Injection in Patients With Ulcerative Colitis or Crohn's Disease in South Korea",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT05428345",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-09",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-442",
+      "title": "Single-cell dissection of the colonic immune microenvironment reveals stage-specific immune signatures in a DSS-induced mouse model of ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.1957902",
+      "doi": "10.3389/fimmu.2026.1957902",
+      "pubmedId": "43151356",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-09",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-443",
+      "title": "The Mediterranean Diet and Inflammatory Bowel Disease: A Comprehensive Systematic Review and Meta-Analysis",
+      "canonicalUrl": "https://doi.org/10.1155/grp/2994340",
+      "doi": "10.1155/grp/2994340",
+      "pubmedId": "43152108",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-09",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-444",
+      "title": "Bioengineered smart copolymer-based rectal delivery of a JAK inhibitor restores mucosal and microbial homeostasis in ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1007/s13346-026-02256-w",
+      "doi": "10.1007/s13346-026-02256-w",
+      "pubmedId": "43149951",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-09",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-445",
+      "title": "Surgical Outcomes After Infliximab Rescue With Intensified Dosing Compared to Standard Dosing in Steroid Refractory Ulcerative Colitis",
+      "canonicalUrl": "https://doi.org/10.1111/ans.71097",
+      "doi": "10.1111/ans.71097",
+      "pubmedId": "43149550",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-09",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-446",
+      "title": "Elective appendectomy for pediatric ulcerative colitis: from epidemiologic curiosity to a potential therapeutic strategy",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag271",
+      "doi": "10.1093/ibd/izag271",
+      "pubmedId": "43148505",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-09",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
