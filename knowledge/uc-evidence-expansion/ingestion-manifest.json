@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-a556b85dc4c6",
-  "generatedAt": "2026-12-09T00:37:00Z",
+  "runId": "uc-exp-d10bcea5ebd8",
+  "generatedAt": "2026-12-10T05:02:36Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -2226,6 +2226,125 @@
       "pubmedId": "43148505",
       "doi": "10.1093/ibd/izag271",
       "canonicalUrl": "https://doi.org/10.1093/ibd/izag271",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-448",
+      "pubmedId": "",
+      "doi": "",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07982325",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-449",
+      "pubmedId": "",
+      "doi": "",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT04835506",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-450",
+      "pubmedId": "",
+      "doi": "",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07695636",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-451",
+      "pubmedId": "",
+      "doi": "",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07188727",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-452",
+      "pubmedId": "43154745",
+      "doi": "10.1016/j.carbpol.2026.126042",
+      "canonicalUrl": "https://doi.org/10.1016/j.carbpol.2026.126042",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-453",
+      "pubmedId": "43154739",
+      "doi": "10.1016/j.carbpol.2026.125994",
+      "canonicalUrl": "https://doi.org/10.1016/j.carbpol.2026.125994",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-454",
+      "pubmedId": "43160801",
+      "doi": "10.1136/dtb.2026.000025",
+      "canonicalUrl": "https://doi.org/10.1136/dtb.2026.000025",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-455",
+      "pubmedId": "43160791",
+      "doi": "10.1136/bmjopen-2026-128433",
+      "canonicalUrl": "https://doi.org/10.1136/bmjopen-2026-128433",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-456",
+      "pubmedId": "43160507",
+      "doi": "10.1016/j.cgh.2026.11.008",
+      "canonicalUrl": "https://doi.org/10.1016/j.cgh.2026.11.008",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-457",
+      "pubmedId": "43154926",
+      "doi": "10.1016/j.idc.2026.10.004",
+      "canonicalUrl": "https://doi.org/10.1016/j.idc.2026.10.004",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-458",
+      "pubmedId": "43154641",
+      "doi": "10.1136/bmjopen-2026-124124",
+      "canonicalUrl": "https://doi.org/10.1136/bmjopen-2026-124124",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-459",
+      "pubmedId": "43154465",
+      "doi": "10.1016/j.jare.2026.12.003",
+      "canonicalUrl": "https://doi.org/10.1016/j.jare.2026.12.003",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-460",
+      "pubmedId": "43154303",
+      "doi": "10.1093/ibd/izag267",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag267",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-461",
+      "pubmedId": "43154104",
+      "doi": "10.1016/j.imbio.2026.153284",
+      "canonicalUrl": "https://doi.org/10.1016/j.imbio.2026.153284",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-462",
+      "pubmedId": "43157506",
+      "doi": "10.1097/RC9.0000000000001345",
+      "canonicalUrl": "https://doi.org/10.1097/RC9.0000000000001345",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-463",
+      "pubmedId": "43153901",
+      "doi": "10.1016/j.micres.2026.128836",
+      "canonicalUrl": "https://doi.org/10.1016/j.micres.2026.128836",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-464",
+      "pubmedId": "43157874",
+      "doi": "10.3389/fgene.2026.1980716",
+      "canonicalUrl": "https://doi.org/10.3389/fgene.2026.1980716",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],

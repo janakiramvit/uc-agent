@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-a556b85dc4c6",
-  "generatedAt": "2026-12-09T00:37:00Z",
+  "runId": "uc-exp-d10bcea5ebd8",
+  "generatedAt": "2026-12-10T05:02:36Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -6987,6 +6987,380 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-09",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-448",
+      "title": "Observational Study to Investigate the Safety and Effectiveness of Guselkumab in Patients With Moderately to Severely Active Crohn's Disease or Moderately to Severely Active Ulcerative Colitis in Korea",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07982325",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-449",
+      "title": "Proactive Infliximab Optimization Using a Pharmacokinetic Dashboard Versus Standard of Care in Patients With Inflammatory Bowel Disease: The OPTIMIZE Trial",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT04835506",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-450",
+      "title": "Effectiveness and Safety of Mirikizumab in Patients With Moderate-to-severe Ulcerative Colitis: a Real-life Retrospective Multicenter Study",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07695636",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-451",
+      "title": "Refining Clinical Practice in Ulcerative Colitis: The Prognostic Value of Histologic Remission - A Monocentric Retrospective Study",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07188727",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-452",
+      "title": "Structural characterization of a novel fructan from Physalis angulata fruits and its amelioration of ulcerative colitis via the microbiota-N8-acetylspermidine-JAK2/STAT3 axis",
+      "canonicalUrl": "https://doi.org/10.1016/j.carbpol.2026.126042",
+      "doi": "10.1016/j.carbpol.2026.126042",
+      "pubmedId": "43154745",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-453",
+      "title": "A colon-adhesive, pH-responsive polysaccharide/polyphenol coacervate for modulating the microbiota and immune-barrier axes in ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.carbpol.2026.125994",
+      "doi": "10.1016/j.carbpol.2026.125994",
+      "pubmedId": "43154739",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-454",
+      "title": "Upadacitinib in paediatric inflammatory bowel disease: evidence base, safety and clinical position",
+      "canonicalUrl": "https://doi.org/10.1136/dtb.2026.000025",
+      "doi": "10.1136/dtb.2026.000025",
+      "pubmedId": "43160801",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-455",
+      "title": "Visceral hypersensitivity, urgency and persistent symptoms after mucosal healing in patients with ulcerative colitis: a study protocol for a prospective cohort study in Switzerland",
+      "canonicalUrl": "https://doi.org/10.1136/bmjopen-2026-128433",
+      "doi": "10.1136/bmjopen-2026-128433",
+      "pubmedId": "43160791",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-456",
+      "title": "Dietary Interventions for the Treatment of Inflammatory Bowel Diseases: A 2026 Updated Systematic Review and Meta-analysis",
+      "canonicalUrl": "https://doi.org/10.1016/j.cgh.2026.11.008",
+      "doi": "10.1016/j.cgh.2026.11.008",
+      "pubmedId": "43160507",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-457",
+      "title": "Infectious Complications of Advanced Therapies in Crohn's Disease and Ulcerative Colitis: Risk Assessment and Mitigation Strategies",
+      "canonicalUrl": "https://doi.org/10.1016/j.idc.2026.10.004",
+      "doi": "10.1016/j.idc.2026.10.004",
+      "pubmedId": "43154926",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-458",
+      "title": "Readability of UK patient information resources for Crohn's disease and ulcerative colitis: a cross-sectional analysis",
+      "canonicalUrl": "https://doi.org/10.1136/bmjopen-2026-124124",
+      "doi": "10.1136/bmjopen-2026-124124",
+      "pubmedId": "43154641",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-459",
+      "title": "Biointerface mineralization generates ultraresistant plant-derived exosome-like nanovesicles as oral biotherapeutics for ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.jare.2026.12.003",
+      "doi": "10.1016/j.jare.2026.12.003",
+      "pubmedId": "43154465",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-460",
+      "title": "High infliximab clearance spans moderately and severely active pediatric ulcerative colitis, signaling shared pharmacokinetic risk",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag267",
+      "doi": "10.1093/ibd/izag267",
+      "pubmedId": "43154303",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-461",
+      "title": "FPR1-induced NLRP3 phosphorylation promotes M1 macrophage polarization in ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.imbio.2026.153284",
+      "doi": "10.1016/j.imbio.2026.153284",
+      "pubmedId": "43154104",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-462",
+      "title": "Modified vacuum-assisted wound closure with mesh-mediated fascial traction and biologic sublay reinforcement for complex open abdomen closure: a case report",
+      "canonicalUrl": "https://doi.org/10.1097/RC9.0000000000001345",
+      "doi": "10.1097/RC9.0000000000001345",
+      "pubmedId": "43157506",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-463",
+      "title": "Gut microbiota-mediated biosynthesis of 12-ketolithocholic acid alleviates ulcerative colitis through FXR-dependent ILC3 reprogramming during herbal intervention",
+      "canonicalUrl": "https://doi.org/10.1016/j.micres.2026.128836",
+      "doi": "10.1016/j.micres.2026.128836",
+      "pubmedId": "43153901",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-464",
+      "title": "Genetics-informed transcriptomics links MAPKAPK2 to a recurrent mucosal integrity-to-remodeling continuum in ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.3389/fgene.2026.1980716",
+      "doi": "10.3389/fgene.2026.1980716",
+      "pubmedId": "43157874",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-10",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
