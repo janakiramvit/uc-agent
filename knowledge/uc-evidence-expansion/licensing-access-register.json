@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-d10bcea5ebd8",
-  "generatedAt": "2026-12-10T05:02:36Z",
+  "runId": "uc-exp-87e69f51ea29",
+  "generatedAt": "2026-12-11T07:00:37Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -7361,6 +7361,578 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-10",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-466",
+      "title": "A Phase 2, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Evaluate the Efficacy and Safety of Two Dosing Regimens of Microbiota Therapeutic Therapy (MTT) in Adults With Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07984795",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-467",
+      "title": "Pilot Study of a New Technique of Oral Fecal Transplantation Using Frozen Stool Capsules for the Maintenance Treatment of Pediatric Ulcerative Colitis.",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT05202990",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-468",
+      "title": "A Phase II/III, Randomised, Double-blind, Placebo-controlled Trial to Evaluate the Efficacy and Safety of Oral Controlled-Ileocolonic-Release Nicotinamide (CICR-NAM) for Induction and Maintenance Therapy in Patients With Mild to Moderately Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06488625",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-469",
+      "title": "Global IBD Visualization of Epidemiology Studies (GIVES) in the 21st Century (GIVES-21)",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT04748627",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-470",
+      "title": "Faecal Microbiota Transplantation as an Adjunct to Standard Therapy in Acute and Chronic Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07986680",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-471",
+      "title": "A Single and Repeat Dosing Study of the Safety, Drug Exposure, and Clinical Activity of R-3750 in Patients With Mild to Moderate Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT05666960",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-472",
+      "title": "An Open-label, Single-sequence Drug-drug Interaction Study to Investigate the Effects of Duvakitug on the Pharmacokinetics of Selected Cytochrome P450 Substrates in Adult Participants With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07923383",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-473",
+      "title": "SHIFT-IBD: Switching to High-efficacy Anti-IL-23 Guselkumab in Ustekinumab-exposed Persons With Active IBD",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07245394",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-474",
+      "title": "Development and External Validation of a Montreal Disease Extent Prediction Model for Ulcerative Colitis Incorporating Traditional Chinese Medicine Features",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07985380",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-475",
+      "title": "Endocytoscopy Reflects Mucosal Cytokine Profiles and Identifies Molecular Remission in Ulcerative Colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.gastha.2026.101132",
+      "doi": "10.1016/j.gastha.2026.101132",
+      "pubmedId": "43163533",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-476",
+      "title": "Eubiotic Gut Microbiota-Driven Colitis Resistance Recapitulates the Short-Chain Fatty Acid-Treg Axis of Human Ulcerative Colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.gastha.2026.101130",
+      "doi": "10.1016/j.gastha.2026.101130",
+      "pubmedId": "43163137",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-477",
+      "title": "From bystander to core driver: multidimensional roles of inflammation-associated fibroblasts in the pathogenesis, progression, and treatment of ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.intimp.2026.117810",
+      "doi": "10.1016/j.intimp.2026.117810",
+      "pubmedId": "43166175",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-478",
+      "title": "The use of corticosteroids in the treatment of inflammatory bowel disease in older adults: balancing efficacy and toxicity",
+      "canonicalUrl": "https://doi.org/10.1080/03007995.2026.2773796",
+      "doi": "10.1080/03007995.2026.2773796",
+      "pubmedId": "43164413",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-479",
+      "title": "Transperineal ultrasound for early identification of corticosteroid nonresponse in acute severe ulcerative colitis (TRANSPIRE): a prospective pilot study",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag272",
+      "doi": "10.1093/ibd/izag272",
+      "pubmedId": "43164412",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-480",
+      "title": "Composite autonomic symptom score-31 and tilt-test heart rate variability parameters as candidate markers of subclinical inflammation in clinically quiescent pediatric inflammatory bowel disease",
+      "canonicalUrl": "https://doi.org/10.1002/jpn3.70721",
+      "doi": "10.1002/jpn3.70721",
+      "pubmedId": "43164230",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-481",
+      "title": "Etrasimod treatment of acute and chronic mouse model of eosinophilic esophagitis",
+      "canonicalUrl": "https://doi.org/10.1002/jpn3.70693",
+      "doi": "10.1002/jpn3.70693",
+      "pubmedId": "43164220",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-482",
+      "title": "Psychological beliefs and treatment modalities drive medication adherence in inflammatory bowel disease: A cross-sectional study",
+      "canonicalUrl": "https://doi.org/10.4103/sjg.sjg_297_26",
+      "doi": "10.4103/sjg.sjg_297_26",
+      "pubmedId": "43164571",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-483",
+      "title": "Meta-Analysis: Bayesian Treatment-Level Association Between Faecal Calprotectin Target Attainment and Endoscopic Outcomes in Ulcerative Colitis",
+      "canonicalUrl": "https://doi.org/10.1111/apt.71134",
+      "doi": "10.1111/apt.71134",
+      "pubmedId": "43161252",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-484",
+      "title": "Development of inflammatory pouch disorders is correlated with inflammatory mesenteric macrophages producing high levels of calprotectin-potential for a prognostic biomarker",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag201",
+      "doi": "10.1093/ecco-jcc/jjag201",
+      "pubmedId": "43166912",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-485",
+      "title": "Biopsychosocial predictors of gastrointestinal symptom persistence in irritable bowel syndrome and ulcerative colitis: Longitudinal findings from the SOMA.GUT-RCT",
+      "canonicalUrl": "https://doi.org/10.1016/j.jpsychores.2026.113069",
+      "doi": "10.1016/j.jpsychores.2026.113069",
+      "pubmedId": "43166328",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-486",
+      "title": "Transition to subcutaneous vedolizumab is effective and safe in adults with inflammatory bowel disease who are in clinical remission, including those on dose-escalated intravenous vedolizumab: a prospective cohort study",
+      "canonicalUrl": "https://doi.org/10.1093/jcag/gwag036",
+      "doi": "10.1093/jcag/gwag036",
+      "pubmedId": "43163423",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-487",
+      "title": "Rosa roxburghii Tratt alleviates DSS-induced colitis: gut microbiota and metabolic remodeling accompanied by TGR5/FXR restoration and NLRP3 inflammasome suppression",
+      "canonicalUrl": "https://doi.org/10.3389/fmicb.2026.1992864",
+      "doi": "10.3389/fmicb.2026.1992864",
+      "pubmedId": "43163164",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-488",
+      "title": "Calcium sulphate dihydrate isolated from terra flava usta alleviates ulcerative colitis in mice via PI3K-akt signaling pathway and gut microbiota",
+      "canonicalUrl": "https://doi.org/10.3389/fphar.2026.2005286",
+      "doi": "10.3389/fphar.2026.2005286",
+      "pubmedId": "43162651",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-489",
+      "title": "Effectiveness of filgotinib in severe refractory ulcerative colitis with coexisting polycythemia vera: a case report",
+      "canonicalUrl": "https://doi.org/10.3389/fgstr.2026.1964486",
+      "doi": "10.3389/fgstr.2026.1964486",
+      "pubmedId": "43162609",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-490",
+      "title": "High Initial Mesalamine Dose is Associated with Early Discontinuation of Mesalamine Therapy in Patients with Ulcerative Colitis: A Nationwide Claims Database Study",
+      "canonicalUrl": "https://doi.org/10.31662/jmaj.2026-0306",
+      "doi": "10.31662/jmaj.2026-0306",
+      "pubmedId": "43163305",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-491",
+      "title": "Catalytic nanozymes for ulcerative colitis: harnessing immune-redox crosstalk for mucosal healing and disease remission",
+      "canonicalUrl": "https://doi.org/10.1186/s12951-026-04993-z",
+      "doi": "10.1186/s12951-026-04993-z",
+      "pubmedId": "43161861",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-11",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
