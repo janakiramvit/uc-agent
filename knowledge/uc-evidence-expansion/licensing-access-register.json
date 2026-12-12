@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-87e69f51ea29",
-  "generatedAt": "2026-12-11T07:00:37Z",
+  "runId": "uc-exp-0d926c379abb",
+  "generatedAt": "2026-12-12T06:59:33Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -7933,6 +7933,292 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-11",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-493",
+      "title": "A Phase 2 Randomized, Double-Blind, Placebo-Controlled Study to Confirm Efficacy and Safety of MH002 and to Assess the Effect of Dose in Patients With Mild-to- Moderate Ulcerative Colitis Insufficiently Controlled With 5-Aminosalicylic Acid",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07296315",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-494",
+      "title": "Dual-functional metal-phenolic nanocoated engineered Bifidobacterium for targeted delivery and ROS-scavenging delivery against ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.ijpharm.2026.127767",
+      "doi": "10.1016/j.ijpharm.2026.127767",
+      "pubmedId": "43172592",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-495",
+      "title": "Unleashing the regulatory crosstalk between microRNAs and ferroptosis in ulcerative colitis and colon cancer: from inflammation to malignancy",
+      "canonicalUrl": "https://doi.org/10.1016/j.yexcr.2026.115262",
+      "doi": "10.1016/j.yexcr.2026.115262",
+      "pubmedId": "43172351",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-496",
+      "title": "Baseline T cell interferon signalling and response to vedolizumab in inflammatory bowel disease: a multicentre cohort study",
+      "canonicalUrl": "https://doi.org/10.1016/j.ebiom.2026.106597",
+      "doi": "10.1016/j.ebiom.2026.106597",
+      "pubmedId": "43172076",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-497",
+      "title": "Microbiome signatures do not improve prediction of response to vedolizumab in children with inflammatory bowel disease: A VEDOKIDS study report",
+      "canonicalUrl": "https://doi.org/10.1002/jpn3.70731",
+      "doi": "10.1002/jpn3.70731",
+      "pubmedId": "43170420",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-498",
+      "title": "Factors associated with refractory anti-TNF-α induced skin lesions in pediatric inflammatory bowel disease",
+      "canonicalUrl": "https://doi.org/10.1002/jpn3.70734",
+      "doi": "10.1002/jpn3.70734",
+      "pubmedId": "43170408",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-499",
+      "title": "Mucosal proteomic markers of disease course in ulcerative colitis: a multicenter inception cohort study",
+      "canonicalUrl": "https://doi.org/10.1093/ecco-jcc/jjag193",
+      "doi": "10.1093/ecco-jcc/jjag193",
+      "pubmedId": "43170823",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-500",
+      "title": "International Consensus Statement on the Design of Fecal Microbiota Transplantation Trials in Pouchitis",
+      "canonicalUrl": "https://doi.org/10.1002/ueg2.70315",
+      "doi": "10.1002/ueg2.70315",
+      "pubmedId": "43170296",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-501",
+      "title": "Safety and Pharmacokinetics of WXFL10203614, a Novel JAK Enzyme Inhibitor, in Trial Participants with Varying Degrees of Renal Impairment and Normal Renal Function",
+      "canonicalUrl": "https://doi.org/10.1002/cpdd.70134",
+      "doi": "10.1002/cpdd.70134",
+      "pubmedId": "43168191",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-502",
+      "title": "Exploring the pathogenic mechanisms of the calcium-binding protein S100A8 in ulcerative colitis and recent advances in its use as a biomarker",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.2027900",
+      "doi": "10.3389/fimmu.2026.2027900",
+      "pubmedId": "43169790",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-503",
+      "title": "Traditional Chinese medicine syndrome phenotypes, microbial function and precision immunometabolism in ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.2036108",
+      "doi": "10.3389/fimmu.2026.2036108",
+      "pubmedId": "43169510",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-504",
+      "title": "External data for background rate estimation in clinical trial safety evaluation: sources, methodologies, and considerations",
+      "canonicalUrl": "https://doi.org/10.3389/fdsfr.2026.1936711",
+      "doi": "10.3389/fdsfr.2026.1936711",
+      "pubmedId": "43169124",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-505",
+      "title": "Tolerogenic dendritic cells modulate macrophage inflammatory response in Ulcerative colitis: role of IL-1RN",
+      "canonicalUrl": "https://doi.org/10.1186/s12876-026-05373-5",
+      "doi": "10.1186/s12876-026-05373-5",
+      "pubmedId": "43167576",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-12",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
