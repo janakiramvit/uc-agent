@@ -1,6 +1,6 @@
 # UC Evidence-Discovery — Daily Run Report
 
-**Run ID:** `uc-exp-0d926c379abb` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/48944342593 · **Date:** 2026-12-12
+**Run ID:** `uc-exp-160e696902bb` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/49072041375 · **Date:** 2026-12-13
 **Run status:** `completed`
 
 > Automated discovery + staging only. Nothing here is clinically approved. All new records are
@@ -11,21 +11,21 @@
 
 | Limit | Ceiling | This run |
 |---|---|---|
-| Internal research | 450s soft / 540s finalize | 107.9s |
+| Internal research | 450s soft / 540s finalize | 148.5s |
 | Discovery queries | 40 | 15 |
-| Records screened | 200 | 53 |
-| New sources accepted | 40 | 13 |
-| Candidate excerpts | 100 | 15 |
+| Records screened | 200 | 41 |
+| New sources accepted | 40 | 11 |
+| Candidate excerpts | 100 | 12 |
 | PDFs archived | 0 (policy) | 0 |
 
 ## Dispositions
 
 | Disposition | Count |
 |---|---|
-| accepted | 13 |
-| deferred | 1 |
-| duplicate | 34 |
-| rejected | 5 |
+| accepted | 11 |
+| deferred | 0 |
+| duplicate | 19 |
+| rejected | 11 |
 
 ## QA
 
@@ -36,12 +36,12 @@
 
 ```json
 {
-  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-506/CLM-525 onward.",
+  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-518/CLM-538 onward.",
   "topicId": "T-UCX-03",
   "searchId": null,
   "cursor": 0,
-  "firstNewSourceId": "SRC-506",
-  "firstNewClaimId": "CLM-525",
+  "firstNewSourceId": "SRC-518",
+  "firstNewClaimId": "CLM-538",
   "doNot": [
     "approve any source or claim",
     "download a PDF whose redistribution licence is not established",

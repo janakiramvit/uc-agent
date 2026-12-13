@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-0d926c379abb",
-  "generatedAt": "2026-12-12T06:59:33Z",
+  "runId": "uc-exp-160e696902bb",
+  "generatedAt": "2026-12-13T05:34:04Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -2618,6 +2618,83 @@
       "pubmedId": "43167576",
       "doi": "10.1186/s12876-026-05373-5",
       "canonicalUrl": "https://doi.org/10.1186/s12876-026-05373-5",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-507",
+      "pubmedId": "43175568",
+      "doi": "10.3390/jcm15239617",
+      "canonicalUrl": "https://doi.org/10.3390/jcm15239617",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-508",
+      "pubmedId": "43173731",
+      "doi": "10.3390/healthcare14234197",
+      "canonicalUrl": "https://doi.org/10.3390/healthcare14234197",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-509",
+      "pubmedId": "43175460",
+      "doi": "10.3390/jcm15239505",
+      "canonicalUrl": "https://doi.org/10.3390/jcm15239505",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-510",
+      "pubmedId": "43177619",
+      "doi": "10.3390/foods15234335",
+      "canonicalUrl": "https://doi.org/10.3390/foods15234335",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-511",
+      "pubmedId": "43177391",
+      "doi": "10.3390/biology15232203",
+      "canonicalUrl": "https://doi.org/10.3390/biology15232203",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-512",
+      "pubmedId": "43176155",
+      "doi": "10.3390/ijms272310718",
+      "canonicalUrl": "https://doi.org/10.3390/ijms272310718",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-513",
+      "pubmedId": "43177528",
+      "doi": "10.3390/foods15234243",
+      "canonicalUrl": "https://doi.org/10.3390/foods15234243",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-514",
+      "pubmedId": "43174372",
+      "doi": "10.3390/diagnostics16233977",
+      "canonicalUrl": "https://doi.org/10.3390/diagnostics16233977",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-515",
+      "pubmedId": "43177506",
+      "doi": "10.3390/foods15234222",
+      "canonicalUrl": "https://doi.org/10.3390/foods15234222",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-516",
+      "pubmedId": "43176041",
+      "doi": "10.3390/ijms272310605",
+      "canonicalUrl": "https://doi.org/10.3390/ijms272310605",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-517",
+      "pubmedId": "43175116",
+      "doi": "10.3390/jcm15239156",
+      "canonicalUrl": "https://doi.org/10.3390/jcm15239156",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],

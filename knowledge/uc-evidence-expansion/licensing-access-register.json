@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-0d926c379abb",
-  "generatedAt": "2026-12-12T06:59:33Z",
+  "runId": "uc-exp-160e696902bb",
+  "generatedAt": "2026-12-13T05:34:04Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -8219,6 +8219,248 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-12",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-507",
+      "title": "Anti-Neutrophil Cytoplasmic Antibody Positivity as a Marker of Disease Severity and Treatment Burden in Ulcerative Colitis: A Retrospective Cohort Study",
+      "canonicalUrl": "https://doi.org/10.3390/jcm15239617",
+      "doi": "10.3390/jcm15239617",
+      "pubmedId": "43175568",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-508",
+      "title": "Real World Treatment Patterns and Determinants of Monthly Maintenance Costs of Adalimumab Therapy in Patients with Inflammatory Bowel Disease",
+      "canonicalUrl": "https://doi.org/10.3390/healthcare14234197",
+      "doi": "10.3390/healthcare14234197",
+      "pubmedId": "43173731",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-509",
+      "title": "Decision-Tree-Based Machine Learning Models to Predict 30-Day Readmissions in Older Patients Hospitalized with Inflammatory Bowel Disease",
+      "canonicalUrl": "https://doi.org/10.3390/jcm15239505",
+      "doi": "10.3390/jcm15239505",
+      "pubmedId": "43175460",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-510",
+      "title": "Preventive Effects of Tea Oligosaccharides from Wuyi Rock Tea (Camellia sinensis cv. 'Fujian-Shuixian') on DSS-Induced Ulcerative Colitis in Mice: Associations with Gut Microbiota and Intestinal Barrier Integrity",
+      "canonicalUrl": "https://doi.org/10.3390/foods15234335",
+      "doi": "10.3390/foods15234335",
+      "pubmedId": "43177619",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-511",
+      "title": "Camellia oleifera Honey Alleviates Ulcerative Colitis in Mice in Association with Gut Microbiota and SCFA Remodeling and Suppression of the MyD88/NF-κB Pathway",
+      "canonicalUrl": "https://doi.org/10.3390/biology15232203",
+      "doi": "10.3390/biology15232203",
+      "pubmedId": "43177391",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-512",
+      "title": "Mahonia bealei Ameliorates Inflammatory Response in DSS-Induced Ulcerative Colitis Mice in Association with Attenuation of PI3K-Akt/JAK-STAT/NF-κB Signaling and Modulation of Gut Microbiota Composition and Microbial Metabolites",
+      "canonicalUrl": "https://doi.org/10.3390/ijms272310718",
+      "doi": "10.3390/ijms272310718",
+      "pubmedId": "43176155",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-513",
+      "title": "Toward Microbiota-Based Therapy for Ulcerative Colitis: Live Bifidobacterium, Synbiotics and Postbiotics",
+      "canonicalUrl": "https://doi.org/10.3390/foods15234243",
+      "doi": "10.3390/foods15234243",
+      "pubmedId": "43177528",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-514",
+      "title": "Ultrasound Activity Scores in Ulcerative Colitis: Comparison Between the International Bowel Ultrasound Segmental Activity Score (IBUS-SAS) and Milan Ultrasound Criteria (MUC)",
+      "canonicalUrl": "https://doi.org/10.3390/diagnostics16233977",
+      "doi": "10.3390/diagnostics16233977",
+      "pubmedId": "43174372",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-515",
+      "title": "Effects of Polysaccharide-Rich Extracts from Auricularia auricula and Selenium-Enriched Auricularia auricula on Ulcerative Colitis Mice Induced by DSS",
+      "canonicalUrl": "https://doi.org/10.3390/foods15234222",
+      "doi": "10.3390/foods15234222",
+      "pubmedId": "43177506",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-516",
+      "title": "Current and Future Immune Targets in Treating Inflammatory Bowel Disease",
+      "canonicalUrl": "https://doi.org/10.3390/ijms272310605",
+      "doi": "10.3390/ijms272310605",
+      "pubmedId": "43176041",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-517",
+      "title": "Real-World Effectiveness and Safety of Budesonide Multimatrix in Active Ulcerative Colitis: Factors Associated with 8-Week Clinical Remission",
+      "canonicalUrl": "https://doi.org/10.3390/jcm15239156",
+      "doi": "10.3390/jcm15239156",
+      "pubmedId": "43175116",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-13",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
