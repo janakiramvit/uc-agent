@@ -1,7 +1,7 @@
 {
   "discoveryStartDate": "2026-11-10",
-  "lastRunDate": "2026-12-13",
-  "lastRunId": "uc-exp-160e696902bb",
+  "lastRunDate": "2026-12-14",
+  "lastRunId": "uc-exp-223ebcae02fe",
   "providers": {
     "acg": {
       "consecutiveFailures": 0,
@@ -12,8 +12,8 @@
         "https://www.doi.org/10.14309/ajg.0000000000003463"
       ],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-13",
-      "lastSuccessfulRunAt": "2026-12-13T05:34:04Z",
+      "lastSuccessfulCutoff": "2026-12-14",
+      "lastSuccessfulRunAt": "2026-12-14T04:59:55Z",
       "recentHitCounts": [
         0,
         0,
@@ -37,7 +37,7 @@
       "consecutiveIncomplete": 0,
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
-      "lastStatus": "no_new_records",
+      "lastStatus": "skipped_deadline",
       "lastSuccessfulCutoff": "2026-12-13",
       "lastSuccessfulRunAt": "2026-12-13T05:34:04Z",
       "recentHitCounts": [
@@ -69,8 +69,8 @@
         "https://www.bsg.org.uk/clinical-resource/consensus-guideline-genomic-diagnosis-ibd"
       ],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-13",
-      "lastSuccessfulRunAt": "2026-12-13T05:34:04Z",
+      "lastSuccessfulCutoff": "2026-12-14",
+      "lastSuccessfulRunAt": "2026-12-14T04:59:55Z",
       "recentHitCounts": [
         0,
         0,
@@ -94,7 +94,7 @@
       "consecutiveIncomplete": 0,
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
-      "lastStatus": "ok",
+      "lastStatus": "skipped_deadline",
       "lastSuccessfulCutoff": "2026-12-13",
       "lastSuccessfulRunAt": "2026-12-13T05:34:04Z",
       "recentHitCounts": [
@@ -123,8 +123,8 @@
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-13",
-      "lastSuccessfulRunAt": "2026-12-13T05:34:04Z",
+      "lastSuccessfulCutoff": "2026-12-14",
+      "lastSuccessfulRunAt": "2026-12-14T04:59:55Z",
       "recentHitCounts": [
         0,
         0,
@@ -144,7 +144,7 @@
       "rejectedKeys": []
     },
     "europepmc": {
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "consecutiveIncomplete": 0,
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
@@ -635,8 +635,8 @@
         "https://www.nice.org.uk/guidance/qs81"
       ],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-13",
-      "lastSuccessfulRunAt": "2026-12-13T05:34:04Z",
+      "lastSuccessfulCutoff": "2026-12-14",
+      "lastSuccessfulRunAt": "2026-12-14T04:59:55Z",
       "recentHitCounts": [
         0,
         0,
@@ -660,7 +660,7 @@
       "consecutiveIncomplete": 0,
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
-      "lastStatus": "ok",
+      "lastStatus": "skipped_deadline",
       "lastSuccessfulCutoff": "2026-12-13",
       "lastSuccessfulRunAt": "2026-12-13T05:34:04Z",
       "recentHitCounts": [
@@ -1452,6 +1452,24 @@
       },
       "runId": "uc-exp-160e696902bb",
       "window": "2026-12-11 .. 2026-12-13"
+    },
+    {
+      "alerts": 10,
+      "date": "2026-12-14",
+      "errors": 2,
+      "missedDates": [],
+      "providerStatus": {
+        "acg": "no_new_records",
+        "aga": "skipped_deadline",
+        "bsg": "no_new_records",
+        "clinicaltrials": "skipped_deadline",
+        "ecco": "no_new_records",
+        "europepmc": "failed",
+        "nice": "no_new_records",
+        "pubmed": "skipped_deadline"
+      },
+      "runId": "uc-exp-223ebcae02fe",
+      "window": "2026-12-12 .. 2026-12-14"
     }
   ],
   "schemaVersion": "uc-provider-state-1.0.0"

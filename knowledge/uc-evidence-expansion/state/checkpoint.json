@@ -1,15 +1,15 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.1.0",
-  "runId": "uc-exp-160e696902bb",
+  "runId": "uc-exp-223ebcae02fe",
   "runStartTime": "2026-09-02T13:08:34Z",
-  "runFinishTime": "2026-12-13T05:34:04Z",
-  "lastCheckpointTime": "2026-12-13T05:34:04Z",
+  "runFinishTime": "2026-12-14T04:59:55Z",
+  "lastCheckpointTime": "2026-12-14T04:59:55Z",
   "runStatus": "completed",
   "currentTopicId": "T-UCX-03",
   "currentSearchStrategyId": null,
   "currentSearchQuery": null,
   "currentApiCursor": 0,
-  "lastProcessedRecord": "41 screened this run",
+  "lastProcessedRecord": "0 screened this run",
   "latestPublicationTimestampEncountered": "2026",
   "completedSearches": [
     {
@@ -2481,6 +2481,62 @@
       "query": "cond=ulcerative colitis; AREA[LastUpdatePostDate]RANGE[2026-12-11,2026-12-11]",
       "resultsScreened": 2,
       "executedAt": "2026-12-13T05:34:04Z"
+    },
+    {
+      "searchId": "acg-ae02fe",
+      "service": "acg",
+      "query": "site:gi.org (robots-permitting listing; window 2026-12-12..2026-12-14) | (\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Am J Gastroenter",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-14T04:59:55Z"
+    },
+    {
+      "searchId": "ecco-ae02fe",
+      "service": "ecco",
+      "query": "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"J Crohns Colitis\"[ta])",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-14T04:59:55Z"
+    },
+    {
+      "searchId": "nice-ae02fe",
+      "service": "nice",
+      "query": "site:www.nice.org.uk (robots-permitting listing; window 2026-12-12..2026-12-14)",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-14T04:59:55Z"
+    },
+    {
+      "searchId": "bsg-ae02fe",
+      "service": "bsg",
+      "query": "site:www.bsg.org.uk (robots-permitting listing; window 2026-12-12..2026-12-14) | (\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Gut\"[ta]",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-14T04:59:55Z"
+    },
+    {
+      "searchId": "europepmc-ae02fe",
+      "service": "europepmc",
+      "query": "2026-12-02 .. 2026-12-14; catching up 4 missed day(s)",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-14T04:59:55Z"
+    },
+    {
+      "searchId": "pubmed-ae02fe",
+      "service": "pubmed",
+      "query": "2026-12-12 .. 2026-12-14",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-14T04:59:55Z"
+    },
+    {
+      "searchId": "clinicaltrials-ae02fe",
+      "service": "clinicaltrials",
+      "query": "2026-12-12 .. 2026-12-14",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-14T04:59:55Z"
+    },
+    {
+      "searchId": "aga-ae02fe",
+      "service": "aga",
+      "query": "2026-12-12 .. 2026-12-14",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-14T04:59:55Z"
     }
   ],
   "pendingSearches": [],
@@ -14681,12 +14737,12 @@
     "europepmc_search": 1
   },
   "counters": {
-    "elapsedResearchSeconds": 148.5,
-    "queriesConsumed": 15,
-    "recordsScreened": 41,
-    "sourcesAccepted": 11,
+    "elapsedResearchSeconds": 463.2,
+    "queriesConsumed": 9,
+    "recordsScreened": 0,
+    "sourcesAccepted": 0,
     "pdfsDownloaded": 0,
-    "claimsExtracted": 12
+    "claimsExtracted": 0
   },
   "limits": {
     "maxRuntimeSeconds": 600,
@@ -14701,12 +14757,12 @@
   },
   "stopReason": "all_providers_attempted",
   "nextRecommendedOperation": {
-    "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-518/CLM-538 onward.",
+    "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-519/CLM-539 onward.",
     "topicId": "T-UCX-03",
     "searchId": null,
     "cursor": 0,
-    "firstNewSourceId": "SRC-518",
-    "firstNewClaimId": "CLM-538",
+    "firstNewSourceId": "SRC-519",
+    "firstNewClaimId": "CLM-539",
     "doNot": [
       "approve any source or claim",
       "download a PDF whose redistribution licence is not established",
@@ -14717,9 +14773,9 @@
   },
   "schemaMigratedFrom": "uc-evidence-expansion-1.0.0",
   "promptVersion": "uc-daily-evidence-discovery-v1.0.0",
-  "workflowRunUrl": "https://github.com/janakiramvit/uc-agent/actions/runs/49072041375",
+  "workflowRunUrl": "https://github.com/janakiramvit/uc-agent/actions/runs/49215256816",
   "triggeringCommit": "2cfcfca6267f6bb5f612e632f162dac4c1479ebe",
-  "sourceDataCutoff": "2026",
+  "sourceDataCutoff": "2026-12-14T04:59:55Z",
   "duplicateRecords": [
     {
       "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
@@ -28907,10 +28963,10 @@
     }
   ],
   "limitConsumption": {
-    "queries": "15/40",
-    "screened": "41/200",
-    "accepted": "11/40",
-    "claims": "12/100"
+    "queries": "9/40",
+    "screened": "0/200",
+    "accepted": "0/40",
+    "claims": "0/100"
   },
   "accessAndLicensingStatus": "all sources link_only; no redistribution licence established; 0 files archived; no PDFs downloaded",
   "completedTopics": [
@@ -28929,8 +28985,8 @@
       "topicId": "T-UCX-03",
       "searchId": null,
       "cursor": 0,
-      "firstNewSourceId": "SRC-506",
-      "firstNewClaimId": "CLM-525"
+      "firstNewSourceId": "SRC-518",
+      "firstNewClaimId": "CLM-538"
     },
     "resolution": "checkpoint is authoritative; prompt hints ignored"
   }
