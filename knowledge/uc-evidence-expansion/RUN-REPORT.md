@@ -1,6 +1,6 @@
 # UC Evidence-Discovery — Daily Run Report
 
-**Run ID:** `uc-exp-223ebcae02fe` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/49215256816 · **Date:** 2026-12-14
+**Run ID:** `uc-exp-1b1ddced1718` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/49527060454 · **Date:** 2026-12-15
 **Run status:** `completed`
 
 > Automated discovery + staging only. Nothing here is clinically approved. All new records are
@@ -11,21 +11,21 @@
 
 | Limit | Ceiling | This run |
 |---|---|---|
-| Internal research | 450s soft / 540s finalize | 463.2s |
-| Discovery queries | 40 | 9 |
-| Records screened | 200 | 0 |
-| New sources accepted | 40 | 0 |
-| Candidate excerpts | 100 | 0 |
+| Internal research | 450s soft / 540s finalize | 171.1s |
+| Discovery queries | 40 | 15 |
+| Records screened | 200 | 52 |
+| New sources accepted | 40 | 15 |
+| Candidate excerpts | 100 | 31 |
 | PDFs archived | 0 (policy) | 0 |
 
 ## Dispositions
 
 | Disposition | Count |
 |---|---|
-| accepted | 0 |
-| deferred | 0 |
-| duplicate | 0 |
-| rejected | 0 |
+| accepted | 15 |
+| deferred | 4 |
+| duplicate | 21 |
+| rejected | 12 |
 
 ## QA
 
@@ -36,12 +36,12 @@
 
 ```json
 {
-  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-519/CLM-539 onward.",
+  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-535/CLM-571 onward.",
   "topicId": "T-UCX-03",
   "searchId": null,
   "cursor": 0,
-  "firstNewSourceId": "SRC-519",
-  "firstNewClaimId": "CLM-539",
+  "firstNewSourceId": "SRC-535",
+  "firstNewClaimId": "CLM-571",
   "doNot": [
     "approve any source or claim",
     "download a PDF whose redistribution licence is not established",

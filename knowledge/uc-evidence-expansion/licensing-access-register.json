@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-160e696902bb",
-  "generatedAt": "2026-12-13T05:34:04Z",
+  "runId": "uc-exp-1b1ddced1718",
+  "generatedAt": "2026-12-15T11:17:12Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -8461,6 +8461,336 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-13",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-520",
+      "title": "An International, Multicentre Clinical Study to Evaluate the Mechanism of Action of Granulocyte and Monocyte Apheresis (GMA) With Adacolumn® in Combination With Infliximab or Vedolizumab in Patients Diagnosed With Active Ulcerative Colitis Using Single-cell Transcriptomic Profiling in Peripheral Blood and Colonic Tissue. MOSAIC",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07991165",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-521",
+      "title": "Telehealth Music Therapy for Adults With an Autoimmune Disease and a Depressive Disorder: An Intervention Development Study",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07413874",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-522",
+      "title": "A Phase III, Multicenter, Double-Blind, Placebo-Controlled, Re-randomized Study To Assess the Efficacy and Safety With Hemay005 Tablets in Chinese Patients With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07650942",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-523",
+      "title": "Improvement of Acute Gastritis Associated With Ulcerative Colitis During Tacrolimus Therapy: A Case Report",
+      "canonicalUrl": "https://doi.org/10.1002/deo2.70478",
+      "doi": "10.1002/deo2.70478",
+      "pubmedId": "43178778",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-524",
+      "title": "Glabridin from Gegen Qinlian decoction alleviates ulcerative colitis by targeting PAD4 to inhibit protein citrullination and B cell activation",
+      "canonicalUrl": "https://doi.org/10.1016/j.jep.2026.122785",
+      "doi": "10.1016/j.jep.2026.122785",
+      "pubmedId": "43180034",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-525",
+      "title": "Impact of an induction regimen of infliximab for acute-severe steroid-refractory ulcerative colitis treatment on colectomy rates: A propensity score analysis from the ENEIDA registry",
+      "canonicalUrl": "https://doi.org/10.1177/17562848261511734",
+      "doi": "10.1177/17562848261511734",
+      "pubmedId": "43178541",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-526",
+      "title": "A narrative review of evidence for ketogenic diets and ketone body supplementation in inflammatory bowel disease",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.1937871",
+      "doi": "10.3389/fimmu.2026.1937871",
+      "pubmedId": "43178500",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-527",
+      "title": "Formulated compound oligosaccharides ameliorate DSS-induced ulcerative colitis in mice via regulating the gut microbiota and bile acid metabolism",
+      "canonicalUrl": "https://doi.org/10.3389/fnut.2026.2021771",
+      "doi": "10.3389/fnut.2026.2021771",
+      "pubmedId": "43178298",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-528",
+      "title": "Systemic Inflammation and Anemia in Inflammatory Bowel Disease: Frequency and Co-occurrence",
+      "canonicalUrl": "https://doi.org/10.7759/cureus.119464",
+      "doi": "10.7759/cureus.119464",
+      "pubmedId": "43178545",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-529",
+      "title": "Combining immunomodulators with biologic therapies vs. biologic monotherapy in patients with inflammatory bowel diseases: Target trial emulations",
+      "canonicalUrl": "https://doi.org/10.1177/17562848261496069",
+      "doi": "10.1177/17562848261496069",
+      "pubmedId": "43178566",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-530",
+      "title": "UC-INCREASE: multicentre observational study evaluating the effectiveness of different mesalazine doses and formulations in patients with ulcerative colitis in daily clinical practice",
+      "canonicalUrl": "https://doi.org/10.5114/pg.2026.165965",
+      "doi": "10.5114/pg.2026.165965",
+      "pubmedId": "43178347",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-531",
+      "title": "Distribution of inflammation independently influences fecal calprotectin levels in ulcerative colitis: beyond endoscopic severity and disease extent",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag259",
+      "doi": "10.1093/ibd/izag259",
+      "pubmedId": "43187519",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-532",
+      "title": "Upadacitinib as rescue and sequential rescue therapy for acute severe ulcerative colitis: An observational cohort study",
+      "canonicalUrl": "https://doi.org/10.1007/s12664-026-02097-y",
+      "doi": "10.1007/s12664-026-02097-y",
+      "pubmedId": "43184983",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-533",
+      "title": "Upadacitinib as Upfront versus Rescue Therapy for Acute Severe Ulcerative Colitis: A Nationwide Multicenter Retrospective Cohort Study",
+      "canonicalUrl": "https://doi.org/10.2147/DDDT.S655787",
+      "doi": "10.2147/DDDT.S655787",
+      "pubmedId": "43182413",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-534",
+      "title": "A causal machine learning framework for treatment personalization in clinical trials: application to ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1186/s12874-026-02982-2",
+      "doi": "10.1186/s12874-026-02982-2",
+      "pubmedId": "43181693",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-15",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
