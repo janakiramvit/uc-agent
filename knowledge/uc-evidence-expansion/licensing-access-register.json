@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-1b1ddced1718",
-  "generatedAt": "2026-12-15T11:17:12Z",
+  "runId": "uc-exp-1a97591f27e8",
+  "generatedAt": "2026-12-16T06:58:37Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -8791,6 +8791,226 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-15",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-536",
+      "title": "A Phase 3 Randomized, Open-Label Study to Assess the Efficacy, Safety, and Pharmacokinetics of Golimumab Treatment, a Human Anti-TNFα Monoclonal Antibody, Administered Subcutaneously in Pediatric Participants With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT03596645",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-16",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-537",
+      "title": "A Phase 2a Randomized, Double-blind, Active-controlled, Parallel-group, Multicenter, Proof-of-concept Clinical Study to Evaluate the Efficacy and Safety of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT03662542",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-16",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-538",
+      "title": "A Randomized, Double-blind, Placebo-controlled, Multicenter, Seamless Phase 2a/b Study to Assess the Efficacy, Safety and Tolerability of DDY391 in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07993622",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-16",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-539",
+      "title": "Elemental Diet as an Adjunctive Therapy for Inflammatory Bowel Disease Flares The EDICT Trial",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07143188",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-16",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-540",
+      "title": "Integrated multi-omics analysis reveals that Zuojin Wan ameliorates ulcerative colitis by regulating PLA2G2A-associated inflammatory lipid metabolism and promoting mucosal repair",
+      "canonicalUrl": "https://doi.org/10.1016/j.jep.2026.122762",
+      "doi": "10.1016/j.jep.2026.122762",
+      "pubmedId": "43192755",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-16",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-541",
+      "title": "Bowel Preparation for Colonoscopy Among Individuals With IBD: A Randomized Controlled Trial",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06298461",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-16",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-542",
+      "title": "Prospective Evaluation of Faecal and Urinary Volatile Organic Compounds as Non-Invasive Biomarkers for Therapeutic Drug Monitoring and Disease Activity in Ulcerative Colitis Patients Receiving Intravenous Biologic Therapy",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07920367",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-16",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-543",
+      "title": "Incidence of Malignancy, Thrombosis, and Major Adverse Cardiovascular Events in Patients With Inflammatory Bowel Disease Treated With Upadacitinib: A Multicentre Retrospective Cohort Study",
+      "canonicalUrl": "https://doi.org/10.1111/apt.71145",
+      "doi": "10.1111/apt.71145",
+      "pubmedId": "43188967",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-16",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-544",
+      "title": "Biomarkers Associated with Cell-Invasion-Induced Death in Ulcerative Colitis Identified Based on Transcriptome Data and Experimental Validation",
+      "canonicalUrl": "https://doi.org/10.2147/JIR.S626354",
+      "doi": "10.2147/JIR.S626354",
+      "pubmedId": "43190098",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-16",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-545",
+      "title": "Dyslipidemia in ulcerative colitis: clinical phenotypes and associations with inflammatory and coagulation markers",
+      "canonicalUrl": "https://doi.org/10.3389/fphys.2026.2017717",
+      "doi": "10.3389/fphys.2026.2017717",
+      "pubmedId": "43189200",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-16",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
