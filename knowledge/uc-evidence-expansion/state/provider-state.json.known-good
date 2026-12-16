@@ -1,7 +1,7 @@
 {
   "discoveryStartDate": "2026-11-10",
   "lastRunDate": "2026-12-16",
-  "lastRunId": "uc-exp-1a97591f27e8",
+  "lastRunId": "uc-exp-1e14bcbaf97c",
   "providers": {
     "acg": {
       "consecutiveFailures": 0,
@@ -98,7 +98,6 @@
       "lastSuccessfulCutoff": "2026-12-16",
       "lastSuccessfulRunAt": "2026-12-16T06:58:37Z",
       "recentHitCounts": [
-        3,
         10,
         17,
         21,
@@ -111,7 +110,8 @@
         11,
         2,
         3,
-        12
+        12,
+        10
       ],
       "rejectedKeys": [
         "nct:NCT07980570"
@@ -144,7 +144,7 @@
       "rejectedKeys": []
     },
     "europepmc": {
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "consecutiveIncomplete": 0,
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
@@ -664,7 +664,6 @@
       "lastSuccessfulCutoff": "2026-12-16",
       "lastSuccessfulRunAt": "2026-12-16T06:58:37Z",
       "recentHitCounts": [
-        22,
         40,
         43,
         56,
@@ -677,7 +676,8 @@
         42,
         39,
         49,
-        16
+        16,
+        18
       ],
       "rejectedKeys": [
         "doi:10.1093/ibd/izag230",
@@ -824,7 +824,11 @@
         "doi:10.1016/j.dld.2026.11.035",
         "doi:10.1016/j.ejphar.2026.179659",
         "doi:10.1016/j.tice.2026.104268",
-        "doi:10.3389/fimmu.2026.2012689"
+        "doi:10.3389/fimmu.2026.2012689",
+        "doi:10.3760/cma.j.cn112140-20260725-00583",
+        "doi:10.1093/crocol/otag131",
+        "doi:10.1080/1744666x.2026.2781124",
+        "doi:10.1016/j.inpm.2026.100851"
       ]
     }
   },
@@ -1518,6 +1522,24 @@
       },
       "runId": "uc-exp-1a97591f27e8",
       "window": "2026-12-14 .. 2026-12-16"
+    },
+    {
+      "alerts": 9,
+      "date": "2026-12-16",
+      "errors": 2,
+      "missedDates": [],
+      "providerStatus": {
+        "acg": "no_new_records",
+        "aga": "no_new_records",
+        "bsg": "no_new_records",
+        "clinicaltrials": "ok",
+        "ecco": "no_new_records",
+        "europepmc": "failed",
+        "nice": "no_new_records",
+        "pubmed": "ok"
+      },
+      "runId": "uc-exp-1e14bcbaf97c",
+      "window": "2026-12-15 .. 2026-12-16"
     }
   ],
   "schemaVersion": "uc-provider-state-1.0.0"

@@ -1,6 +1,6 @@
 # UC Evidence-Discovery — Daily Run Report
 
-**Run ID:** `uc-exp-1a97591f27e8` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/49739011036 · **Date:** 2026-12-16
+**Run ID:** `uc-exp-1e14bcbaf97c` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/49916605077 · **Date:** 2026-12-16
 **Run status:** `completed`
 
 > Automated discovery + staging only. Nothing here is clinically approved. All new records are
@@ -11,21 +11,21 @@
 
 | Limit | Ceiling | This run |
 |---|---|---|
-| Internal research | 450s soft / 540s finalize | 197.9s |
+| Internal research | 450s soft / 540s finalize | 91.2s |
 | Discovery queries | 40 | 15 |
 | Records screened | 200 | 28 |
-| New sources accepted | 40 | 10 |
-| Candidate excerpts | 100 | 6 |
+| New sources accepted | 40 | 8 |
+| Candidate excerpts | 100 | 11 |
 | PDFs archived | 0 (policy) | 0 |
 
 ## Dispositions
 
 | Disposition | Count |
 |---|---|
-| accepted | 10 |
-| deferred | 3 |
+| accepted | 8 |
+| deferred | 2 |
 | duplicate | 14 |
-| rejected | 1 |
+| rejected | 4 |
 
 ## QA
 
@@ -36,12 +36,12 @@
 
 ```json
 {
-  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-546/CLM-578 onward.",
+  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-555/CLM-590 onward.",
   "topicId": "T-UCX-03",
   "searchId": null,
   "cursor": 0,
-  "firstNewSourceId": "SRC-546",
-  "firstNewClaimId": "CLM-578",
+  "firstNewSourceId": "SRC-555",
+  "firstNewClaimId": "CLM-590",
   "doNot": [
     "approve any source or claim",
     "download a PDF whose redistribution licence is not established",
