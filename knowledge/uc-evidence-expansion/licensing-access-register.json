@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-1e14bcbaf97c",
-  "generatedAt": "2026-12-16T22:07:32Z",
+  "runId": "uc-exp-972f447ff9cf",
+  "generatedAt": "2026-12-17T18:53:01Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -9187,6 +9187,292 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-16",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-556",
+      "title": "Patient-derived pro-inflammatory Streptococcus mutans from ulcerative colitis oral cavity exacerbates intestinal inflammation through the gut microbiota-S-equol-ERβ axis",
+      "canonicalUrl": "https://doi.org/10.1136/gutjnl-2026-338875",
+      "doi": "10.1136/gutjnl-2026-338875",
+      "pubmedId": "43199180",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-557",
+      "title": "Healthcare Resource Utilization and Medical Costs in Patients with Ulcerative Colitis on Advanced Therapies: A Retrospective Analysis of German Healthcare Claims Data",
+      "canonicalUrl": "https://doi.org/10.1055/a-2954-7949",
+      "doi": "10.1055/a-2954-7949",
+      "pubmedId": "43198932",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-558",
+      "title": "IL-10 autoantibodies, HLA-DRB1*01:03, and clinical phenotype in inflammatory bowel disease: a genotype-immunotype-phenotype association study",
+      "canonicalUrl": "https://doi.org/10.1016/S2468-1253(26)00276-1",
+      "doi": "10.1016/S2468-1253(26)00276-1",
+      "pubmedId": "43198567",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-559",
+      "title": "Evidence for treatment targets in ulcerative colitis: a systematic review and evidence map informing STRIDE-III",
+      "canonicalUrl": "https://doi.org/10.1016/S2468-1253(26)00295-5",
+      "doi": "10.1016/S2468-1253(26)00295-5",
+      "pubmedId": "43198565",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-560",
+      "title": "Zinc gluconate supplementation improves zinc status but does not increase leukocyte metallothionein-1 (MT1G) gene expression in patients with ulcerative colitis: a non-randomized single-blind intervention study",
+      "canonicalUrl": "https://doi.org/10.1007/s10534-026-00910-x",
+      "doi": "10.1007/s10534-026-00910-x",
+      "pubmedId": "43197261",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-561",
+      "title": "STOpping PPI Therapy in Inactive IBD Study (STOP-IT): A Feasibility Study",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07691138",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-562",
+      "title": "Eudragit S100/RL100 pH-Responsive Nanoparticles of Etoricoxib: Exploring a Formulation Approach to the COX-2 Paradox in Ulcerative Colitis",
+      "canonicalUrl": "https://doi.org/10.1080/1061186X.2026.2781577",
+      "doi": "10.1080/1061186X.2026.2781577",
+      "pubmedId": "43203133",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-563",
+      "title": "Attenuation of Ulcerative Colitis through Gut Microbiota Modulation and IL-6/STAT3 Signaling Inhibition by Probiotic Strains BLa80 and LRa05",
+      "canonicalUrl": "https://doi.org/10.1021/acs.jafc.6c05113",
+      "doi": "10.1021/acs.jafc.6c05113",
+      "pubmedId": "43202513",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-564",
+      "title": "Carboxymethyl Chitosan-Procyanidin Nanoparticles Integrating Probiotic Delivery for Ulcerative Colitis Prevention",
+      "canonicalUrl": "https://doi.org/10.34133/bmr.0457",
+      "doi": "10.34133/bmr.0457",
+      "pubmedId": "43201467",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-565",
+      "title": "Pharmacological Enhancement of MicroRNA-124 in Inflammatory Bowel Disease: The Emerging Role of Obefazimod",
+      "canonicalUrl": "https://doi.org/10.1007/s40291-026-00894-x",
+      "doi": "10.1007/s40291-026-00894-x",
+      "pubmedId": "43199737",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-566",
+      "title": "Pharmacokinetics-based comprehensive strategy to identify bioactive components of Wuji Wan against ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.3389/fmed.2026.1909942",
+      "doi": "10.3389/fmed.2026.1909942",
+      "pubmedId": "43201960",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-567",
+      "title": "Targeting the oral-gut microbiota-immune axis in inflammatory bowel disease: probiotics, prebiotics, synbiotics, and postbiotics",
+      "canonicalUrl": "https://doi.org/10.3389/fcimb.2026.1983283",
+      "doi": "10.3389/fcimb.2026.1983283",
+      "pubmedId": "43201508",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-568",
+      "title": "Severe ulcerative colitis flare precipitating Guillain-Barré syndrome: a case report and literature review",
+      "canonicalUrl": "https://doi.org/10.1186/s12883-026-05438-8",
+      "doi": "10.1186/s12883-026-05438-8",
+      "pubmedId": "43199878",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-17",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
