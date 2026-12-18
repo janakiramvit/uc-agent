@@ -1,12 +1,6 @@
 {
   "alerts": [
     {
-      "code": "NO_NEW_RECORDS",
-      "level": "INFO",
-      "message": "provider healthy (wide-window canary returned 6); no new matching records in 2026-12-15 .. 2026-12-17",
-      "provider": "bsg"
-    },
-    {
       "code": "ACCESS_LIMITED",
       "level": "WARNING",
       "message": "gastro.org: robots.txt disallows automated access to /guidelines/; covered via other channel only",
@@ -15,13 +9,13 @@
     {
       "code": "NO_NEW_RECORDS",
       "level": "INFO",
-      "message": "provider healthy (wide-window canary returned 11); no new matching records in 2026-12-15 .. 2026-12-17",
+      "message": "provider healthy (wide-window canary returned 11); no new matching records in 2026-12-16 .. 2026-12-18",
       "provider": "aga"
     },
     {
       "code": "NO_NEW_RECORDS",
       "level": "INFO",
-      "message": "provider healthy (wide-window canary returned 7); no new matching records in 2026-12-15 .. 2026-12-17",
+      "message": "provider healthy (wide-window canary returned 7); no new matching records in 2026-12-16 .. 2026-12-18",
       "provider": "acg"
     },
     {
@@ -33,23 +27,23 @@
     {
       "code": "NO_NEW_RECORDS",
       "level": "INFO",
-      "message": "provider healthy (wide-window canary returned 8); no new matching records in 2026-12-15 .. 2026-12-17",
+      "message": "provider healthy (wide-window canary returned 8); no new matching records in 2026-12-16 .. 2026-12-18",
       "provider": "ecco"
     },
     {
       "code": "NO_NEW_RECORDS",
       "level": "INFO",
-      "message": "provider healthy (wide-window canary returned 2); no new matching records in 2026-12-15 .. 2026-12-17",
+      "message": "provider healthy (wide-window canary returned 2); no new matching records in 2026-12-16 .. 2026-12-18",
       "provider": "nice"
     },
     {
-      "code": "WINDOW_NOT_COMPLETE",
-      "level": "WARNING",
-      "message": "window not fully retrieved/screened; the cutoff advanced only over complete days and the rest continues next run",
-      "provider": "europepmc"
+      "code": "NO_NEW_RECORDS",
+      "level": "INFO",
+      "message": "provider healthy (wide-window canary returned 6); no new matching records in 2026-12-16 .. 2026-12-18",
+      "provider": "bsg"
     }
   ],
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "missedDates": [],
   "providers": {
     "acg": {
@@ -72,10 +66,10 @@
       "notes": [],
       "provider": "acg",
       "queries": [
-        "site:gi.org (robots-permitting listing; window 2026-12-15..2026-12-17) | (\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Am J Gastroenterol\"[ta])",
-        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Am J Gastroenterol\"[ta])  [edat 2026/12/15..2026/12/15]",
+        "site:gi.org (robots-permitting listing; window 2026-12-16..2026-12-18) | (\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Am J Gastroenterol\"[ta])",
         "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Am J Gastroenterol\"[ta])  [edat 2026/12/16..2026/12/16]",
-        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Am J Gastroenterol\"[ta])  [edat 2026/12/17..2026/12/17]"
+        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Am J Gastroenterol\"[ta])  [edat 2026/12/17..2026/12/17]",
+        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Am J Gastroenterol\"[ta])  [edat 2026/12/18..2026/12/18]"
       ],
       "records_screened": 0,
       "rejected": 0,
@@ -84,8 +78,8 @@
       "searches_attempted": 4,
       "searches_failed": 0,
       "status": "no_new_records",
-      "window": "2026-12-15 .. 2026-12-17",
-      "zero_reason": "provider healthy (wide-window canary returned 7); no new matching records in 2026-12-15 .. 2026-12-17"
+      "window": "2026-12-16 .. 2026-12-18",
+      "zero_reason": "provider healthy (wide-window canary returned 7); no new matching records in 2026-12-16 .. 2026-12-18"
     },
     "aga": {
       "accepted": 0,
@@ -110,9 +104,9 @@
       "provider": "aga",
       "queries": [
         "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND (\"Gastroenterology\"[ta] OR \"Clin Gastroenterol Hepatol\"[ta]) AND (AGA[tiab] OR \"American Gastroenterological Association\"[tiab]))",
-        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND (\"Gastroenterology\"[ta] OR \"Clin Gastroenterol Hepatol\"[ta]) AND (AGA[tiab] OR \"American Gastroenterological Association\"[tiab]))  [edat 2026/12/15..2026/12/15]",
         "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND (\"Gastroenterology\"[ta] OR \"Clin Gastroenterol Hepatol\"[ta]) AND (AGA[tiab] OR \"American Gastroenterological Association\"[tiab]))  [edat 2026/12/16..2026/12/16]",
-        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND (\"Gastroenterology\"[ta] OR \"Clin Gastroenterol Hepatol\"[ta]) AND (AGA[tiab] OR \"American Gastroenterological Association\"[tiab]))  [edat 2026/12/17..2026/12/17]"
+        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND (\"Gastroenterology\"[ta] OR \"Clin Gastroenterol Hepatol\"[ta]) AND (AGA[tiab] OR \"American Gastroenterological Association\"[tiab]))  [edat 2026/12/17..2026/12/17]",
+        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND (\"Gastroenterology\"[ta] OR \"Clin Gastroenterol Hepatol\"[ta]) AND (AGA[tiab] OR \"American Gastroenterological Association\"[tiab]))  [edat 2026/12/18..2026/12/18]"
       ],
       "records_screened": 0,
       "rejected": 0,
@@ -121,8 +115,8 @@
       "searches_attempted": 3,
       "searches_failed": 0,
       "status": "no_new_records",
-      "window": "2026-12-15 .. 2026-12-17",
-      "zero_reason": "provider healthy (wide-window canary returned 11); no new matching records in 2026-12-15 .. 2026-12-17"
+      "window": "2026-12-16 .. 2026-12-18",
+      "zero_reason": "provider healthy (wide-window canary returned 11); no new matching records in 2026-12-16 .. 2026-12-18"
     },
     "bsg": {
       "accepted": 0,
@@ -144,10 +138,10 @@
       "notes": [],
       "provider": "bsg",
       "queries": [
-        "site:www.bsg.org.uk (robots-permitting listing; window 2026-12-15..2026-12-17) | (\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Gut\"[ta] AND (\"British Society of Gastroenterology\"[tiab] OR BSG[tiab]))",
-        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Gut\"[ta] AND (\"British Society of Gastroenterology\"[tiab] OR BSG[tiab]))  [edat 2026/12/15..2026/12/15]",
+        "site:www.bsg.org.uk (robots-permitting listing; window 2026-12-16..2026-12-18) | (\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Gut\"[ta] AND (\"British Society of Gastroenterology\"[tiab] OR BSG[tiab]))",
         "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Gut\"[ta] AND (\"British Society of Gastroenterology\"[tiab] OR BSG[tiab]))  [edat 2026/12/16..2026/12/16]",
-        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Gut\"[ta] AND (\"British Society of Gastroenterology\"[tiab] OR BSG[tiab]))  [edat 2026/12/17..2026/12/17]"
+        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Gut\"[ta] AND (\"British Society of Gastroenterology\"[tiab] OR BSG[tiab]))  [edat 2026/12/17..2026/12/17]",
+        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Gut\"[ta] AND (\"British Society of Gastroenterology\"[tiab] OR BSG[tiab]))  [edat 2026/12/18..2026/12/18]"
       ],
       "records_screened": 0,
       "rejected": 0,
@@ -156,43 +150,46 @@
       "searches_attempted": 4,
       "searches_failed": 0,
       "status": "no_new_records",
-      "window": "2026-12-15 .. 2026-12-17",
-      "zero_reason": "provider healthy (wide-window canary returned 6); no new matching records in 2026-12-15 .. 2026-12-17"
+      "window": "2026-12-16 .. 2026-12-18",
+      "zero_reason": "provider healthy (wide-window canary returned 6); no new matching records in 2026-12-16 .. 2026-12-18"
     },
     "clinicaltrials": {
-      "accepted": 1,
+      "accepted": 11,
       "access_limits": [],
       "advanced_cutoff": true,
-      "canary_hits": 556,
+      "canary_hits": 560,
       "claims_extracted": 0,
       "deferred": 0,
       "deferred_reasons": {},
       "duplicate_reasons": {
-        "duplicate_trial_id": 11
+        "duplicate_trial_id": 8
       },
-      "duplicates": 11,
+      "duplicates": 8,
       "duplicates_cross": 0,
-      "duplicates_prior": 11,
+      "duplicates_prior": 8,
       "error": null,
       "evidence_type": "ongoing_trial",
-      "hit_count": 12,
+      "hit_count": 22,
       "label": "ClinicalTrials.gov",
       "not_screened_limit": 0,
       "notes": [],
       "provider": "clinicaltrials",
       "queries": [
-        "cond=ulcerative colitis; AREA[LastUpdatePostDate]RANGE[2026-12-15,2026-12-15]",
         "cond=ulcerative colitis; AREA[LastUpdatePostDate]RANGE[2026-12-16,2026-12-16]",
-        "cond=ulcerative colitis; AREA[LastUpdatePostDate]RANGE[2026-12-17,2026-12-17]"
+        "cond=ulcerative colitis; AREA[LastUpdatePostDate]RANGE[2026-12-17,2026-12-17]",
+        "cond=ulcerative colitis; AREA[LastUpdatePostDate]RANGE[2026-12-18,2026-12-18]"
       ],
-      "records_screened": 12,
-      "rejected": 0,
-      "rejected_reasons": {},
-      "results_returned": 12,
+      "records_screened": 22,
+      "rejected": 3,
+      "rejected_reasons": {
+        "not_relevant": 2,
+        "out_of_scope": 1
+      },
+      "results_returned": 22,
       "searches_attempted": 3,
       "searches_failed": 0,
       "status": "ok",
-      "window": "2026-12-15 .. 2026-12-17",
+      "window": "2026-12-16 .. 2026-12-18",
       "zero_reason": null
     },
     "ecco": {
@@ -218,9 +215,9 @@
       "provider": "ecco",
       "queries": [
         "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"J Crohns Colitis\"[ta])",
-        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"J Crohns Colitis\"[ta])  [edat 2026/12/15..2026/12/15]",
         "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"J Crohns Colitis\"[ta])  [edat 2026/12/16..2026/12/16]",
-        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"J Crohns Colitis\"[ta])  [edat 2026/12/17..2026/12/17]"
+        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"J Crohns Colitis\"[ta])  [edat 2026/12/17..2026/12/17]",
+        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"J Crohns Colitis\"[ta])  [edat 2026/12/18..2026/12/18]"
       ],
       "records_screened": 0,
       "rejected": 0,
@@ -229,32 +226,32 @@
       "searches_attempted": 3,
       "searches_failed": 0,
       "status": "no_new_records",
-      "window": "2026-12-15 .. 2026-12-17",
-      "zero_reason": "provider healthy (wide-window canary returned 8); no new matching records in 2026-12-15 .. 2026-12-17"
+      "window": "2026-12-16 .. 2026-12-18",
+      "zero_reason": "provider healthy (wide-window canary returned 8); no new matching records in 2026-12-16 .. 2026-12-18"
     },
     "europepmc": {
       "accepted": 0,
       "access_limits": [],
-      "advanced_cutoff": false,
-      "canary_hits": 15125,
+      "advanced_cutoff": true,
+      "canary_hits": 15152,
       "claims_extracted": 0,
-      "deferred": 42,
+      "deferred": 59,
       "deferred_reasons": {
-        "missing_required_metadata": 42
+        "missing_required_metadata": 59
       },
       "duplicate_reasons": {
-        "cross_provider_duplicate": 20,
+        "cross_provider_duplicate": 19,
         "duplicate_doi": 119,
-        "duplicate_previously_rejected": 68
+        "duplicate_previously_rejected": 176
       },
-      "duplicates": 207,
-      "duplicates_cross": 20,
-      "duplicates_prior": 187,
+      "duplicates": 314,
+      "duplicates_cross": 19,
+      "duplicates_prior": 295,
       "error": null,
       "evidence_type": "published_study",
-      "hit_count": 479,
+      "hit_count": 478,
       "label": "Europe PMC",
-      "not_screened_limit": 90,
+      "not_screened_limit": 0,
       "notes": [],
       "provider": "europepmc",
       "queries": [
@@ -273,17 +270,17 @@
         "(\"ulcerative colitis\" OR \"colitis, ulcerative\") AND (FIRST_IDATE:[2026-12-14 TO 2026-12-14]) NOT SRC:PPR",
         "(\"ulcerative colitis\" OR \"colitis, ulcerative\") AND (FIRST_IDATE:[2026-12-15 TO 2026-12-15]) NOT SRC:PPR"
       ],
-      "records_screened": 369,
-      "rejected": 140,
+      "records_screened": 459,
+      "rejected": 105,
       "rejected_reasons": {
-        "not_relevant": 138,
+        "not_relevant": 103,
         "out_of_scope": 2
       },
-      "results_returned": 479,
+      "results_returned": 478,
       "searches_attempted": 37,
       "searches_failed": 0,
-      "status": "partial",
-      "window": "2026-12-02 .. 2026-12-15; catching up 7 missed day(s); gap longer than the catch-up slice; continues next run",
+      "status": "ok",
+      "window": "2026-12-02 .. 2026-12-15; catching up 8 missed day(s); gap longer than the catch-up slice; continues next run",
       "zero_reason": null
     },
     "nice": {
@@ -306,7 +303,7 @@
       "notes": [],
       "provider": "nice",
       "queries": [
-        "site:www.nice.org.uk (robots-permitting listing; window 2026-12-15..2026-12-17)"
+        "site:www.nice.org.uk (robots-permitting listing; window 2026-12-16..2026-12-18)"
       ],
       "records_screened": 0,
       "rejected": 0,
@@ -315,62 +312,61 @@
       "searches_attempted": 2,
       "searches_failed": 0,
       "status": "no_new_records",
-      "window": "2026-12-15 .. 2026-12-17",
-      "zero_reason": "provider healthy (wide-window canary returned 2); no new matching records in 2026-12-15 .. 2026-12-17"
+      "window": "2026-12-16 .. 2026-12-18",
+      "zero_reason": "provider healthy (wide-window canary returned 2); no new matching records in 2026-12-16 .. 2026-12-18"
     },
     "pubmed": {
-      "accepted": 12,
+      "accepted": 4,
       "access_limits": [],
       "advanced_cutoff": true,
-      "canary_hits": 4584,
-      "claims_extracted": 12,
+      "canary_hits": 4579,
+      "claims_extracted": 4,
       "deferred": 2,
       "deferred_reasons": {
         "no_usable_abstract": 2
       },
       "duplicate_reasons": {
-        "cross_provider_duplicate": 2,
-        "duplicate_doi": 9,
-        "duplicate_previously_rejected": 5
+        "duplicate_doi": 19,
+        "duplicate_previously_rejected": 7
       },
-      "duplicates": 16,
-      "duplicates_cross": 2,
-      "duplicates_prior": 14,
+      "duplicates": 26,
+      "duplicates_cross": 0,
+      "duplicates_prior": 26,
       "error": null,
       "evidence_type": "published_study",
-      "hit_count": 33,
+      "hit_count": 37,
       "label": "PubMed/MEDLINE",
       "not_screened_limit": 0,
       "notes": [],
       "provider": "pubmed",
       "queries": [
-        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms])  [edat 2026/12/15..2026/12/15]",
         "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms])  [edat 2026/12/16..2026/12/16]",
-        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms])  [edat 2026/12/17..2026/12/17]"
+        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms])  [edat 2026/12/17..2026/12/17]",
+        "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms])  [edat 2026/12/18..2026/12/18]"
       ],
-      "records_screened": 31,
-      "rejected": 3,
+      "records_screened": 37,
+      "rejected": 5,
       "rejected_reasons": {
-        "not_relevant": 3
+        "not_relevant": 5
       },
-      "results_returned": 33,
+      "results_returned": 37,
       "searches_attempted": 6,
       "searches_failed": 0,
       "status": "ok",
-      "window": "2026-12-15 .. 2026-12-17",
+      "window": "2026-12-16 .. 2026-12-18",
       "zero_reason": null
     }
   },
-  "runId": "uc-exp-972f447ff9cf",
+  "runId": "uc-exp-987e61513c99",
   "schema": "uc-provider-funnel/1",
   "totals": {
-    "accepted": 13,
-    "claims_extracted": 12,
-    "deferred": 44,
-    "duplicates": 234,
-    "records_screened": 412,
-    "rejected": 143,
-    "results_returned": 524,
+    "accepted": 15,
+    "claims_extracted": 4,
+    "deferred": 61,
+    "duplicates": 348,
+    "records_screened": 518,
+    "rejected": 113,
+    "results_returned": 537,
     "searches_attempted": 62
   }
 }
