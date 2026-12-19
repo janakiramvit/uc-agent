@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-987e61513c99",
-  "generatedAt": "2026-12-18T18:42:16Z",
+  "runId": "uc-exp-ae219d05ff99",
+  "generatedAt": "2026-12-19T18:13:03Z",
   "questionTreeSource": {
     "file": "uc_39_question_tree.json",
     "title": "Ulcerative-colitis public Reddit demand: validated 39-node question tree",
@@ -82,7 +82,7 @@
   "nextRecommendedTopic": {
     "topicId": "T-UCX-03",
     "setBy": "automated-runner",
-    "at": "2026-12-18T18:42:16Z"
+    "at": "2026-12-19T18:13:03Z"
   },
   "coverageByNode": [
     {
@@ -424,6 +424,11 @@
       "runId": "uc-exp-987e61513c99",
       "topicId": "T-UCX-03",
       "at": "2026-12-18T18:42:16Z"
+    },
+    {
+      "runId": "uc-exp-ae219d05ff99",
+      "topicId": "T-UCX-03",
+      "at": "2026-12-19T18:13:03Z"
     }
   ]
 }

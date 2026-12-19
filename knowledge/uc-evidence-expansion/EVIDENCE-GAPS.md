@@ -1,6 +1,6 @@
 # UC Evidence Gaps (auto-maintained)
 
-_Last updated 2026-12-18 by run `uc-exp-987e61513c99`._
+_Last updated 2026-12-19 by run `uc-exp-ae219d05ff99`._
 
 This file is regenerated each automated run. Gap analysis beyond keyword coverage
 `requires_human_review`. See `question-coverage-map.json` for the topic roadmap.

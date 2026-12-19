@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-987e61513c99",
-  "generatedAt": "2026-12-18T18:42:16Z",
+  "runId": "uc-exp-ae219d05ff99",
+  "generatedAt": "2026-12-19T18:13:03Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -9803,6 +9803,50 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-18",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-586",
+      "title": "Bupleurum chinense DC. polysaccharides ameliorate DSS-induced ulcerative colitis by regulating gut microbiota and tryptophan metabolism-AhR/NF-κB axis",
+      "canonicalUrl": "https://doi.org/10.1016/j.ijbiomac.2026.155717",
+      "doi": "10.1016/j.ijbiomac.2026.155717",
+      "pubmedId": "43211955",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-19",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-587",
+      "title": "Lemairamin attenuates ulcerative colitis in mice, with reduced colonic inflammatory signaling and changes in gut microbial composition and fecal metabolite profiles",
+      "canonicalUrl": "https://doi.org/10.1016/j.phymed.2026.159037",
+      "doi": "10.1016/j.phymed.2026.159037",
+      "pubmedId": "43211225",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-19",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
