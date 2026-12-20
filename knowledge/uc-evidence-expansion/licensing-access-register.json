@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-ae219d05ff99",
-  "generatedAt": "2026-12-19T18:13:03Z",
+  "runId": "uc-exp-fea55464614c",
+  "generatedAt": "2026-12-20T18:12:22Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -9847,6 +9847,94 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-19",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-589",
+      "title": "Astragalus polysaccharide alleviates ulcerative colitis via remodeling gut microbiota and TCR repertoire to enhance immune memory in mice",
+      "canonicalUrl": "https://doi.org/10.1016/j.jep.2026.122830",
+      "doi": "10.1016/j.jep.2026.122830",
+      "pubmedId": "43216626",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-20",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-590",
+      "title": "Child-friendly monitoring: innovations in intestinal ultrasound for pediatric inflammatory bowel disease",
+      "canonicalUrl": "https://doi.org/10.1080/17474124.2026.2782723",
+      "doi": "10.1080/17474124.2026.2782723",
+      "pubmedId": "43215978",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-20",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-591",
+      "title": "Licoisoflavone A alleviates ulcerative colitis by dual targeting",
+      "canonicalUrl": "https://doi.org/10.1002/imt2.70209",
+      "doi": "10.1002/imt2.70209",
+      "pubmedId": "43214267",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-20",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-592",
+      "title": "miR-21 and miR-146 as blood biomarkers in ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.jtumed.2026.11.008",
+      "doi": "10.1016/j.jtumed.2026.11.008",
+      "pubmedId": "43214402",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-20",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
