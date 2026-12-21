@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-fea55464614c",
-  "generatedAt": "2026-12-20T18:12:22Z",
+  "runId": "uc-exp-72de3e0c81a5",
+  "generatedAt": "2026-12-21T21:59:06Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -3164,6 +3164,41 @@
       "pubmedId": "43214402",
       "doi": "10.1016/j.jtumed.2026.11.008",
       "canonicalUrl": "https://doi.org/10.1016/j.jtumed.2026.11.008",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-594",
+      "pubmedId": "",
+      "doi": "",
+      "canonicalUrl": "https://www.bsg.org.uk/clinical-resource/bsg-bspghan-2026-ibd-transition-guideline",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-595",
+      "pubmedId": "43221239",
+      "doi": "10.1002/jpn3.70729",
+      "canonicalUrl": "https://doi.org/10.1002/jpn3.70729",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-596",
+      "pubmedId": "43218733",
+      "doi": "10.1007/s10565-026-10279-9",
+      "canonicalUrl": "https://doi.org/10.1007/s10565-026-10279-9",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-597",
+      "pubmedId": "",
+      "doi": "",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07686081",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-598",
+      "pubmedId": "",
+      "doi": "",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT05528510",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],

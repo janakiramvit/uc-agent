@@ -1,7 +1,7 @@
 {
   "discoveryStartDate": "2026-11-10",
-  "lastRunDate": "2026-12-20",
-  "lastRunId": "uc-exp-fea55464614c",
+  "lastRunDate": "2026-12-21",
+  "lastRunId": "uc-exp-72de3e0c81a5",
   "providers": {
     "acg": {
       "consecutiveFailures": 0,
@@ -12,8 +12,8 @@
         "https://www.doi.org/10.14309/ajg.0000000000003463"
       ],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-20",
-      "lastSuccessfulRunAt": "2026-12-20T18:12:22Z",
+      "lastSuccessfulCutoff": "2026-12-21",
+      "lastSuccessfulRunAt": "2026-12-21T21:59:06Z",
       "recentHitCounts": [
         0,
         0,
@@ -38,8 +38,8 @@
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-20",
-      "lastSuccessfulRunAt": "2026-12-20T18:12:22Z",
+      "lastSuccessfulCutoff": "2026-12-21",
+      "lastSuccessfulRunAt": "2026-12-21T21:59:06Z",
       "recentHitCounts": [
         0,
         0,
@@ -63,14 +63,15 @@
       "consecutiveIncomplete": 0,
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [
+        "https://www.bsg.org.uk/clinical-resource/bsg-bspghan-2026-ibd-transition-guideline",
         "https://www.bsg.org.uk/clinical-resource/bsg-guidance-on-ibd-during-covid",
         "https://www.bsg.org.uk/clinical-resource/bsg-guidelines-on-colorectal-surveillance-in-ibd",
         "https://www.bsg.org.uk/clinical-resource/bsg-guidelines-on-ibd-in-adults-2025",
         "https://www.bsg.org.uk/clinical-resource/consensus-guideline-genomic-diagnosis-ibd"
       ],
-      "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-20",
-      "lastSuccessfulRunAt": "2026-12-20T18:12:22Z",
+      "lastStatus": "ok",
+      "lastSuccessfulCutoff": "2026-12-21",
+      "lastSuccessfulRunAt": "2026-12-21T21:59:06Z",
       "recentHitCounts": [
         0,
         0,
@@ -85,7 +86,7 @@
         0,
         0,
         0,
-        0
+        1
       ],
       "rejectedKeys": []
     },
@@ -95,10 +96,9 @@
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
       "lastStatus": "ok",
-      "lastSuccessfulCutoff": "2026-12-20",
-      "lastSuccessfulRunAt": "2026-12-20T18:12:22Z",
+      "lastSuccessfulCutoff": "2026-12-21",
+      "lastSuccessfulRunAt": "2026-12-21T21:59:06Z",
       "recentHitCounts": [
-        11,
         2,
         6,
         9,
@@ -111,7 +111,8 @@
         12,
         22,
         21,
-        19
+        19,
+        5
       ],
       "rejectedKeys": [
         "nct:NCT07980570",
@@ -125,8 +126,8 @@
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-20",
-      "lastSuccessfulRunAt": "2026-12-20T18:12:22Z",
+      "lastSuccessfulCutoff": "2026-12-21",
+      "lastSuccessfulRunAt": "2026-12-21T21:59:06Z",
       "recentHitCounts": [
         0,
         0,
@@ -147,15 +148,14 @@
     },
     "europepmc": {
       "consecutiveFailures": 0,
-      "consecutiveIncomplete": 1,
+      "consecutiveIncomplete": 0,
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
-      "lastStatus": "partial",
-      "lastSuccessfulCutoff": "2026-12-19",
-      "lastSuccessfulRunAt": "2026-12-19T18:13:03Z",
+      "lastStatus": "ok",
+      "lastSuccessfulCutoff": "2026-12-21",
+      "lastSuccessfulRunAt": "2026-12-21T21:59:06Z",
       "lastZeroDate": "2026-11-11",
       "recentHitCounts": [
-        184,
         231,
         368,
         392,
@@ -168,7 +168,8 @@
         479,
         478,
         418,
-        88
+        88,
+        300
       ],
       "rejectedKeys": [
         "doi:10.1111/1440-1681.70164",
@@ -833,7 +834,26 @@
         "doi:10.3389/fphar.2026.1984540",
         "doi:10.3389/fimmu.2026.1880373",
         "doi:10.1055/s-0046-1829352",
-        "doi:10.1186/s12887-026-07745-y"
+        "doi:10.1186/s12887-026-07745-y",
+        "doi:10.1042/bcj20250134",
+        "doi:10.1016/j.jnha.2026.101065",
+        "doi:10.2147/dddt.s660783",
+        "doi:10.1080/19490976.2026.2776987",
+        "doi:10.1080/19490976.2026.2777036",
+        "doi:10.1177/10732748261518071",
+        "doi:10.1186/s41687-026-01195-x",
+        "doi:10.1007/s10571-026-01831-6",
+        "doi:10.1002/14651858.cd015886",
+        "doi:10.1186/s41927-026-00699-9",
+        "doi:10.1186/s13578-026-01651-7",
+        "doi:10.1016/j.eclinm.2026.104404",
+        "doi:10.1016/j.radcr.2026.11.046",
+        "doi:10.1016/j.prp.2026.156775",
+        "doi:10.1016/j.isci.2026.118409",
+        "doi:10.5937/jomb0-63357",
+        "doi:10.3390/oral6020044",
+        "doi:10.1177/20552076261508398",
+        "doi:10.3389/fendo.2026.1944507"
       ]
     },
     "nice": {
@@ -845,8 +865,8 @@
         "https://www.nice.org.uk/guidance/qs81"
       ],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-20",
-      "lastSuccessfulRunAt": "2026-12-20T18:12:22Z",
+      "lastSuccessfulCutoff": "2026-12-21",
+      "lastSuccessfulRunAt": "2026-12-21T21:59:06Z",
       "recentHitCounts": [
         0,
         0,
@@ -871,10 +891,9 @@
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
       "lastStatus": "ok",
-      "lastSuccessfulCutoff": "2026-12-20",
-      "lastSuccessfulRunAt": "2026-12-20T18:12:22Z",
+      "lastSuccessfulCutoff": "2026-12-21",
+      "lastSuccessfulRunAt": "2026-12-21T21:59:06Z",
       "recentHitCounts": [
-        22,
         17,
         19,
         28,
@@ -887,7 +906,8 @@
         33,
         37,
         23,
-        15
+        15,
+        11
       ],
       "rejectedKeys": [
         "doi:10.1093/ibd/izag230",
@@ -1835,6 +1855,24 @@
       },
       "runId": "uc-exp-fea55464614c",
       "window": "2026-12-18 .. 2026-12-20"
+    },
+    {
+      "alerts": 6,
+      "date": "2026-12-21",
+      "errors": 0,
+      "missedDates": [],
+      "providerStatus": {
+        "acg": "no_new_records",
+        "aga": "no_new_records",
+        "bsg": "ok",
+        "clinicaltrials": "ok",
+        "ecco": "no_new_records",
+        "europepmc": "ok",
+        "nice": "no_new_records",
+        "pubmed": "ok"
+      },
+      "runId": "uc-exp-72de3e0c81a5",
+      "window": "2026-12-19 .. 2026-12-21"
     }
   ],
   "schemaVersion": "uc-provider-state-1.0.0"
