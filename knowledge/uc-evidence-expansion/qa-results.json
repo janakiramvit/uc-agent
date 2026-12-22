@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.1.0",
-  "runId": "uc-exp-72de3e0c81a5",
-  "generatedAt": "2026-12-21T21:59:07Z",
+  "runId": "uc-exp-4bf5096f5c30",
+  "generatedAt": "2026-12-22T20:16:56Z",
   "disclaimer": "Automated QA only. Automated QA does NOT constitute clinical approval.",
   "summary": {
     "total": 19,
@@ -13,7 +13,7 @@
       "id": "QA-01",
       "check": "Every candidate claim references a known source",
       "result": "PASS",
-      "detail": "389 claims / 456 sources"
+      "detail": "408 claims / 472 sources"
     },
     {
       "id": "QA-02",
@@ -103,7 +103,7 @@
       "id": "QA-16",
       "check": "No candidate claim is attached to a trial registry source (trials are never treatment-effect claims)",
       "result": "PASS",
-      "detail": "134 trial source(s)"
+      "detail": "136 trial source(s)"
     },
     {
       "id": "QA-17",

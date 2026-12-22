@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-72de3e0c81a5",
-  "generatedAt": "2026-12-21T21:59:06Z",
+  "runId": "uc-exp-4bf5096f5c30",
+  "generatedAt": "2026-12-22T20:16:55Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -10044,6 +10044,358 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-21",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-600",
+      "title": "When inflammation meets dysmotility: Megacolon in ulcerative colitis and myotonic dystrophy",
+      "canonicalUrl": "https://doi.org/10.1002/jpr3.70317",
+      "doi": "10.1002/jpr3.70317",
+      "pubmedId": "43225673",
+      "statedLicence": "cc by",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-601",
+      "title": "Clinical factors associated with hospitalization costs in patients with active ulcerative colitis: a single-center retrospective study",
+      "canonicalUrl": "https://doi.org/10.3389/fpubh.2026.1997316",
+      "doi": "10.3389/fpubh.2026.1997316",
+      "pubmedId": "43225166",
+      "statedLicence": "cc by",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-602",
+      "title": "TAFRO syndrome arising in a patient with ulcerative colitis: a case suggesting immunological heterogeneity",
+      "canonicalUrl": "https://doi.org/10.1093/mrcr/rxag133",
+      "doi": "10.1093/mrcr/rxag133",
+      "pubmedId": "43226624",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-603",
+      "title": "Microvascular flow imaging with MV-Flow outperforms color Doppler for identifying endoscopic remission in ulcerative colitis: FLOW trial",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag274",
+      "doi": "10.1093/ibd/izag274",
+      "pubmedId": "43226469",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-604",
+      "title": "A Double-blind, Randomized, Multicenter, Parallel, Placebo-controlled Clinical Study to Evaluate the Efficacy, Safety and Tolerability of Tacrolimus Lipid Suspension for Enema in Adult Subjects With Mild to Moderately Active Left-sided/Distal Ulcerative Colitis Who Had an Inadequate Response to the Treatment",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06867042",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-605",
+      "title": "Aquamin® for Prevention of Ulcerative Colitis J-Pouch-associate Intestinal Inflammation",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07501078",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-606",
+      "title": "Budd-chiari syndrome associated with cytomegalovirus colitis in a patient with ulcerative colitis: a case report",
+      "canonicalUrl": "https://doi.org/10.1080/20565623.2026.2779862",
+      "doi": "10.1080/20565623.2026.2779862",
+      "pubmedId": "43223569",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-607",
+      "title": "Effectiveness and safety of etrasimod in moderate to severe ulcerative colitis: a retrospective observational pharmacological real-world multicenter Italian study",
+      "canonicalUrl": "https://doi.org/10.1080/17474124.2026.2779292",
+      "doi": "10.1080/17474124.2026.2779292",
+      "pubmedId": "43224954",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-608",
+      "title": "Integrated genetic and single-cell analyses characterize genetic correlations and cellular contexts in ulcerative colitis and three psychiatric disorders",
+      "canonicalUrl": "https://doi.org/10.1016/j.pnpbp.2026.112060",
+      "doi": "10.1016/j.pnpbp.2026.112060",
+      "pubmedId": "43223442",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-609",
+      "title": "Codonopsis Radix polysaccharide A attenuates macrophage inflammatory activation: Involvement of TREM-1 signaling and screening of CPA-derived oligosaccharide fractions",
+      "canonicalUrl": "https://doi.org/10.1016/j.ijbiomac.2026.155708",
+      "doi": "10.1016/j.ijbiomac.2026.155708",
+      "pubmedId": "43223405",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-610",
+      "title": "Immunological pathogenesis of extraintestinal manifestations of ulcerative colitis: Focus on gut tissue-resident memory T cells",
+      "canonicalUrl": "https://doi.org/10.1016/j.mucimm.2026.100445",
+      "doi": "10.1016/j.mucimm.2026.100445",
+      "pubmedId": "43223401",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-611",
+      "title": "Multi-omics analysis of shared genetic susceptibility between ulcerative colitis and multiple sclerosis highlights monocytes and JAK2",
+      "canonicalUrl": "https://doi.org/10.1016/j.humimm.2026.112150",
+      "doi": "10.1016/j.humimm.2026.112150",
+      "pubmedId": "43222816",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-612",
+      "title": "Disrupted balance between microbial sulfur metabolism and host H<sub>2</sub>S detoxification proteins in pediatric ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.celrep.2026.118513",
+      "doi": "10.1016/j.celrep.2026.118513",
+      "pubmedId": "43222289",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-613",
+      "title": "Childhood Appendectomy and Subsequent Inflammatory Bowel Disease",
+      "canonicalUrl": "https://doi.org/10.1001/jamapediatrics.2026.5966",
+      "doi": "10.1001/jamapediatrics.2026.5966",
+      "pubmedId": "43222229",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-614",
+      "title": "Management of ulcerative colitis after liver transplantation in patients with primary sclerosing cholangitis",
+      "canonicalUrl": "https://doi.org/10.1097/lvt.0000000000001066",
+      "doi": "10.1097/lvt.0000000000001066",
+      "pubmedId": "43222216",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-615",
+      "title": "Ciclosporina oral como terapia de rescate en colitis ulcerosa crónica idiopática grave refractaria a esteroide intravenoso",
+      "canonicalUrl": "https://doi.org/10.24875/ciru.25000377",
+      "doi": "10.24875/ciru.25000377",
+      "pubmedId": "43223179",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-22",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
