@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-4bf5096f5c30",
-  "generatedAt": "2026-12-22T20:16:55Z",
+  "runId": "uc-exp-54a2c35e33bf",
+  "generatedAt": "2026-12-23T19:50:00Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -10396,6 +10396,94 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-22",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-617",
+      "title": "Prognostic Value of the Prognostic Nutritional Index and Systemic Immune-Inflammation Index for 1-year Clinical Recurrence After Mesalazine or Biologic Therapy in Ulcerative Colitis: A Retrospective Cohort Study",
+      "canonicalUrl": "https://doi.org/10.1002/iid3.70582",
+      "doi": "10.1002/iid3.70582",
+      "pubmedId": "43230986",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-23",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-618",
+      "title": "Atractylenolide III modulates microbiota-derived succinate production and suppresses ALOX5AP-mediated neutrophil inflammation to alleviate ulcerative colitis",
+      "canonicalUrl": "https://doi.org/10.1016/j.phymed.2026.159022",
+      "doi": "10.1016/j.phymed.2026.159022",
+      "pubmedId": "43227907",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-23",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-619",
+      "title": "Neutrophils and NETs in inflammatory bowel disease: Dual roles in pathogenesis and resolution",
+      "canonicalUrl": "https://doi.org/10.1093/cei/uxag084",
+      "doi": "10.1093/cei/uxag084",
+      "pubmedId": "43227096",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-23",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-620",
+      "title": "Gut microbiota and ulcerative colitis: a transcriptomic and Mendelian randomization study",
+      "canonicalUrl": "https://doi.org/10.1186/s13568-026-02120-7",
+      "doi": "10.1186/s13568-026-02120-7",
+      "pubmedId": "43226860",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-23",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",

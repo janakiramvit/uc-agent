@@ -1,7 +1,7 @@
 {
   "discoveryStartDate": "2026-11-10",
-  "lastRunDate": "2026-12-22",
-  "lastRunId": "uc-exp-4bf5096f5c30",
+  "lastRunDate": "2026-12-23",
+  "lastRunId": "uc-exp-54a2c35e33bf",
   "providers": {
     "acg": {
       "consecutiveFailures": 0,
@@ -12,8 +12,8 @@
         "https://www.doi.org/10.14309/ajg.0000000000003463"
       ],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-22",
-      "lastSuccessfulRunAt": "2026-12-22T20:16:55Z",
+      "lastSuccessfulCutoff": "2026-12-23",
+      "lastSuccessfulRunAt": "2026-12-23T19:50:00Z",
       "recentHitCounts": [
         0,
         0,
@@ -38,8 +38,8 @@
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-22",
-      "lastSuccessfulRunAt": "2026-12-22T20:16:55Z",
+      "lastSuccessfulCutoff": "2026-12-23",
+      "lastSuccessfulRunAt": "2026-12-23T19:50:00Z",
       "recentHitCounts": [
         0,
         0,
@@ -70,10 +70,9 @@
         "https://www.bsg.org.uk/clinical-resource/consensus-guideline-genomic-diagnosis-ibd"
       ],
       "lastStatus": "ok",
-      "lastSuccessfulCutoff": "2026-12-22",
-      "lastSuccessfulRunAt": "2026-12-22T20:16:55Z",
+      "lastSuccessfulCutoff": "2026-12-23",
+      "lastSuccessfulRunAt": "2026-12-23T19:50:00Z",
       "recentHitCounts": [
-        0,
         0,
         0,
         0,
@@ -86,6 +85,7 @@
         0,
         0,
         1,
+        1,
         1
       ],
       "rejectedKeys": []
@@ -96,10 +96,9 @@
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
       "lastStatus": "ok",
-      "lastSuccessfulCutoff": "2026-12-22",
-      "lastSuccessfulRunAt": "2026-12-22T20:16:55Z",
+      "lastSuccessfulCutoff": "2026-12-23",
+      "lastSuccessfulRunAt": "2026-12-23T19:50:00Z",
       "recentHitCounts": [
-        6,
         9,
         14,
         11,
@@ -112,6 +111,7 @@
         21,
         19,
         5,
+        9,
         9
       ],
       "rejectedKeys": [
@@ -126,8 +126,8 @@
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-22",
-      "lastSuccessfulRunAt": "2026-12-22T20:16:55Z",
+      "lastSuccessfulCutoff": "2026-12-23",
+      "lastSuccessfulRunAt": "2026-12-23T19:50:00Z",
       "recentHitCounts": [
         0,
         0,
@@ -152,11 +152,10 @@
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
       "lastStatus": "ok",
-      "lastSuccessfulCutoff": "2026-12-22",
-      "lastSuccessfulRunAt": "2026-12-22T20:16:55Z",
+      "lastSuccessfulCutoff": "2026-12-23",
+      "lastSuccessfulRunAt": "2026-12-23T19:50:00Z",
       "lastZeroDate": "2026-11-11",
       "recentHitCounts": [
-        368,
         392,
         367,
         327,
@@ -169,7 +168,8 @@
         418,
         88,
         300,
-        190
+        190,
+        205
       ],
       "rejectedKeys": [
         "doi:10.1111/1440-1681.70164",
@@ -858,7 +858,22 @@
         "doi:10.3390/oral5030066",
         "doi:10.1002/eji.70342",
         "doi:10.1038/s41538-026-01141-7",
-        "doi:10.1038/s41538-026-01130-w"
+        "doi:10.1038/s41538-026-01130-w",
+        "doi:10.1097/md.0000000000051989",
+        "doi:10.1097/txd.0000000000002033",
+        "doi:10.14814/phy2.71265",
+        "doi:10.1093/ecco-jcc/jjag200",
+        "doi:10.1186/s43556-026-00705-z",
+        "doi:10.7759/cureus.120052",
+        "doi:10.1186/s42523-026-00641-x",
+        "doi:10.1186/s12903-026-10054-6",
+        "doi:10.1038/s41467-026-78308-z",
+        "doi:10.1186/s13099-026-00867-9",
+        "doi:10.1007/s00277-026-07291-8",
+        "doi:10.3389/fmicb.2026.2031566",
+        "doi:10.1155/cjgh/1307515",
+        "doi:10.1016/j.jep.2026.122844",
+        "doi:10.1186/s12951-026-05135-1"
       ]
     },
     "nice": {
@@ -870,8 +885,8 @@
         "https://www.nice.org.uk/guidance/qs81"
       ],
       "lastStatus": "no_new_records",
-      "lastSuccessfulCutoff": "2026-12-22",
-      "lastSuccessfulRunAt": "2026-12-22T20:16:55Z",
+      "lastSuccessfulCutoff": "2026-12-23",
+      "lastSuccessfulRunAt": "2026-12-23T19:50:00Z",
       "recentHitCounts": [
         0,
         0,
@@ -896,10 +911,9 @@
       "consecutiveUnexpectedZero": 0,
       "knownListingUrls": [],
       "lastStatus": "ok",
-      "lastSuccessfulCutoff": "2026-12-22",
-      "lastSuccessfulRunAt": "2026-12-22T20:16:55Z",
+      "lastSuccessfulCutoff": "2026-12-23",
+      "lastSuccessfulRunAt": "2026-12-23T19:50:00Z",
       "recentHitCounts": [
-        19,
         28,
         43,
         42,
@@ -912,7 +926,8 @@
         23,
         15,
         11,
-        27
+        27,
+        25
       ],
       "rejectedKeys": [
         "doi:10.1093/ibd/izag230",
@@ -1899,6 +1914,24 @@
       },
       "runId": "uc-exp-4bf5096f5c30",
       "window": "2026-12-20 .. 2026-12-22"
+    },
+    {
+      "alerts": 6,
+      "date": "2026-12-23",
+      "errors": 0,
+      "missedDates": [],
+      "providerStatus": {
+        "acg": "no_new_records",
+        "aga": "no_new_records",
+        "bsg": "ok",
+        "clinicaltrials": "ok",
+        "ecco": "no_new_records",
+        "europepmc": "ok",
+        "nice": "no_new_records",
+        "pubmed": "ok"
+      },
+      "runId": "uc-exp-54a2c35e33bf",
+      "window": "2026-12-21 .. 2026-12-23"
     }
   ],
   "schemaVersion": "uc-provider-state-1.0.0"
