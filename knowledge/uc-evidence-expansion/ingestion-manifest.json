@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-54a2c35e33bf",
-  "generatedAt": "2026-12-23T19:50:00Z",
+  "runId": "uc-exp-f1e6120847e0",
+  "generatedAt": "2026-12-24T19:52:26Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -3339,6 +3339,76 @@
       "pubmedId": "43226860",
       "doi": "10.1186/s13568-026-02120-7",
       "canonicalUrl": "https://doi.org/10.1186/s13568-026-02120-7",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-622",
+      "pubmedId": "43233367",
+      "doi": "10.2196/93474",
+      "canonicalUrl": "https://doi.org/10.2196/93474",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-623",
+      "pubmedId": "43236558",
+      "doi": "10.3389/fimmu.2026.1884675",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.1884675",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-624",
+      "pubmedId": "43231634",
+      "doi": "10.1093/ibd/izag280",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag280",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-625",
+      "pubmedId": "43237566",
+      "doi": "10.1093/ibd/izag270",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag270",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-626",
+      "pubmedId": "43239348",
+      "doi": "10.3390/reports9040404",
+      "canonicalUrl": "https://doi.org/10.3390/reports9040404",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-627",
+      "pubmedId": "43235629",
+      "doi": "10.3760/cma.j.cn441530-20260525-00209",
+      "canonicalUrl": "https://doi.org/10.3760/cma.j.cn441530-20260525-00209",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-628",
+      "pubmedId": "43234218",
+      "doi": "10.1016/j.lfs.2026.124868",
+      "canonicalUrl": "https://doi.org/10.1016/j.lfs.2026.124868",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-629",
+      "pubmedId": "43233433",
+      "doi": "10.1021/acsami.6c18503",
+      "canonicalUrl": "https://doi.org/10.1021/acsami.6c18503",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-630",
+      "pubmedId": "43231621",
+      "doi": "10.1093/ibd/izag283",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag283",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-631",
+      "pubmedId": "43231411",
+      "doi": "10.1007/s40261-026-01628-x",
+      "canonicalUrl": "https://doi.org/10.1007/s40261-026-01628-x",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],

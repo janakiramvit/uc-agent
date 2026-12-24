@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-54a2c35e33bf",
-  "generatedAt": "2026-12-23T19:50:00Z",
+  "runId": "uc-exp-f1e6120847e0",
+  "generatedAt": "2026-12-24T19:52:26Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -10484,6 +10484,226 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-23",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-622",
+      "title": "Noninvasive Interpretable Machine Learning Model and Nomogram for Early Identification of Intestinal Stricture in Ulcerative Colitis: Model Development and Validation Study",
+      "canonicalUrl": "https://doi.org/10.2196/93474",
+      "doi": "10.2196/93474",
+      "pubmedId": "43233367",
+      "statedLicence": "cc by",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-24",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-623",
+      "title": "From ulcerative colitis to colorectal cancer: the brain-gut-microbiota axis as a driver of inflammation-to-cancer transition",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.1884675",
+      "doi": "10.3389/fimmu.2026.1884675",
+      "pubmedId": "43236558",
+      "statedLicence": "cc by",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-24",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-624",
+      "title": "Postpartum mental health in women with inflammatory bowel disease: a nationwide cohort study",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag280",
+      "doi": "10.1093/ibd/izag280",
+      "pubmedId": "43231634",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-24",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-625",
+      "title": "Shear wave elastography is associated with endoscopic and histological inflammatory activity in ulcerative colitis: a cross-sectional study",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag270",
+      "doi": "10.1093/ibd/izag270",
+      "pubmedId": "43237566",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-24",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-626",
+      "title": "Combination of Guselkumab and Rectal Tacrolimus for Persistent Inflammatory Bowel Disease with Active Distal Colonic Inflammation: A Case Series of Three Patients",
+      "canonicalUrl": "https://doi.org/10.3390/reports9040404",
+      "doi": "10.3390/reports9040404",
+      "pubmedId": "43239348",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-24",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-627",
+      "title": "[Mesenteric vascular elongation with autologous great saphenous vein grafting for ileal pouch-anal anastomosis]",
+      "canonicalUrl": "https://doi.org/10.3760/cma.j.cn441530-20260525-00209",
+      "doi": "10.3760/cma.j.cn441530-20260525-00209",
+      "pubmedId": "43235629",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-24",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-628",
+      "title": "Mechanosignaling mediated by Piezo1 in ulcerative colitis: Cell type-dependent bidirectional regulation",
+      "canonicalUrl": "https://doi.org/10.1016/j.lfs.2026.124868",
+      "doi": "10.1016/j.lfs.2026.124868",
+      "pubmedId": "43234218",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-24",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-629",
+      "title": "Dual-Responsive Inulin Prodrug Nanospheres Enable Spatially Programmed Delivery for Ulcerative Colitis",
+      "canonicalUrl": "https://doi.org/10.1021/acsami.6c18503",
+      "doi": "10.1021/acsami.6c18503",
+      "pubmedId": "43233433",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-24",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-630",
+      "title": "Clinical, endoscopic, and histopathological features of inflammatory bowel disease-like enterocolitis in Ras-associated autoimmune lymphoproliferative syndrome-like disease",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag283",
+      "doi": "10.1093/ibd/izag283",
+      "pubmedId": "43231621",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-24",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-631",
+      "title": "Gastroenterologist and Patient Perspectives on the Use of Rectal 5-ASA Formulations in Patients with Ulcerative Colitis",
+      "canonicalUrl": "https://doi.org/10.1007/s40261-026-01628-x",
+      "doi": "10.1007/s40261-026-01628-x",
+      "pubmedId": "43231411",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-24",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
