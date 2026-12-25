@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.1.0",
-  "runId": "uc-exp-f1e6120847e0",
-  "generatedAt": "2026-12-24T19:52:27Z",
+  "runId": "uc-exp-fa460692da82",
+  "generatedAt": "2026-12-25T19:38:40Z",
   "disclaimer": "Automated QA only. Automated QA does NOT constitute clinical approval.",
   "summary": {
     "total": 19,
@@ -13,7 +13,7 @@
       "id": "QA-01",
       "check": "Every candidate claim references a known source",
       "result": "PASS",
-      "detail": "417 claims / 486 sources"
+      "detail": "417 claims / 487 sources"
     },
     {
       "id": "QA-02",

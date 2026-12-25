@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-f1e6120847e0",
-  "generatedAt": "2026-12-24T19:52:26Z",
+  "runId": "uc-exp-fa460692da82",
+  "generatedAt": "2026-12-25T19:38:40Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -10704,6 +10704,28 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-24",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-633",
+      "title": "Mannose-modified hyaluronic acid Engineered Zein nanoparticles loading 5-aminosalicylic acid for Ulcerative Colitis Dual Targeting Treatment",
+      "canonicalUrl": "https://doi.org/10.1016/j.ijpharm.2026.127840",
+      "doi": "10.1016/j.ijpharm.2026.127840",
+      "pubmedId": "43240613",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-25",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
