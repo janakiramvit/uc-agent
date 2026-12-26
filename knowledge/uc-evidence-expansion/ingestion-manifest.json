@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-fa460692da82",
-  "generatedAt": "2026-12-25T19:38:40Z",
+  "runId": "uc-exp-e0c4152fd493",
+  "generatedAt": "2026-12-26T18:41:18Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -3416,6 +3416,20 @@
       "pubmedId": "43240613",
       "doi": "10.1016/j.ijpharm.2026.127840",
       "canonicalUrl": "https://doi.org/10.1016/j.ijpharm.2026.127840",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-635",
+      "pubmedId": "43241901",
+      "doi": "10.1016/j.jep.2026.122853",
+      "canonicalUrl": "https://doi.org/10.1016/j.jep.2026.122853",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-636",
+      "pubmedId": "43241643",
+      "doi": "10.1016/j.phymed.2026.159101",
+      "canonicalUrl": "https://doi.org/10.1016/j.phymed.2026.159101",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],
