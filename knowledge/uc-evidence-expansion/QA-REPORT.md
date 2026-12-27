@@ -1,6 +1,6 @@
 # UC Evidence-Discovery — QA Report
 
-**Run ID:** `uc-exp-e0c4152fd493` · **Generated:** 2026-12-26T18:41:18Z
+**Run ID:** `uc-exp-59cb66aed2d7` · **Generated:** 2026-12-27T18:45:14Z
 
 > Automated QA only. Automated QA does NOT constitute clinical approval.
 
