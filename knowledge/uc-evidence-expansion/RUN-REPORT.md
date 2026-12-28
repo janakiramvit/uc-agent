@@ -1,6 +1,6 @@
 # UC Evidence-Discovery — Daily Run Report
 
-**Run ID:** `uc-exp-59cb66aed2d7` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/52154406105 · **Date:** 2026-12-27
+**Run ID:** `uc-exp-558c4c16d011` · **Run:** https://github.com/janakiramvit/uc-agent/actions/runs/52410343177 · **Date:** 2026-12-28
 **Run status:** `completed`
 
 > Automated discovery + staging only. Nothing here is clinically approved. All new records are
@@ -11,21 +11,21 @@
 
 | Limit | Ceiling | This run |
 |---|---|---|
-| Internal research | 450s soft / 540s finalize | 51.5s |
+| Internal research | 450s soft / 540s finalize | 48.6s |
 | Discovery queries | 40 | 16 |
-| Records screened | 200 | 127 |
-| New sources accepted | 40 | 0 |
-| Candidate excerpts | 100 | 0 |
+| Records screened | 200 | 155 |
+| New sources accepted | 40 | 25 |
+| Candidate excerpts | 100 | 20 |
 | PDFs archived | 0 (policy) | 0 |
 
 ## Dispositions
 
 | Disposition | Count |
 |---|---|
-| accepted | 0 |
+| accepted | 25 |
 | deferred | 13 |
-| duplicate | 96 |
-| rejected | 18 |
+| duplicate | 93 |
+| rejected | 24 |
 
 ## QA
 
@@ -36,12 +36,12 @@
 
 ```json
 {
-  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-638/CLM-650 onward.",
+  "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-664/CLM-671 onward.",
   "topicId": "T-UCX-03",
   "searchId": null,
   "cursor": 0,
-  "firstNewSourceId": "SRC-638",
-  "firstNewClaimId": "CLM-650",
+  "firstNewSourceId": "SRC-664",
+  "firstNewClaimId": "CLM-671",
   "doNot": [
     "approve any source or claim",
     "download a PDF whose redistribution licence is not established",

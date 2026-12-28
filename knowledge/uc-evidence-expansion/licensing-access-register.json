@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-e0c4152fd493",
-  "generatedAt": "2026-12-26T18:41:18Z",
+  "runId": "uc-exp-558c4c16d011",
+  "generatedAt": "2026-12-28T23:42:02Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -10770,6 +10770,556 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-26",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-639",
+      "title": "A Randomized, Double-Blind, Placebo-Controlled, Multicenter Phase I/IIa Clinical Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of BA2201 Injection Administered Subcutaneously in Healthy Participants and Patients With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08016086",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-640",
+      "title": "Development and Validation of a Foundation Model-Based System for Neoplasia Detection in Ulcerative Colitis Patients: A Multicenter Study",
+      "canonicalUrl": "https://doi.org/10.1111/den.70357",
+      "doi": "10.1111/den.70357",
+      "pubmedId": "43243991",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-641",
+      "title": "STOP-UC: De-escalation of Therapy in Patients With Ulcerative Colitis With Histological Remission",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06693310",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-642",
+      "title": "Cross-kingdom miR166 delivery via Pulsatilla chinensis-derived nanovesicles alleviates ulcerative colitis by a dual-pathway regulation of macrophage inflammation",
+      "canonicalUrl": "https://doi.org/10.1016/j.mtbio.2026.103948",
+      "doi": "10.1016/j.mtbio.2026.103948",
+      "pubmedId": "43249110",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-643",
+      "title": "New-onset heart failure following tumor necrosis factor-alpha antagonist in a patient with acute severe ulcerative colitis: A case report",
+      "canonicalUrl": "https://doi.org/10.1097/MD.0000000000052077",
+      "doi": "10.1097/MD.0000000000052077",
+      "pubmedId": "43245192",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-644",
+      "title": "Global Observational Safety Database Study of Allogeneic Umbilical Cord-Derived Allograft Procedures",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08013265",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-645",
+      "title": "Enoxaparin thromboprophylaxis and early bleeding in hospitalized children with ulcerative colitis: A risk-set propensity score-matched cohort study",
+      "canonicalUrl": "https://doi.org/10.1002/jpn3.70741",
+      "doi": "10.1002/jpn3.70741",
+      "pubmedId": "43244884",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-646",
+      "title": "Guselkumab: A Real Life Non-Interventional, Persistence and Effectiveness Study in Patients With Crohn's Disease or Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07848737",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-647",
+      "title": "A Phase 2a, Single-Arm, Open-Label Trial to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamic Effects of Mezagitamab (TAK-079) in Participants With Moderate-to-Severe Active Ulcerative Colitis (UC)",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08010392",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-648",
+      "title": "Boom-IBD Clinical Trial (Feasibility IDE)",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT05414955",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-649",
+      "title": "INSIGHT-IBD Pragmatic Study: Investigation of Mirikizumab in Real World Settings for Mirikizumab",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07686757",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-650",
+      "title": "Intestinal heterogeneity in two children with TNFRSF13B-associated pediatric enteropathy: a case report",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.1966009",
+      "doi": "10.3389/fimmu.2026.1966009",
+      "pubmedId": "43247971",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-651",
+      "title": "EFFICACI : EFFicacy of Intravenous Infliximab Versus Vedolizumab After Failure of subCutaneous Anti-TNF in Patients With UlCerative Colitis : A Double Blinded Randomized Clinical Trial",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT03679546",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-652",
+      "title": "Biological recovery during remission in ulcerative colitis: a multidomain framework for relapse susceptibility",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.2035276",
+      "doi": "10.3389/fimmu.2026.2035276",
+      "pubmedId": "43247624",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-653",
+      "title": "Efficacy of Microbiome Manipulation Strategies Fecal Microbial Transplant or Anti-inflammatory Diet or Both With Advanced Therapies BiOlOgics and Small Molecules to Break the Therapeutic Ceiling in Active Ulcerative Colitis BOOST-UC A Multicenter Double Blind Factorial Randomized Controlled Trial",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06906445",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-654",
+      "title": "Transposing a microbiome precision medicine framework from ulcerative colitis to immunotherapy: toward biomarker-guided patient stratification",
+      "canonicalUrl": "https://doi.org/10.3389/fsysb.2026.2007473",
+      "doi": "10.3389/fsysb.2026.2007473",
+      "pubmedId": "43246854",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-655",
+      "title": "Guselkumab Assessment in Moderate-to-Severe Inflammatory Bowel Disease (IBD) Observational Study in a Real Life Italian Setting",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07851207",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-656",
+      "title": "Drug Retention in Vedolizumab-treated Patients With Active UC After the Addition of Adjunct CurQD: A Retrospective Cohort Study",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07240168",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-657",
+      "title": "New and emerging targeted therapies for ulcerative colitis: evidence and clinical positioning",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.1952293",
+      "doi": "10.3389/fimmu.2026.1952293",
+      "pubmedId": "43245766",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-658",
+      "title": "A Phase III, Multicenter, Double-Blind, Placebo-Controlled, Treat-Through Study to Assess the Efficacy and Safety of Induction and Maintenance Therapy With RO7790121 in Patients With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06589986",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-659",
+      "title": "Real-world efficacy and safety of etrasimod in ulcerative colitis: data from the population-based registry CREdIT",
+      "canonicalUrl": "https://doi.org/10.1093/crocol/otag129",
+      "doi": "10.1093/crocol/otag129",
+      "pubmedId": "43246154",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-660",
+      "title": "Group-based Virtual Psychotherapy Intervention for Anxiety and Depression in Patients With Inflammatory Bowel Disease",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07796568",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-661",
+      "title": "How to Choose Among Interleukin-23 Inhibitors for Inflammatory Bowel Disease",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43245684/",
+      "doi": "",
+      "pubmedId": "43245684",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-662",
+      "title": "A Multicenter Study to Evaluate the Efficacy, Safety, Tolerability, and Pharmacokinetics of Filgotinib, With Single Arm Induction and Maintenance, in Pediatric Subjects (8 to <18 Years of Age) With Moderately to Severely Active Ulcerative Colitis",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06865417",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-663",
+      "title": "Efficacy of Microbiome Manipulation Strategies (fecAL Microbial Transplantation OR Anti-inflammatory diEt OR Both) in Combination With 5-aminosalicylic Acid for Induction and Maintenance of Remission in Patients With Mild to Moderate tReatment Naive Active Ulcerative Colitis: a Multicentre Double-blind Factorial Randomized Controlled Trial(ALTER-UC)",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT06895252",
+      "doi": "",
+      "pubmedId": "",
+      "statedLicence": "ClinicalTrials.gov public registry record",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-28",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.1.0",
-  "runId": "uc-exp-59cb66aed2d7",
+  "runId": "uc-exp-558c4c16d011",
   "runStartTime": "2026-09-02T13:08:34Z",
-  "runFinishTime": "2026-12-27T18:45:14Z",
-  "lastCheckpointTime": "2026-12-27T18:45:14Z",
+  "runFinishTime": "2026-12-28T23:42:02Z",
+  "lastCheckpointTime": "2026-12-28T23:42:02Z",
   "runStatus": "completed",
   "currentTopicId": "T-UCX-03",
   "currentSearchStrategyId": null,
   "currentSearchQuery": null,
   "currentApiCursor": 0,
-  "lastProcessedRecord": "127 screened this run",
-  "latestPublicationTimestampEncountered": "2026-12-25",
+  "lastProcessedRecord": "155 screened this run",
+  "latestPublicationTimestampEncountered": "2026-12-26",
   "completedSearches": [
     {
       "searchId": "S-UCX-01-a",
@@ -3321,6 +3321,62 @@
       "query": "(\"ulcerative colitis\" OR \"colitis, ulcerative\") AND (FIRST_IDATE:[2026-12-19 TO 2026-12-19]) NOT SRC:PPR",
       "resultsScreened": 126,
       "executedAt": "2026-12-27T18:45:14Z"
+    },
+    {
+      "searchId": "clinicaltrials-16d011",
+      "service": "clinicaltrials",
+      "query": "cond=ulcerative colitis; AREA[LastUpdatePostDate]RANGE[2026-12-26,2026-12-26]",
+      "resultsScreened": 22,
+      "executedAt": "2026-12-28T23:42:02Z"
+    },
+    {
+      "searchId": "aga-16d011",
+      "service": "aga",
+      "query": "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND (\"Gastroenterology\"[ta] OR \"Clin Gastroenterol Hepatol\"[ta]) AND (AGA[tiab] OR \"American G",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-28T23:42:02Z"
+    },
+    {
+      "searchId": "acg-16d011",
+      "service": "acg",
+      "query": "site:gi.org (robots-permitting listing; window 2026-12-26..2026-12-28) | (\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Am J Gastroenter",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-28T23:42:02Z"
+    },
+    {
+      "searchId": "ecco-16d011",
+      "service": "ecco",
+      "query": "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"J Crohns Colitis\"[ta])",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-28T23:42:02Z"
+    },
+    {
+      "searchId": "nice-16d011",
+      "service": "nice",
+      "query": "site:www.nice.org.uk (robots-permitting listing; window 2026-12-26..2026-12-28)",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-28T23:42:02Z"
+    },
+    {
+      "searchId": "bsg-16d011",
+      "service": "bsg",
+      "query": "site:www.bsg.org.uk (robots-permitting listing; window 2026-12-26..2026-12-28) | (\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms]) AND ((guideline[pt] OR \"practice guideline\"[pt] OR guideline[ti] OR consensus[ti] OR \"clinical practice update\"[ti] OR recommendations[ti]) AND \"Gut\"[ta]",
+      "resultsScreened": 0,
+      "executedAt": "2026-12-28T23:42:02Z"
+    },
+    {
+      "searchId": "europepmc-16d011",
+      "service": "europepmc",
+      "query": "(\"ulcerative colitis\" OR \"colitis, ulcerative\") AND (FIRST_IDATE:[2026-12-20 TO 2026-12-20]) NOT SRC:PPR",
+      "resultsScreened": 113,
+      "executedAt": "2026-12-28T23:42:02Z"
+    },
+    {
+      "searchId": "pubmed-16d011",
+      "service": "pubmed",
+      "query": "(\"ulcerative colitis\"[tiab] OR \"colitis, ulcerative\"[MeSH Terms])  [edat 2026/12/26..2026/12/26]",
+      "resultsScreened": 20,
+      "executedAt": "2026-12-28T23:42:02Z"
     }
   ],
   "pendingSearches": [],
@@ -3352,6 +3408,7 @@
       "10.1002/jpn3.70729",
       "10.1002/jpn3.70731",
       "10.1002/jpn3.70734",
+      "10.1002/jpn3.70741",
       "10.1002/jpr3.70317",
       "10.1002/jssc.70594",
       "10.1002/ptr.70520",
@@ -3443,6 +3500,7 @@
       "10.1016/j.lfs.2026.124868",
       "10.1016/j.micres.2026.128836",
       "10.1016/j.mtbio.2026.103823",
+      "10.1016/j.mtbio.2026.103948",
       "10.1016/j.mucimm.2026.100445",
       "10.1016/j.phymed.2026.158905",
       "10.1016/j.phymed.2026.158936",
@@ -3481,6 +3539,7 @@
       "10.1093/cei/uxag084",
       "10.1093/crocol/otag108",
       "10.1093/crocol/otag113",
+      "10.1093/crocol/otag129",
       "10.1093/ecco-jcc/jjab178",
       "10.1093/ecco-jcc/jjag158",
       "10.1093/ecco-jcc/jjag163",
@@ -3518,6 +3577,7 @@
       "10.1093/rheumatology/keag677",
       "10.1097/MCG.0000000000002480",
       "10.1097/MD.0000000000051692",
+      "10.1097/MD.0000000000052077",
       "10.1097/MEG.0000000000003260",
       "10.1097/MEG.0000000000003297",
       "10.1097/RC9.0000000000001088",
@@ -3533,6 +3593,7 @@
       "10.1111/apt.71132",
       "10.1111/apt.71134",
       "10.1111/apt.71145",
+      "10.1111/den.70357",
       "10.1111/nmo.70499",
       "10.1111/ped.70601",
       "10.1136/bmjopen-2026-124124",
@@ -3605,7 +3666,9 @@
       "10.3389/fimmu.2026.1884675",
       "10.3389/fimmu.2026.1913004",
       "10.3389/fimmu.2026.1937871",
+      "10.3389/fimmu.2026.1952293",
       "10.3389/fimmu.2026.1957902",
+      "10.3389/fimmu.2026.1966009",
       "10.3389/fimmu.2026.1968740",
       "10.3389/fimmu.2026.1973121",
       "10.3389/fimmu.2026.1988635",
@@ -3613,6 +3676,7 @@
       "10.3389/fimmu.2026.1994620",
       "10.3389/fimmu.2026.2012921",
       "10.3389/fimmu.2026.2027900",
+      "10.3389/fimmu.2026.2035276",
       "10.3389/fimmu.2026.2036108",
       "10.3389/fmed.2026.1909942",
       "10.3389/fmed.2026.1933932",
@@ -3631,6 +3695,7 @@
       "10.3389/fphar.2026.2005286",
       "10.3389/fphys.2026.2017717",
       "10.3389/fpubh.2026.1997316",
+      "10.3389/fsysb.2026.2007473",
       "10.3390/biology15232203",
       "10.3390/biom16111615",
       "10.3390/biomedicines14112456",
@@ -4035,7 +4100,17 @@
       "43239348",
       "43240613",
       "43241643",
-      "43241901"
+      "43241901",
+      "43243991",
+      "43244884",
+      "43245192",
+      "43245684",
+      "43245766",
+      "43246154",
+      "43246854",
+      "43247624",
+      "43247971",
+      "43249110"
     ],
     "pmcid": [
       "PMC13745218",
@@ -4140,7 +4215,14 @@
       "PMC13889649",
       "PMC13892795",
       "PMC13897552",
-      "PMC13898997"
+      "PMC13898997",
+      "PMC13900201",
+      "PMC13900225",
+      "PMC13911076",
+      "PMC13911856",
+      "PMC13912689",
+      "PMC13913012",
+      "PMC13914876"
     ],
     "trialId": [
       "NCT00001184",
@@ -4149,6 +4231,7 @@
       "NCT03596645",
       "NCT03615690",
       "NCT03662542",
+      "NCT03679546",
       "NCT03816345",
       "NCT04013152",
       "NCT04372108",
@@ -4163,6 +4246,7 @@
       "NCT05221281",
       "NCT05242484",
       "NCT05287126",
+      "NCT05414955",
       "NCT05428345",
       "NCT05528510",
       "NCT05598489",
@@ -4189,17 +4273,22 @@
       "NCT06576700",
       "NCT06581328",
       "NCT06588855",
+      "NCT06589986",
       "NCT06636656",
       "NCT06642883",
       "NCT06651281",
       "NCT06663332",
+      "NCT06693310",
       "NCT06709209",
       "NCT06742385",
       "NCT06758024",
       "NCT06794944",
       "NCT06838845",
+      "NCT06865417",
       "NCT06867042",
       "NCT06867094",
+      "NCT06895252",
+      "NCT06906445",
       "NCT06937086",
       "NCT06975722",
       "NCT06979336",
@@ -4215,6 +4304,7 @@
       "NCT07188727",
       "NCT07196748",
       "NCT07222189",
+      "NCT07240168",
       "NCT07242248",
       "NCT07245394",
       "NCT07248644",
@@ -4243,6 +4333,7 @@
       "NCT07665723",
       "NCT07671313",
       "NCT07686081",
+      "NCT07686757",
       "NCT07691138",
       "NCT07695636",
       "NCT07697456",
@@ -4250,9 +4341,12 @@
       "NCT07721987",
       "NCT07746765",
       "NCT07758101",
+      "NCT07796568",
       "NCT07814456",
       "NCT07845487",
       "NCT07846683",
+      "NCT07848737",
+      "NCT07851207",
       "NCT07920367",
       "NCT07923383",
       "NCT07932691",
@@ -4278,7 +4372,10 @@
       "NCT07993622",
       "NCT07998094",
       "NCT08001825",
-      "NCT08003697"
+      "NCT08003697",
+      "NCT08010392",
+      "NCT08013265",
+      "NCT08016086"
     ],
     "canonicalUrl": [
       "https://clinicaltrials.gov/study/NCT00001184",
@@ -4287,6 +4384,7 @@
       "https://clinicaltrials.gov/study/NCT03596645",
       "https://clinicaltrials.gov/study/NCT03615690",
       "https://clinicaltrials.gov/study/NCT03662542",
+      "https://clinicaltrials.gov/study/NCT03679546",
       "https://clinicaltrials.gov/study/NCT03816345",
       "https://clinicaltrials.gov/study/NCT04013152",
       "https://clinicaltrials.gov/study/NCT04372108",
@@ -4301,6 +4399,7 @@
       "https://clinicaltrials.gov/study/NCT05221281",
       "https://clinicaltrials.gov/study/NCT05242484",
       "https://clinicaltrials.gov/study/NCT05287126",
+      "https://clinicaltrials.gov/study/NCT05414955",
       "https://clinicaltrials.gov/study/NCT05428345",
       "https://clinicaltrials.gov/study/NCT05528510",
       "https://clinicaltrials.gov/study/NCT05598489",
@@ -4327,17 +4426,22 @@
       "https://clinicaltrials.gov/study/NCT06576700",
       "https://clinicaltrials.gov/study/NCT06581328",
       "https://clinicaltrials.gov/study/NCT06588855",
+      "https://clinicaltrials.gov/study/NCT06589986",
       "https://clinicaltrials.gov/study/NCT06636656",
       "https://clinicaltrials.gov/study/NCT06642883",
       "https://clinicaltrials.gov/study/NCT06651281",
       "https://clinicaltrials.gov/study/NCT06663332",
+      "https://clinicaltrials.gov/study/NCT06693310",
       "https://clinicaltrials.gov/study/NCT06709209",
       "https://clinicaltrials.gov/study/NCT06742385",
       "https://clinicaltrials.gov/study/NCT06758024",
       "https://clinicaltrials.gov/study/NCT06794944",
       "https://clinicaltrials.gov/study/NCT06838845",
+      "https://clinicaltrials.gov/study/NCT06865417",
       "https://clinicaltrials.gov/study/NCT06867042",
       "https://clinicaltrials.gov/study/NCT06867094",
+      "https://clinicaltrials.gov/study/NCT06895252",
+      "https://clinicaltrials.gov/study/NCT06906445",
       "https://clinicaltrials.gov/study/NCT06937086",
       "https://clinicaltrials.gov/study/NCT06975722",
       "https://clinicaltrials.gov/study/NCT06979336",
@@ -4353,6 +4457,7 @@
       "https://clinicaltrials.gov/study/NCT07188727",
       "https://clinicaltrials.gov/study/NCT07196748",
       "https://clinicaltrials.gov/study/NCT07222189",
+      "https://clinicaltrials.gov/study/NCT07240168",
       "https://clinicaltrials.gov/study/NCT07242248",
       "https://clinicaltrials.gov/study/NCT07245394",
       "https://clinicaltrials.gov/study/NCT07248644",
@@ -4381,6 +4486,7 @@
       "https://clinicaltrials.gov/study/NCT07665723",
       "https://clinicaltrials.gov/study/NCT07671313",
       "https://clinicaltrials.gov/study/NCT07686081",
+      "https://clinicaltrials.gov/study/NCT07686757",
       "https://clinicaltrials.gov/study/NCT07691138",
       "https://clinicaltrials.gov/study/NCT07695636",
       "https://clinicaltrials.gov/study/NCT07697456",
@@ -4388,9 +4494,12 @@
       "https://clinicaltrials.gov/study/NCT07721987",
       "https://clinicaltrials.gov/study/NCT07746765",
       "https://clinicaltrials.gov/study/NCT07758101",
+      "https://clinicaltrials.gov/study/NCT07796568",
       "https://clinicaltrials.gov/study/NCT07814456",
       "https://clinicaltrials.gov/study/NCT07845487",
       "https://clinicaltrials.gov/study/NCT07846683",
+      "https://clinicaltrials.gov/study/NCT07848737",
+      "https://clinicaltrials.gov/study/NCT07851207",
       "https://clinicaltrials.gov/study/NCT07920367",
       "https://clinicaltrials.gov/study/NCT07923383",
       "https://clinicaltrials.gov/study/NCT07932691",
@@ -4417,6 +4526,9 @@
       "https://clinicaltrials.gov/study/NCT07998094",
       "https://clinicaltrials.gov/study/NCT08001825",
       "https://clinicaltrials.gov/study/NCT08003697",
+      "https://clinicaltrials.gov/study/NCT08010392",
+      "https://clinicaltrials.gov/study/NCT08013265",
+      "https://clinicaltrials.gov/study/NCT08016086",
       "https://doi.org/10.1001/jamapediatrics.2026.5966",
       "https://doi.org/10.1002/advs.79083",
       "https://doi.org/10.1002/ardp.70384",
@@ -4443,6 +4555,7 @@
       "https://doi.org/10.1002/jpn3.70729",
       "https://doi.org/10.1002/jpn3.70731",
       "https://doi.org/10.1002/jpn3.70734",
+      "https://doi.org/10.1002/jpn3.70741",
       "https://doi.org/10.1002/jpr3.70317",
       "https://doi.org/10.1002/jssc.70594",
       "https://doi.org/10.1002/ptr.70520",
@@ -4534,6 +4647,7 @@
       "https://doi.org/10.1016/j.lfs.2026.124868",
       "https://doi.org/10.1016/j.micres.2026.128836",
       "https://doi.org/10.1016/j.mtbio.2026.103823",
+      "https://doi.org/10.1016/j.mtbio.2026.103948",
       "https://doi.org/10.1016/j.mucimm.2026.100445",
       "https://doi.org/10.1016/j.phymed.2026.158905",
       "https://doi.org/10.1016/j.phymed.2026.158936",
@@ -4572,6 +4686,7 @@
       "https://doi.org/10.1093/cei/uxag084",
       "https://doi.org/10.1093/crocol/otag108",
       "https://doi.org/10.1093/crocol/otag113",
+      "https://doi.org/10.1093/crocol/otag129",
       "https://doi.org/10.1093/ecco-jcc/jjag158",
       "https://doi.org/10.1093/ecco-jcc/jjag163",
       "https://doi.org/10.1093/ecco-jcc/jjag164",
@@ -4608,6 +4723,7 @@
       "https://doi.org/10.1093/rheumatology/keag677",
       "https://doi.org/10.1097/MCG.0000000000002480",
       "https://doi.org/10.1097/MD.0000000000051692",
+      "https://doi.org/10.1097/MD.0000000000052077",
       "https://doi.org/10.1097/MEG.0000000000003260",
       "https://doi.org/10.1097/MEG.0000000000003297",
       "https://doi.org/10.1097/RC9.0000000000001088",
@@ -4623,6 +4739,7 @@
       "https://doi.org/10.1111/apt.71132",
       "https://doi.org/10.1111/apt.71134",
       "https://doi.org/10.1111/apt.71145",
+      "https://doi.org/10.1111/den.70357",
       "https://doi.org/10.1111/nmo.70499",
       "https://doi.org/10.1111/ped.70601",
       "https://doi.org/10.1136/bmjopen-2026-124124",
@@ -4694,7 +4811,9 @@
       "https://doi.org/10.3389/fimmu.2026.1884675",
       "https://doi.org/10.3389/fimmu.2026.1913004",
       "https://doi.org/10.3389/fimmu.2026.1937871",
+      "https://doi.org/10.3389/fimmu.2026.1952293",
       "https://doi.org/10.3389/fimmu.2026.1957902",
+      "https://doi.org/10.3389/fimmu.2026.1966009",
       "https://doi.org/10.3389/fimmu.2026.1968740",
       "https://doi.org/10.3389/fimmu.2026.1973121",
       "https://doi.org/10.3389/fimmu.2026.1988635",
@@ -4702,6 +4821,7 @@
       "https://doi.org/10.3389/fimmu.2026.1994620",
       "https://doi.org/10.3389/fimmu.2026.2012921",
       "https://doi.org/10.3389/fimmu.2026.2027900",
+      "https://doi.org/10.3389/fimmu.2026.2035276",
       "https://doi.org/10.3389/fimmu.2026.2036108",
       "https://doi.org/10.3389/fmed.2026.1909942",
       "https://doi.org/10.3389/fmed.2026.1933932",
@@ -4720,6 +4840,7 @@
       "https://doi.org/10.3389/fphar.2026.2005286",
       "https://doi.org/10.3389/fphys.2026.2017717",
       "https://doi.org/10.3389/fpubh.2026.1997316",
+      "https://doi.org/10.3389/fsysb.2026.2007473",
       "https://doi.org/10.3390/biology15232203",
       "https://doi.org/10.3390/biom16111615",
       "https://doi.org/10.3390/biomedicines14112456",
@@ -4769,6 +4890,7 @@
       "https://doi.org/10.7759/cureus.119190",
       "https://doi.org/10.7759/cureus.119464",
       "https://europepmc.org/abstract/MED/43050558",
+      "https://pubmed.ncbi.nlm.nih.gov/43245684/",
       "https://www.bsg.org.uk/clinical-resource/bsg-bspghan-2026-ibd-transition-guideline"
     ],
     "checksum": [
@@ -4801,6 +4923,7 @@
       "0ef838ed7d55e85bb650645a5b3e4f51f05689f90dba2b34ae9dd87aa989c3b3",
       "0f0e661c62455ba4b3c8d182dcad211ca9ddbea4b2c4730be0b3bb81f2efd6c6",
       "0fa88ffa890ba142c6513ce9493652dbe43469427a72992fb965ec727978ee13",
+      "1063425c92d0be90fdba3b7714cfda23d8d9f071855f81deea2b86d84452197e",
       "10aa04eda4b6f151d0f40d2adb8d451dde88c07aa0397851a3a43996bcfb72df",
       "10f88f95dba8db17cdb6ca7a05f2629b57aaf53fd4617b51b8d978ca9bd34287",
       "112769351822fe2c9d5fd35a457cb8aed0a2fbfb34d9a3d18b6aa3a4dc268895",
@@ -4810,6 +4933,7 @@
       "134498b5e94960b606352a36206ef75db3df4253fcc83b46d00138ccd3d0c3ae",
       "138d1552b1550006597c584828c18816a2c8c470b1226c189a2dd8c18c634f22",
       "146a03160d0fd851be4ab6052ada8af44ab6cc3a61d1a3779ae243d2b088af45",
+      "15bc13d9870d5fabcf2b087978a5388ad6fe7d880f05b82b2da0d8b778a2c9db",
       "161f817936ff942f9170d40e0725bfb2437232cf2fc7a8cbc0b6372a69caf0de",
       "17519f472d69c0b9e7a215c94d758ff9a80e562007c3a892ce57cad040800cb1",
       "1971f6e50203d9258aa00c2d461b968d87e3d60414d614f268ebc24d4f5798ae",
@@ -4824,6 +4948,7 @@
       "1c3dd94cfb487740d8d8e998eb8d40cacceafb7a6bf3a6b4256a234620540e30",
       "1c9580efa13ae7621f86d8e5374889157651c28676543bfed2a43dc7ea2615fb",
       "1cb34c2c6dedbe29676ac9bb97a87a76624d6030d45385f10828ed30a4bbb8d2",
+      "1cc5d4f6708f72275f472861cfed68b41fd024e6b959c71ee66c43ed20329a42",
       "1d19aa08d85b3c26e98521f00d8a1e996ff1cc5d8347db1124255db1e44f5153",
       "1e043332f4a771a3668012d1c900ad3a3911fdfebe3b72edd0555adc9f00b861",
       "1e0bd505ef3d94057c23cef709a79d87b055a47bf76b7f5bffa578e35ecf6688",
@@ -4852,10 +4977,12 @@
       "2dd491abc0b4fb47c510b90e47570972a36f4e92a307a53f6a7196775ab73eb6",
       "2e228a4419d83a6c3158be5504864d0899c41916c601059cce15d2598d973985",
       "2e8d8738fde3f6c8b29c8161aa0455531a81cd81a44c3475524757342c58a4ac",
+      "2eafa56fa2180f422fe001b8bf20e7613259a86007aac57abea6f570f62e8242",
       "2ec9611601ac26d9af15ea0ff62e554864d6f305b47b84727ed7458dc65f4095",
       "2ed3fc8e3d6ecd6d3b134c7df1912c5148e4ed211f82f4a69fbf28271acbba8f",
       "303f0d765adb2991b55a11e79d6be644d9e957d11be09ba6e7ac9607d9ad9504",
       "30822654a84d712d33041dcd3c1dbe18f9f3991be41ac218290da132ca7f29c8",
+      "30ffbe5bbd815fd7b59f139d84baa3865b63b1207478a048f4e22a37bb9693ed",
       "315537932afaaed8ad19cc90f1cbfb6d55845a803e0eee3450060a6d289d2186",
       "3155d533d41db98d7fba563863da240d53e8e6a5417725fb50c196d0dc9d75d2",
       "317e4047ba6f5e2f33429f8c8d4cf95febc0708ae0485a0b39bee72fea31b52e",
@@ -4864,6 +4991,7 @@
       "35ae5567f9da76d0177d33d91b14ea74537dc3c57cb044f67818702de1fb3d99",
       "3618a83b8a0e42a8cbf813ad4faba3139603c81090faaad495c75ed376237497",
       "36305ede91357875001ce830119d95fcb1274a845e12c674ac26a7c39f352eab",
+      "36640f0f962fa988388e3fb54d3f56ee80caf9ac32583c9078ff5796ed7c574b",
       "368a49dcd7dafcb232a1ed9b6614272342333f7a446510c70fe019292f35cce9",
       "36b2156ad587c242f553a55320b5cd46e2d87394968042388eeff609eef7e102",
       "36c23e083b3223980bc009cd18aefa4056d89b7697cf3459103c45ff8a99a765",
@@ -4904,6 +5032,7 @@
       "487987b6c58e4e2feb6ffce7fab506e8a0413471243757485b0b8fba52676021",
       "4888b9790b9f84f038e2bb15f3b26c991466030a4a20dedd833e2f4a71020c74",
       "48c251b5894aad0aeaf6e6620edf431c304bc229a6c2d7d24079acf032d539b5",
+      "49a166fbc098fcba34f938828b069296abdfaa0c47e28216dd6dd43bc0123ed4",
       "4aa24715d8665f1d019caa23c65350de45cd34966716d933864d76db199c9dc3",
       "4abfb2417ae0237f50f0a96424e90e27186ee5058522b73ef51821aade8f4051",
       "4ae2ddfd228ede33ecf2eb7640f686da846fd72602fd307b1fe8d22a2d725a35",
@@ -4923,8 +5052,10 @@
       "500b1a252dfe59d4255f49d8de6f93ba644b48ff82fa7fdf55c68306e32e007d",
       "505dc25226dd67bb1a08a85c1627405b2d3668f15845fdb2465876f4cfe13dc7",
       "510a08ea5b75163295363a920e089f24a58f47a1d5b544a9570697e8b4067281",
+      "522ced6df564b658657c00db19e999937626f9a4b64117b580922ee6a215a629",
       "550799e0c5a9f80fddf294862fb8c3ec64c9e3abe703c3d31facc607905e4a7f",
       "557b6daf1f97abd69aa045b6c037570d9d02edca2d0936d78168feb31c40e659",
+      "557c50d7ebff3b3c16e66b12a59fc0519bd4cde64bd208996f04e16739b02c1c",
       "56989968521e52eb693ab1399cc11a9b0c31185477eae997a3fa7ab7abb2ef5b",
       "56baabfad515ab3298159374ff72b09df039b9e70bdbc6049c1615f032fad835",
       "56db25f4939e9761840f01cb04cae17af1c1de4adca6cde28f69d84875792844",
@@ -4960,10 +5091,12 @@
       "6345c84a298efed38d4502d6c5819ff9bfa1a11dd822f9a74fba4aa87526e749",
       "63aaab4507728e14adf527d00d2fcd1eb56a0175f76c1ccde67e9197e690a4cc",
       "63ef3003091e116b7277ad5d24ef3d35a3f0e8b9b76315d457eb4cb9e0f1f869",
+      "663482b48db386704f9679a7e72183abb2e947104397bdbe11abafacb6976d5f",
       "679681d5df39303c81a9f1cbe5915883256798dab89dafc2c55ec7f73f4948ab",
       "68410dddef702476a3999271e3e44c7887a47d018e6de8f07c3dabf7b04d7999",
       "68929eb0cbf2fea9864cf7d25ef944315d665fcda63e437ec1d16a41ae1fd462",
       "697e783d0f133af09227e3b14f5df2ca4a88ac1ce86600fe7cecef1ca33146f1",
+      "6a2cf5b060d237d2784284ee815f931f442022ee375f76ed99c144294c1be6c5",
       "6a40338871035ce3d1d9fa36abbcfa0c3183c17e76316f4b5692859bb7a7365f",
       "6ab175f577f7ff35c5c9411970c2b4b677692af100386ca0daeea533706fcb01",
       "6acd053b5f3d90b0cd148f06af26b2c11004ae06df4507595a861a61d3cc3540",
@@ -4972,6 +5105,7 @@
       "6cb80321a6854aa6cfd981d50439836284e4a9de3a5881f5a45e7762fc5b943a",
       "6d7f8743545323e880db5307d619d2c64520f2f7b302fd73cd2a3b6b316d9a4b",
       "6de02ef70eb7a4d3b323f227af3f570af9fc8f185513da92ca8c9266bc3dd6a6",
+      "6e869add64099e39468191f772f38233ef643064d34f1f725077de706dd737da",
       "6ed0196750078125fc9602ce44d6bcabde0f1b0a1d8e5aaf4c27af4df7ddeea2",
       "6edb75d9fffa23d38b3d26f48285f846844b51fe31d542a2579e7eb9a6993087",
       "6f06feaecbe855ec06e3cf808078c7cb2ba3489359909a10cf7e0db3abb0c058",
@@ -4985,6 +5119,7 @@
       "72f7cea95573b55d9c32f0e8e251a02fd37465f086d2a6111134d0e75c162e08",
       "736966fde287471a895f8f815452f630f4df05791d6c72100db8dc449fc27f91",
       "7483170cc09aca0b7f1f52eb9372cd64a997921bad1a15ccdc7c131585ca8c97",
+      "749419823b47467750d2dc26e17534d6428ba952bcc0b6cf6b9922947b2b3229",
       "75144605e0f6692a4c8a523f555238777b0a8d68f6e21ba81f40ac3c3964a90a",
       "752eb8c22f5042c052e354b59e9a930c9cac74d2d4113e1be34061b87d528404",
       "76de0b0956608cdcea62f06e4121e259e4eea8be2b2dd957c2530a4799dabfd4",
@@ -4992,6 +5127,7 @@
       "7837d4eef924a3191a7e6b59376fe1a951fbb68e51e7c5b15fb9b7fc771181a4",
       "78b658615adf2d78ec5915a9a86a18704ffd5a65eada7b266680a320fd9f884c",
       "78c8accb79983c516fc3564530a80d6ecf7cd0460d79d717c892db3b1bc30e1f",
+      "79100abe361d1c26877b5acc9606243050f3795f663a1531ed3e10b049051b40",
       "791b700e3fb33bccdd6e29f6373acca8d8d0abd474655b0e7e6ca90aed990a8a",
       "793387b67644d43cbddcd6e08af4e047dca745e123ad2225531f235c005db3e1",
       "7a0fe0562ff0c1efc00979ee1cf9556ffe619b6511a204357fac056cfa691941",
@@ -5006,6 +5142,7 @@
       "7d87d2da71577804d885e8a3dc4ecb4edb5ed64f385c3be0abd297634801bd86",
       "7e407850e26d9f0d2ce9ee0122b4c732decbd28ce6823a89dad4718f39f17240",
       "7f7760394049162e0ea748db7ec997ab14c00a9396f2f3ac146ca27b194af78e",
+      "7f9a60b0d77f9d2366c64e15904dfaef1eaed41608d53156d1d5ae0568c76abd",
       "7fc829d346c41582fbc82862ed8cc1e5af13b430dfb0f8470e5ccf8b3f99bf43",
       "7fe71ede9fe1ad32bbdc434ba54537030ff83efdc1a7f3700993442b989eb144",
       "7fee2c2b0726a9a50cb5f4c54232715807c71272fba033c6d42487d8b07022bf",
@@ -5064,6 +5201,7 @@
       "9b4a457937ec3ddd0e45ac1c7df3199174e0e2040702993a9f0aee3c24666ed0",
       "9bdcc54e3053bcae2cd3b13798a6793b80f56476d43f2d70703730aa09e85e5c",
       "9c68ae0c9a984f15e128a14210c4c9384c73d10a9a4a68d34a9ac0a8b9af14bc",
+      "9c8c269f239ed8cc9db4e08ed8065fe55ff2de3034b6465f56c8de43282b5b90",
       "9cd5d7a9da95322a67a8e1870e22dadb2619ec5ce060557009b2d323a99b81fd",
       "9dcf6ea461d6804bc39e069635db92c827435674e1d3d5fbeb2869dd7a29fbbb",
       "9dd288de37c94cfbe7d231fb7b4dd14c96658ce88eb863b606b0d3b3248470c5",
@@ -5085,6 +5223,7 @@
       "a561051c6e7109d8edbd97aa1dd5d89a7276e1c84a73e223a97d404e8daeaa27",
       "a5aa84bf4163e491c95826e9662f73c769ffe5528efe03eda7cdbb967efeb9b8",
       "a5e18b9db6e963ec9fbcb3580fea15b2ad7c6d8fea66bd3d0b20987f94f07b7e",
+      "a65decee33f8953592e62a245182039fb69285787ec0c7f82c041600cd1f8b5f",
       "a66bb99bfa04a55f7daaee771c5064a624b0ff9af61461578794d92b4227579a",
       "a6a24b3035ef8f258568c98c72f8987d65f063046fcacf44248d7da4bb68575c",
       "a6b115b81c0c57b75e10f4827bb8e3ba15fd91ea2024357cccf63501e7ed4834",
@@ -5107,6 +5246,7 @@
       "aea6bc54b48e80ec2baa818b1f7d346c823b5b26293efbec2dc382a85722eb97",
       "aeb99df4089c5fe5b08f1b6f5696aefc3e6bc81d6586085a487218ccdcc5ed59",
       "b0323fb19348b50fed4d20b743c86bb575b580a8f10d66761cdc75fd2c3bf8e9",
+      "b062f6d0a026ed28781412b9511c666cfee075b2f6117289d5b9595deccb2aeb",
       "b08fc79fc42b575a5c2a1d73d281e0eb5b3e80c68e1c4f5331323737155cf435",
       "b0c359a7bb1ddd81544ff75e46f2dd8af7473215fbd2bb991d9c2c322bd070a5",
       "b1913cdb4710c3f2affb185e82d92cd79ff6c21716c7705b0111c341703c1333",
@@ -5148,9 +5288,12 @@
       "c5975155ec7dd4dcf9d105d36a9e6ab7071ec88faa39c5c7190219866469199c",
       "c5c67bce0793b23c6fad0ec26f23d8062734d37ae650fa958d1e188fb9b36487",
       "c6541466dedc637dd48303e65c66c2dc3ee766f167f25d12843c5ecc98061000",
+      "c720a6c2fe710000be0af018096ba9d62cb569b1f99ca70189a759b3b4ddfca1",
       "c7ed8c8a63ea180347d73089bb45bacb13a717d4bc8518a43c8f042be95a4725",
+      "c8f3e67ac881449a2ee35376eae5a59304c7cb15801fbac68fac8ec76ce749ff",
       "c94bd84259bf77661dfb252751fd7014de4faceafa7c19c6ae10bd71de0a07b3",
       "c9bee2a2eedc2970688ddf3c5bd85d0ff59610a7b5086b6c0c5593945eb5d057",
+      "c9c1cb41836ad8a9393b697d561dc2a7f89126b1c2a30de2c8d8328fc0fc2a61",
       "c9c8bb8f57eee7a40210833e77574873cd28c09898535e1718d90c6b309a5444",
       "ca1fefd4527ec6dec80281e1ed46fed093f0f837fe1c6e5ea46117afa7106c3f",
       "ca2542d57f4890f2ac28d188b90c9d6ac07a69655ed612aa62c713bc8ec9f0a5",
@@ -5158,6 +5301,7 @@
       "cbf6bbbc4184deb18d58fdff7cfc1f4b61b9faf4baf34900314e70b20c29c5e2",
       "cc2beffed5e17933957eadf0f61fa39f198f3e4531786218b89214b4c5ed0240",
       "cd04dac30ea484b9bf855509644b8c885793c482083be90ca86a9fce73070087",
+      "cd38b87ee28192b61d554698cf418df52e011d3dbacddfa82368e3230d58df8c",
       "cd3c43a38f1e06fc498be1cd31dc61712932b1daa09c80e65f7c7d633981cba0",
       "cd85b7400d2920bf78a25b8d51a1e754099386f4427fe63891b85c8c8567a881",
       "cdc21ac12584a951394c123fd16a00de93e431d353e377a91e34ab0b5c1d96d0",
@@ -5173,6 +5317,7 @@
       "d18c5e356da3d1eb97f6b3c0f0ece25849b798e400a877c6058d1498e49a7248",
       "d1a098a72656c9fce9e5fb93a0b20816f7a70e6812f94133afa8cc99dc795c53",
       "d29f79ed2da7255627de4a3d4569a0a8f4354547de0ed372c2095a70c3c18104",
+      "d379a4d05208edafc9b51275622215396e49db34ef03451ebc028ceaff94b1e3",
       "d3fa75a229bafcd5d43c7a5b4f4e25fd77aa40d7be9a1eb11fa6ccbca6cc0b62",
       "d4da45c65097d71abbac1bc8b6248d3b8594a2fd08fcc50feda14e8b8f12bd94",
       "d638555afb1d9f356001174161fc1c772390c29a9355497beec80cee1dd8ab8f",
@@ -5215,6 +5360,7 @@
       "ead9add91eb728a1f7753c9fe8e5cae2bf9234acac8f28f6eb1916ec660cc6c4",
       "eb3b4120fbb76d5e9f3c8ff4b6a417b42b7ef428df893ada38427ca4b87d6574",
       "eb57312005052347450538bb899ba814395fa75a55f7c731d61ec78412b56f32",
+      "ebc111f43394a45a2c7d771924ba60e7925a09eca651cc3f61e77883214ddb23",
       "ebce110c91d74f0231376fe19081f17765271589c5d44756254305b9598ef70e",
       "ebe9006b3f04c50884e8421af96d53915fb5f7314e3ead8e728a538b170a9b9e",
       "ec1ed9b4b3d01b0870442cea48c428c5021337e0629011870fcadfc75cdd524b",
@@ -5245,6 +5391,7 @@
       "f7bc128d785a474f9585520a79f55db2bb407f465c92fe7bd2679f5c9edd08ca",
       "f7f5c751cd32a920369cfdc9dbc0e987b45450799a6b0932d033a7e72696cde6",
       "f81934f991542004546ddb96c01de477c42935606d7c8a14a6109a4516738d0e",
+      "f9bed56a0b3c1bc8a7fa2833ee6bb9b9d57315f673a7555bd0930c3d2b0d4d3b",
       "fb174f1d9126872d2ec95931afbc7a82dfa7a576ab3ad3f1b16b6e84e8e3632e",
       "fb61ae6cf6c3ed6b1bf9f5cbfcce82785d02807ffac0c8c2cf7512678c715374",
       "fbc21b9c8071576f79d4bf42818a2bcfb9f72a66049714e5a973a02b92f46765",
@@ -5280,6 +5427,7 @@
       "a multicenter multinational randomized double blind placebo controlled phase 3 maintenance study to evaluate the efficacy and safety of duvakitug in participants with moderately to severely active ulcerative colitis",
       "a multicenter randomized double blind placebo controlled phase i study to evaluate the safety tolerability pharmacokinetics and pharmacodynamics of single and multiple ascending doses of vdj010 for subcutaneous injection in healthy chinese subjects and patients with ulcerative colitis",
       "a multicenter randomized double blind placebo controlled study to evaluate the efficacy and safety of ponesimod in patients with moderately to severely active ulcerative colitis",
+      "a multicenter study to evaluate the efficacy safety tolerability and pharmacokinetics of filgotinib with single arm induction and maintenance in pediatric subjects 8 to 18 years of age with moderately to severely active ulcerative colitis",
       "a multinational multicenter extension study to investigate the long term safety tolerability and efficacy of balinatunfib in adults with crohn s disease or ulcerative colitis",
       "a narrative review of evidence for ketogenic diets and ketone body supplementation in inflammatory bowel disease",
       "a natural history study of the immune regulation of idiopathic inflammatory bowel diseases crohn s disease ulcerative colitis and other inflammatory conditions of the gut",
@@ -5299,6 +5447,7 @@
       "a phase 2 randomized double blind placebo controlled study to confirm efficacy and safety of mh002 and to assess the effect of dose in patients with mild to moderate ulcerative colitis insufficiently controlled with 5 aminosalicylic acid",
       "a phase 2a randomized double blind active controlled parallel group multicenter proof of concept clinical study to evaluate the efficacy and safety of combination therapy with guselkumab and golimumab in participants with moderately to severely active ulcerative colitis",
       "a phase 2a randomized double blind placebo controlled study to evaluate the efficacy and safety of mk 8690 in adult participants with moderately to severely active ulcerative colitis",
+      "a phase 2a single arm open label trial to evaluate the safety tolerability pharmacokinetics and pharmacodynamic effects of mezagitamab tak 079 in participants with moderate to severe active ulcerative colitis uc",
       "a phase 2b multi national multi center randomized double blind placebo controlled dose ranging study followed by a long term extension to evaluate the efficacy and safety of brivekimig in adult participants with moderate to severe ulcerative colitis",
       "a phase 2b multicenter randomized placebo controlled dose ranging study to evaluate the efficacy and safety of jnj 77242113 for the treatment of moderately to severely active ulcerative colitis",
       "a phase 2b randomized double blind active and placebo controlled parallel group multicenter study to evaluate the efficacy and safety of induction and maintenance combination therapy with guselkumab and golimumab in participants with moderately to severely active ulcerative colitis",
@@ -5320,11 +5469,13 @@
       "a phase iii multicenter double blind placebo controlled re randomized study to assess the efficacy and safety with hemay005 tablets in chinese patients with moderately to severely active ulcerative colitis",
       "a phase iii multicenter double blind placebo controlled study to assess the efficacy and safety of induction therapy with ro7790121 in patients with moderately to severely active ulcerative colitis",
       "a phase iii multicenter double blind placebo controlled study to assess the efficacy and safety of subcutaneous induction therapy with afimkibart in patients with moderately to severely active ulcerative colitis",
+      "a phase iii multicenter double blind placebo controlled treat through study to assess the efficacy and safety of induction and maintenance therapy with ro7790121 in patients with moderately to severely active ulcerative colitis",
       "a phase iii randomized double blind multi center treat through study to evaluate the pharmacokinetics safety and efficacy of induction and maintenance therapy with afimkibart ro7790121 in children aged 2 17 years with moderately to severely active ulcerative colitis",
       "a prediction model for week 4 non response to 5 asa in moderate ulcerative colitis a multicenter prospective study",
       "a propensity score weighted comparison of intravenous and subcutaneous infliximab as maintenance treatment in patients with inflammatory bowel disease the cisi study",
       "a randomized and placebo controlled phase ii trial targeting dominant negative missense mutant p53 by atorvastatin for reducing the risk of longstanding ulcerative colitis associated cancer",
       "a randomized controlled trial of alternate day versus daily iron therapy in ulcerative colitis in remission",
+      "a randomized double blind placebo controlled multicenter phase i iia clinical study to evaluate the safety tolerability pharmacokinetics and preliminary efficacy of ba2201 injection administered subcutaneously in healthy participants and patients with moderately to severely active ulcerative colitis",
       "a randomized double blind placebo controlled multicenter seamless phase 2a b study to assess the efficacy safety and tolerability of ddy391 in participants with moderately to severely active ulcerative colitis",
       "a randomized multicenter double blind placebo controlled development program to evaluate the efficacy and safety of ly4268989 morf 057 for the treatment of adults with moderately to severely active ulcerative colitis emerald 3",
       "a santonin derivative qx 6 alleviates ulcerative colitis by suppressing macrophage oxidative stress and inflammatory responses via modulation of ferroptosis related signaling",
@@ -5368,8 +5519,10 @@
       "biochemical and serological changes including thyroid function and helicobacter pylori in inflammatory bowel disease patients treated with upadacitinib a retrospective observational study",
       "bioengineered smart copolymer based rectal delivery of a jak inhibitor restores mucosal and microbial homeostasis in ulcerative colitis",
       "biointerface mineralization generates ultraresistant plant derived exosome like nanovesicles as oral biotherapeutics for ulcerative colitis",
+      "biological recovery during remission in ulcerative colitis a multidomain framework for relapse susceptibility",
       "biomarkers associated with cell invasion induced death in ulcerative colitis identified based on transcriptome data and experimental validation",
       "biopsychosocial predictors of gastrointestinal symptom persistence in irritable bowel syndrome and ulcerative colitis longitudinal findings from the soma gut rct",
+      "boom ibd clinical trial feasibility ide",
       "bowel preparation for colonoscopy among individuals with ibd a randomized controlled trial",
       "bromelain supplementation in ulcerative colitis with and without primary sclerosing cholangitis management a randomized placebo controlled clinical trial",
       "bsg bspghan 2026 ibd transition guideline",
@@ -5409,6 +5562,7 @@
       "concomitant cmv colitis in patients with moderate to severe ulcerative colitis admitted to a tertiary hospital in iran a retrospective study of frequency risk factors and subsequent clinical outcome",
       "cp101 for the treatment of ulcerative colitis",
       "cross cohort evaluation of eight candidate genes associated with ferroptosis and mucosal inflammation in ulcerative colitis",
+      "cross kingdom mir166 delivery via pulsatilla chinensis derived nanovesicles alleviates ulcerative colitis by a dual pathway regulation of macrophage inflammation",
       "curcumin promotes intestinal barrier repair in mice with ulcerative colitis by regulating gut microbiota and tryptophan metabolism",
       "current and future immune targets in treating inflammatory bowel disease",
       "cyclosporine to biologic bridging in biologic exposed acute severe ulcerative colitis a single center retrospective cohort study",
@@ -5417,6 +5571,7 @@
       "design and synthesis of novel non atp competitive mkk3 modulators as suppressors of tnf α production for the treatment of ulcerative colitis",
       "development and external validation of a machine learning model for pre endoscopic prediction of montreal disease extent e1 e2 e3 in ulcerative colitis",
       "development and external validation of a montreal disease extent prediction model for ulcerative colitis incorporating traditional chinese medicine features",
+      "development and validation of a foundation model based system for neoplasia detection in ulcerative colitis patients a multicenter study",
       "development of an aqueous dispersion coated colon targeted tablet system for sophora alopecuroides l against ulcerative colitis from pharmacological validation to translational formulation engineering",
       "development of inflammatory pouch disorders is correlated with inflammatory mesenteric macrophages producing high levels of calprotectin potential for a prognostic biomarker",
       "development of novel fecal microbial biomarkers for inflammatory bowel disease",
@@ -5431,6 +5586,7 @@
       "does epstein barr virus contribute to the causation of inflammatory bowel disease",
       "dose escalation of il 23 inhibitors in inflammatory bowel disease a systematic review of efficacy and safety",
       "drug retention for advanced therapies for patients with ulcerative colitis and crohn s disease a retrospective single center cohort study",
+      "drug retention in vedolizumab treated patients with active uc after the addition of adjunct curqd a retrospective cohort study",
       "dual functional metal phenolic nanocoated engineered bifidobacterium for targeted delivery and ros scavenging delivery against ulcerative colitis",
       "dual responsive inulin prodrug nanospheres enable spatially programmed delivery for ulcerative colitis",
       "dual targeting engineered probiotic mesalazine conjugates for sustained ros responsive integrated therapy of ulcerative colitis",
@@ -5447,12 +5603,16 @@
       "effects of a fermented food supplemented on patients with ulcerative colitis",
       "effects of physical activity and physical fitness on inflammation clinical outcomes and quality of life in pediatric inflammatory bowel disease",
       "effects of polysaccharide rich extracts from auricularia auricula and selenium enriched auricularia auricula on ulcerative colitis mice induced by dss",
+      "efficaci efficacy of intravenous infliximab versus vedolizumab after failure of subcutaneous anti tnf in patients with ulcerative colitis a double blinded randomized clinical trial",
       "efficacy and safety of janus kinase inhibitors in older versus younger patients with ulcerative colitis a systematic review and meta analysis",
       "efficacy and safety of subcutaneous guselkumab induction and maintenance therapy through 1 year in moderately to severely active ulcerative colitis phase 3 astro study results",
+      "efficacy of microbiome manipulation strategies fecal microbial transplant or anti inflammatory diet or both with advanced therapies biologics and small molecules to break the therapeutic ceiling in active ulcerative colitis boost uc a multicenter double blind factorial randomized controlled trial",
+      "efficacy of microbiome manipulation strategies fecal microbial transplantation or anti inflammatory diet or both in combination with 5 aminosalicylic acid for induction and maintenance of remission in patients with mild to moderate treatment naive active ulcerative colitis a multicentre double blind factorial randomized controlled trial alter uc",
       "elective appendectomy for pediatric ulcerative colitis from epidemiologic curiosity to a potential therapeutic strategy",
       "elemental diet as an adjunctive therapy for inflammatory bowel disease flares the edict trial",
       "endocytoscopy reflects mucosal cytokine profiles and identifies molecular remission in ulcerative colitis",
       "engineering of azo crosslinked alginate hydrogels for targeted oral local biologic delivery",
+      "enoxaparin thromboprophylaxis and early bleeding in hospitalized children with ulcerative colitis a risk set propensity score matched cohort study",
       "enteric neurons and glial cells are partially protected in p2x7 receptor deficient mice with ulcerative colitis",
       "environmentally friendly lc ms ms method for the determination of etrasimod in human plasma via advanced phospholipid matrix removal",
       "epidemiology of inflammatory bowel disease in slovenia an update from ur care registry",
@@ -5492,11 +5652,15 @@
       "genetics informed transcriptomics links mapkapk2 to a recurrent mucosal integrity to remodeling continuum in ulcerative colitis",
       "glabridin from gegen qinlian decoction alleviates ulcerative colitis by targeting pad4 to inhibit protein citrullination and b cell activation",
       "global ibd visualization of epidemiology studies gives in the 21st century gives 21",
+      "global observational safety database study of allogeneic umbilical cord derived allograft procedures",
       "goblet cell heterogeneity and plasticity in ulcerative colitis implications for mucus barrier reconstitution",
       "gpr91 activates src hif 1α signaling to promote glycolytic metabolism of macrophages in mice with ulcerative colitis",
       "granulocyte and monocyte adsorptive apheresis maintenance therapy as a potential treatment option for patients with ulcerative colitis and concomitant gastric cancer a report of two cases",
       "green synthesized nanomaterials for ulcerative colitis therapeutic mechanisms drug delivery opportunities and translational perspectives",
+      "group based virtual psychotherapy intervention for anxiety and depression in patients with inflammatory bowel disease",
       "guidelines ulcerative colitis surgery status november 2025",
+      "guselkumab a real life non interventional persistence and effectiveness study in patients with crohn s disease or ulcerative colitis",
+      "guselkumab assessment in moderate to severe inflammatory bowel disease ibd observational study in a real life italian setting",
       "guselkumab real world effectiveness among bio naïve patients with moderate to severe ulcerative colitis in china a multicenter non interventional prospective study",
       "gut environmental factors associated with clinical outcomes after fecal microbiota transplantation in patients with ulcerative colitis",
       "gut microbiota and ulcerative colitis a transcriptomic and mendelian randomization study",
@@ -5512,6 +5676,7 @@
       "high rates of flares after anti tumor necrosis factor withdrawal in pediatric inflammatory bowel disease a multi center study",
       "high sensitivity of anti integrin αvβ6 immunoglobulin g serology in differentiating ulcerative colitis from acute diarrhoeal disease",
       "hla dqa1 05 and hla dqa1 05 hla dqb1 02 co carriage in relation to anti tnf antibody concentrations and response in iraqi patients with inflammatory bowel disease",
+      "how to choose among interleukin 23 inhibitors for inflammatory bowel disease",
       "identification and characterization of ion channel related signatures in ulcerative colitis an integrated multi omics and machine learning analysis",
       "identification of candidate targets and immune characteristics of salvianolic acid e against ulcerative colitis via integrative transcriptomic analysis and machine learning",
       "identification of hub genes involved in the pathogenesis of ulcerative colitis a multi omics study integrating machine learning mendelian randomization and mediation analysis",
@@ -5534,6 +5699,7 @@
       "infectious complications of advanced therapies in crohn s disease and ulcerative colitis risk assessment and mitigation strategies",
       "infliximab for refractory diffuse sclerosing osteomyelitis of the mandible associated with ulcerative colitis a case report",
       "infliximab versus vedolizumab after failure of a first anti tnf agent for moderate to severe ulcerative colitis efficaci a multicentre double blind randomised controlled trial",
+      "insight ibd pragmatic study investigation of mirikizumab in real world settings for mirikizumab",
       "integrated genetic and single cell analyses characterize genetic correlations and cellular contexts in ulcerative colitis and three psychiatric disorders",
       "integrated multi omics analysis reveals that zuojin wan ameliorates ulcerative colitis by regulating pla2g2a associated inflammatory lipid metabolism and promoting mucosal repair",
       "integrated profiling of the extracellular redox metabolome is characterized by compensated oxidative stress in ulcerative colitis",
@@ -5544,6 +5710,7 @@
       "interleukin networks in ulcerative colitis pathogenic mechanisms context dependent functions and therapeutic opportunities",
       "international consensus statement on the design of fecal microbiota transplantation trials in pouchitis",
       "intestinal diseases in men and women etiology diagnosis and therapeutic approaches",
+      "intestinal heterogeneity in two children with tnfrsf13b associated pediatric enteropathy a case report",
       "intestinal obstruction due to rectal neoplasia in a patient with ulcerative colitis undergoing surgery with total mesorectal excision case report and literature review",
       "intestinal ultrasound assessment in pediatric ulcerative colitis bowel wall thickness and submucosal index as markers of disease activity",
       "intestinal ultrasound in inflammatory bowel disease from point of care assessment to standardized treat to target monitoring",
@@ -5596,6 +5763,8 @@
       "natural fungal fermentation broth of scleroderma bovista ameliorates ulcerative colitis by suppressing the nf κb pathway and gut microbial dysbiosis",
       "neutrophil percentage to albumin ratio and fecal calprotectin for distinguishing established inflammatory bowel disease from healthy controls",
       "neutrophils and nets in inflammatory bowel disease dual roles in pathogenesis and resolution",
+      "new and emerging targeted therapies for ulcerative colitis evidence and clinical positioning",
+      "new onset heart failure following tumor necrosis factor alpha antagonist in a patient with acute severe ulcerative colitis a case report",
       "nitidine chloride alleviates dss induced ulcerative colitis in mice by modulating inflammation intestinal barrier crosstalk and gut microbiota metabolite interactions",
       "non invasive monitoring in inflammatory bowel disease",
       "noninvasive interpretable machine learning model and nomogram for early identification of intestinal stricture in ulcerative colitis model development and validation study",
@@ -5651,6 +5820,7 @@
       "real world comparative effectiveness and persistence of ustekinumab versus vedolizumab across cohort mean age in crohn s disease a systematic review and meta analysis with meta regression",
       "real world comparison of second line infliximab and jak inhibitors for ulcerative colitis after first line vedolizumab a comparative multicenter study",
       "real world effectiveness and safety of budesonide multimatrix in active ulcerative colitis factors associated with 8 week clinical remission",
+      "real world efficacy and safety of etrasimod in ulcerative colitis data from the population based registry credit",
       "real world international non interventional study of guselkumab persistence in patients with crohn s disease and ulcerative colitis",
       "real world observation of guselkumab treatment in patients with ulcerative colitis and crohn s disease a study of treatment outcomes in the uk",
       "real world observational study of guselkumab persistence in patients with crohn s disease and ulcerative colitis",
@@ -5686,6 +5856,7 @@
       "slc15a3 regulates ulcerative colitis progression by orchestrating intestinal macrophage infiltration and activation",
       "stage specific iga igg plasma cell patterns in ulcerative colitis rectal mucosa an exploratory pilot study",
       "stem cells and derivatives in inflammatory bowel disease mechanisms sources and therapeutic perspectives",
+      "stop uc de escalation of therapy in patients with ulcerative colitis with histological remission",
       "stopping ppi therapy in inactive ibd study stop it a feasibility study",
       "stride-ii an update on the selecting therapeutic targets in inflammatory bowel disease stride initiative",
       "structural analysis of pogostemon cablin polysaccharide pcpb 1 and its alleviation of dss induced ulcerative colitis by ameliorating bile acid metabolism and regulating macrophage polarization",
@@ -5726,6 +5897,7 @@
       "trained myeloid immunity and neutrophil effector programs in periodontitis and ulcerative colitis a proposed connection",
       "transition to subcutaneous vedolizumab is effective and safe in adults with inflammatory bowel disease who are in clinical remission including those on dose escalated intravenous vedolizumab a prospective cohort study",
       "transperineal ultrasound for early identification of corticosteroid nonresponse in acute severe ulcerative colitis transpire a prospective pilot study",
+      "transposing a microbiome precision medicine framework from ulcerative colitis to immunotherapy toward biomarker guided patient stratification",
       "treatment targets in moderately to severely active ulcerative colitis verdict a phase 4 randomised controlled trial",
       "triocol the study of health related quality of life function and satisfaction in patients with ulcerative colitis choosing continued advanced medical therapy or colectomy after failing previous advanced medical therapies study protocol",
       "two year efficacy and safety of mirikizumab in chinese patients with moderately to severely active ulcerative colitis a subpopulation analysis of lucent 3 open label extension study",
@@ -9665,6 +9837,206 @@
       "reason": "passes_relevance_provenance_and_min_metadata",
       "archivalStatus": "link_only",
       "requiresHumanReview": false
+    },
+    {
+      "sourceId": "SRC-639",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-640",
+      "pubmedId": "43243991",
+      "decision": "accepted",
+      "reason": "passes_relevance_provenance_and_min_metadata",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": false
+    },
+    {
+      "sourceId": "SRC-641",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-642",
+      "pubmedId": "43249110",
+      "decision": "accepted",
+      "reason": "passes_relevance_provenance_and_min_metadata",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": false
+    },
+    {
+      "sourceId": "SRC-643",
+      "pubmedId": "43245192",
+      "decision": "accepted",
+      "reason": "passes_relevance_provenance_and_min_metadata",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": false
+    },
+    {
+      "sourceId": "SRC-644",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-645",
+      "pubmedId": "43244884",
+      "decision": "accepted",
+      "reason": "passes_relevance_provenance_and_min_metadata",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": false
+    },
+    {
+      "sourceId": "SRC-646",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-647",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-648",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-649",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-650",
+      "pubmedId": "43247971",
+      "decision": "accepted",
+      "reason": "passes_relevance_provenance_and_min_metadata",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": false
+    },
+    {
+      "sourceId": "SRC-651",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-652",
+      "pubmedId": "43247624",
+      "decision": "accepted",
+      "reason": "passes_relevance_provenance_and_min_metadata",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": false
+    },
+    {
+      "sourceId": "SRC-653",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-654",
+      "pubmedId": "43246854",
+      "decision": "accepted",
+      "reason": "passes_relevance_provenance_and_min_metadata",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": false
+    },
+    {
+      "sourceId": "SRC-655",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-656",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-657",
+      "pubmedId": "43245766",
+      "decision": "accepted",
+      "reason": "passes_relevance_provenance_and_min_metadata",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": false
+    },
+    {
+      "sourceId": "SRC-658",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-659",
+      "pubmedId": "43246154",
+      "decision": "accepted",
+      "reason": "passes_relevance_provenance_and_min_metadata",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": false
+    },
+    {
+      "sourceId": "SRC-660",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-661",
+      "pubmedId": "43245684",
+      "decision": "accepted",
+      "reason": "passes_relevance_provenance_and_min_metadata;ibd_general_label_retained_not_upgraded_to_uc",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-662",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
+    },
+    {
+      "sourceId": "SRC-663",
+      "pubmedId": "",
+      "decision": "accepted",
+      "reason": "trial_registry_record:no_claims_extracted_not_treatment_effect_evidence",
+      "archivalStatus": "link_only",
+      "requiresHumanReview": true
     }
   ],
   "rejectedRecords": [
@@ -16135,6 +16507,102 @@
     {
       "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
       "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=crohns_only;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "not_relevant:no_priority_topic_keyword_match"
     }
   ],
   "deferredRecords": [
@@ -20881,6 +21349,58 @@
     {
       "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=acute severe ulcerative colitis,jak inhibitor",
       "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "no_usable_abstract:paywalled_or_abstract_not_public"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=biologic",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=biologic",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=colectomy",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=tofacitinib",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=pregnancy",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=biologic",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=faecal calprotectin",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=pregnancy",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=hospitaliz",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=biologic",
+      "reason": "missing_required_metadata:need_title+id+venue"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=acute severe ulcerative colitis,jak inhibitor",
+      "reason": "missing_required_metadata:need_title+id+venue"
     }
   ],
   "failedItems": [
@@ -20903,12 +21423,12 @@
     "europepmc_search": 1
   },
   "counters": {
-    "elapsedResearchSeconds": 51.5,
+    "elapsedResearchSeconds": 48.6,
     "queriesConsumed": 16,
-    "recordsScreened": 127,
-    "sourcesAccepted": 0,
+    "recordsScreened": 155,
+    "sourcesAccepted": 25,
     "pdfsDownloaded": 0,
-    "claimsExtracted": 0
+    "claimsExtracted": 20
   },
   "limits": {
     "maxRuntimeSeconds": 600,
@@ -20923,12 +21443,12 @@
   },
   "stopReason": "all_providers_attempted",
   "nextRecommendedOperation": {
-    "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-638/CLM-650 onward.",
+    "description": "Next run: search every configured provider (Europe PMC, PubMed, ClinicalTrials.gov, AGA, ACG, ECCO, NICE, BSG) for evidence published or updated since that provider's last successful cutoff (state/provider-state.json). Skip every identifier in processedSourceIdentifiers. Allocate new ids from SRC-664/CLM-671 onward.",
     "topicId": "T-UCX-03",
     "searchId": null,
     "cursor": 0,
-    "firstNewSourceId": "SRC-638",
-    "firstNewClaimId": "CLM-650",
+    "firstNewSourceId": "SRC-664",
+    "firstNewClaimId": "CLM-671",
     "doNot": [
       "approve any source or claim",
       "download a PDF whose redistribution licence is not established",
@@ -20939,9 +21459,9 @@
   },
   "schemaMigratedFrom": "uc-evidence-expansion-1.0.0",
   "promptVersion": "uc-daily-evidence-discovery-v1.0.0",
-  "workflowRunUrl": "https://github.com/janakiramvit/uc-agent/actions/runs/52154406105",
+  "workflowRunUrl": "https://github.com/janakiramvit/uc-agent/actions/runs/52410343177",
   "triggeringCommit": "2cfcfca6267f6bb5f612e632f162dac4c1479ebe",
-  "sourceDataCutoff": "2026-12-25",
+  "sourceDataCutoff": "2026-12-26",
   "duplicateRecords": [
     {
       "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
@@ -42694,13 +43214,385 @@
     {
       "identifier": "topic=T-DAILY;applicability=unknown;kw=",
       "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_trial_id:NCT07185009"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.jep.2026.122830"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "duplicate_doi:10.1080/17474124.2026.2782723"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_trial_id:NCT07991165"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.jtumed.2026.11.008"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1002/imt2.70209"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "duplicate_trial_id:NCT06581328"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "duplicate_trial_id:NCT04844606"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_trial_id:NCT07184996"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1080/20565623.2026.2779862"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_trial_id:NCT07846683"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1002/jpr3.70317"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1080/17474124.2026.2779292"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.pnpbp.2026.112060"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.ijbiomac.2026.155708"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.mucimm.2026.100445"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.humimm.2026.112150"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.celrep.2026.118513"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "duplicate_doi:10.1001/jamapediatrics.2026.5966"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1097/lvt.0000000000001066"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1002/jpn3.70729"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1007/s10565-026-10279-9"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.3389/fpubh.2026.1997316"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.24875/ciru.25000377"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.phymed.2026.159022"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "duplicate_doi:10.1093/cei/uxag084"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1093/mrcr/rxag133"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1093/ibd/izag274"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1186/s13568-026-02120-7"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.3760/cma.j.cn441530-20260525-00209"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.lfs.2026.124868"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1021/acsami.6c18503"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.2196/93474"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "duplicate_doi:10.1093/ibd/izag280"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1093/ibd/izag283"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1007/s40261-026-01628-x"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1002/iid3.70582"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.3389/fimmu.2026.1884675"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.ijpharm.2026.127840"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1093/ibd/izag270"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ibd_general;kw=",
+      "reason": "duplicate_doi:10.3390/reports9040404"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.jep.2026.122853"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=unknown;kw=",
+      "reason": "duplicate_previously_rejected"
+    },
+    {
+      "identifier": "topic=T-DAILY;applicability=ulcerative_colitis;kw=",
+      "reason": "duplicate_doi:10.1016/j.phymed.2026.159101"
     }
   ],
   "limitConsumption": {
     "queries": "16/40",
-    "screened": "127/200",
-    "accepted": "0/40",
-    "claims": "0/100"
+    "screened": "155/200",
+    "accepted": "25/40",
+    "claims": "20/100"
   },
   "accessAndLicensingStatus": "all sources link_only; no redistribution licence established; 0 files archived; no PDFs downloaded",
   "completedTopics": [
@@ -42719,8 +43611,8 @@
       "topicId": "T-UCX-03",
       "searchId": null,
       "cursor": 0,
-      "firstNewSourceId": "SRC-637",
-      "firstNewClaimId": "CLM-649"
+      "firstNewSourceId": "SRC-638",
+      "firstNewClaimId": "CLM-650"
     },
     "resolution": "checkpoint is authoritative; prompt hints ignored"
   }
