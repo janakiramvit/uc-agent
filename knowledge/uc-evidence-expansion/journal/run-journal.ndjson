@@ -1005,3 +1005,16 @@
 {"ts": "2026-12-28T23:42:02Z", "runId": "uc-exp-558c4c16d011", "event": "research_done", "detail": "providers=8 queries=16 screened=155 accepted=25 claims=20 alerts=7"}
 {"ts": "2026-12-28T23:42:02Z", "runId": "uc-exp-558c4c16d011", "event": "checkpoint_saved", "detail": "status=completed; accepted=25; claims=20; screened=155"}
 {"ts": "2026-12-28T23:42:02Z", "runId": "uc-exp-558c4c16d011", "event": "artifact_written", "detail": "redacted artifact built under the main checkout"}
+{"ts": "2026-12-29T21:05:28Z", "runId": "uc-exp-eb9d480d8fc4", "event": "run_started", "detail": "runner 1.0.0 / uc-daily-evidence-discovery-v1.0.0; state-root=uc-state; dry_run=False no_network=False"}
+{"ts": "2026-12-29T21:05:28Z", "runId": "uc-exp-eb9d480d8fc4", "event": "prompt_vs_checkpoint", "detail": "checkpoint is authoritative; prompt resume hints ignored"}
+{"ts": "2026-12-29T21:05:33Z", "runId": "uc-exp-eb9d480d8fc4", "event": "provider_searched", "detail": "aga: hits=0 returned=0 canary=11"}
+{"ts": "2026-12-29T21:05:38Z", "runId": "uc-exp-eb9d480d8fc4", "event": "provider_searched", "detail": "acg: hits=0 returned=0 canary=7"}
+{"ts": "2026-12-29T21:05:43Z", "runId": "uc-exp-eb9d480d8fc4", "event": "provider_searched", "detail": "ecco: hits=0 returned=0 canary=8"}
+{"ts": "2026-12-29T21:05:49Z", "runId": "uc-exp-eb9d480d8fc4", "event": "provider_searched", "detail": "nice: hits=0 returned=0 canary=2"}
+{"ts": "2026-12-29T21:05:57Z", "runId": "uc-exp-eb9d480d8fc4", "event": "provider_searched", "detail": "bsg: hits=0 returned=0 canary=7"}
+{"ts": "2026-12-29T21:06:11Z", "runId": "uc-exp-eb9d480d8fc4", "event": "provider_searched", "detail": "europepmc: hits=176 returned=176 canary=14750"}
+{"ts": "2026-12-29T21:06:19Z", "runId": "uc-exp-eb9d480d8fc4", "event": "provider_searched", "detail": "pubmed: hits=25 returned=25 canary=4537"}
+{"ts": "2026-12-29T21:06:22Z", "runId": "uc-exp-eb9d480d8fc4", "event": "provider_searched", "detail": "clinicaltrials: hits=26 returned=26 canary=558"}
+{"ts": "2026-12-29T21:06:22Z", "runId": "uc-exp-eb9d480d8fc4", "event": "research_done", "detail": "providers=8 queries=16 screened=202 accepted=3 claims=0 alerts=7"}
+{"ts": "2026-12-29T21:06:23Z", "runId": "uc-exp-eb9d480d8fc4", "event": "checkpoint_saved", "detail": "status=partial; accepted=3; claims=0; screened=202"}
+{"ts": "2026-12-29T21:06:23Z", "runId": "uc-exp-eb9d480d8fc4", "event": "artifact_written", "detail": "redacted artifact built under the main checkout"}

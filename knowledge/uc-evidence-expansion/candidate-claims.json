@@ -1,8 +1,8 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-558c4c16d011",
-  "generatedAt": "2026-12-28T23:42:02Z",
-  "claimsExtractedThisRun": 20,
+  "runId": "uc-exp-eb9d480d8fc4",
+  "generatedAt": "2026-12-29T21:06:22Z",
+  "claimsExtractedThisRun": 0,
   "extractionRules": [
     "Every claim is a verbatim-supported statement from a retrieved structured abstract.",
     "No inference beyond the source; associations not converted to causation; populations not broadened.",
