@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-eb9d480d8fc4",
-  "generatedAt": "2026-12-29T21:06:22Z",
+  "runId": "uc-exp-77b6f1d1a332",
+  "generatedAt": "2026-12-31T20:49:26Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -11386,6 +11386,160 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-29",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-670",
+      "title": "The Burden and Clinical Impact of Metabolic Dysfunction-Associated Steatotic Liver Disease in Inflammatory Bowel Disease: A Propensity Score-Matched Electronic Health Record-Based Cohort Study",
+      "canonicalUrl": "https://doi.org/10.1002/jgh3.70516",
+      "doi": "10.1002/jgh3.70516",
+      "pubmedId": "43260513",
+      "statedLicence": "cc by",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-31",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-671",
+      "title": "Targeted colonic delivery and multi-dimensional prophylactic intervention of ulcerative colitis with carrier-free Phellodendri Chinensis Cortex nanoparticles",
+      "canonicalUrl": "https://doi.org/10.1016/j.mtbio.2026.103952",
+      "doi": "10.1016/j.mtbio.2026.103952",
+      "pubmedId": "43260817",
+      "statedLicence": "cc by-nc-nd",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-31",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-672",
+      "title": "Anorectal abscess drainage in inflammatory bowel disease and selected immunocompromising conditions",
+      "canonicalUrl": "https://doi.org/10.3389/fsurg.2026.1907937",
+      "doi": "10.3389/fsurg.2026.1907937",
+      "pubmedId": "43261082",
+      "statedLicence": "cc by",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-31",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-673",
+      "title": "The global burden of ulcerative colitis from 1990 to 2023: a systematic analysis based on the Global Burden of Disease Study 2023",
+      "canonicalUrl": "https://doi.org/10.7189/jogh.16.04399",
+      "doi": "10.7189/jogh.16.04399",
+      "pubmedId": "43261807",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-31",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-674",
+      "title": "Lianyang Decoction Alleviates DSS-Induced Ulcerative Colitis and Restores Intestinal Barrier Integrity",
+      "canonicalUrl": "https://doi.org/10.1002/bmc.70694",
+      "doi": "10.1002/bmc.70694",
+      "pubmedId": "43254932",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-31",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-675",
+      "title": "High-resolution metagenomic profiling identifies microbial determinants of inflammatory bowel disease heterogeneity",
+      "canonicalUrl": "https://doi.org/10.1016/j.chom.2026.12.008",
+      "doi": "10.1016/j.chom.2026.12.008",
+      "pubmedId": "43258548",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-31",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-676",
+      "title": "Consensus Document of the Romanian Association for Crohn Disease and Ulcerative Colitis (RCCC) Regarding the Role of Rifaximin-α in the Management of Inflammatory Bowel Disease Associated Chronic Diarrhea due to Intestinal Dysbiosis",
+      "canonicalUrl": "https://doi.org/10.15403/jgld-7647",
+      "doi": "10.15403/jgld-7647",
+      "pubmedId": "43258082",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2026-12-31",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",

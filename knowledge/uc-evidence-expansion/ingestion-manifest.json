@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-eb9d480d8fc4",
-  "generatedAt": "2026-12-29T21:06:22Z",
+  "runId": "uc-exp-77b6f1d1a332",
+  "generatedAt": "2026-12-31T20:49:26Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -3626,6 +3626,55 @@
       "pubmedId": "",
       "doi": "",
       "canonicalUrl": "https://clinicaltrials.gov/study/NCT08016983",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-670",
+      "pubmedId": "43260513",
+      "doi": "10.1002/jgh3.70516",
+      "canonicalUrl": "https://doi.org/10.1002/jgh3.70516",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-671",
+      "pubmedId": "43260817",
+      "doi": "10.1016/j.mtbio.2026.103952",
+      "canonicalUrl": "https://doi.org/10.1016/j.mtbio.2026.103952",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-672",
+      "pubmedId": "43261082",
+      "doi": "10.3389/fsurg.2026.1907937",
+      "canonicalUrl": "https://doi.org/10.3389/fsurg.2026.1907937",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-673",
+      "pubmedId": "43261807",
+      "doi": "10.7189/jogh.16.04399",
+      "canonicalUrl": "https://doi.org/10.7189/jogh.16.04399",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-674",
+      "pubmedId": "43254932",
+      "doi": "10.1002/bmc.70694",
+      "canonicalUrl": "https://doi.org/10.1002/bmc.70694",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-675",
+      "pubmedId": "43258548",
+      "doi": "10.1016/j.chom.2026.12.008",
+      "canonicalUrl": "https://doi.org/10.1016/j.chom.2026.12.008",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-676",
+      "pubmedId": "43258082",
+      "doi": "10.15403/jgld-7647",
+      "canonicalUrl": "https://doi.org/10.15403/jgld-7647",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],
