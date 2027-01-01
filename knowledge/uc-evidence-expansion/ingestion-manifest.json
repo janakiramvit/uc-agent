@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-77b6f1d1a332",
-  "generatedAt": "2026-12-31T20:49:26Z",
+  "runId": "uc-exp-cb1ef1cc923b",
+  "generatedAt": "2027-01-01T21:12:18Z",
   "targetIndex": "NONE - staged package only. Nothing ingested into any production index.",
   "productionPromotion": "blocked_by_design",
   "sourceFiles": [],
@@ -3675,6 +3675,41 @@
       "pubmedId": "43258082",
       "doi": "10.15403/jgld-7647",
       "canonicalUrl": "https://doi.org/10.15403/jgld-7647",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-678",
+      "pubmedId": "43265047",
+      "doi": "10.1016/j.gastha.2026.101143",
+      "canonicalUrl": "https://doi.org/10.1016/j.gastha.2026.101143",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-679",
+      "pubmedId": "43263948",
+      "doi": "10.1002/jpn3.70667",
+      "canonicalUrl": "https://doi.org/10.1002/jpn3.70667",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-680",
+      "pubmedId": "43264608",
+      "doi": "10.3389/fimmu.2026.1921887",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.1921887",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-681",
+      "pubmedId": "43264371",
+      "doi": "10.3389/fphar.2026.1969932",
+      "canonicalUrl": "https://doi.org/10.3389/fphar.2026.1969932",
+      "reason": "licence for local archival/redistribution not established; retained as link_only."
+    },
+    {
+      "sourceId": "SRC-682",
+      "pubmedId": "43262262",
+      "doi": "10.1093/ibd/izag278",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag278",
       "reason": "licence for local archival/redistribution not established; retained as link_only."
     }
   ],

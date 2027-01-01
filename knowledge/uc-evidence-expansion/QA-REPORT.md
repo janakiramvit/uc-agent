@@ -1,6 +1,6 @@
 # UC Evidence-Discovery — QA Report
 
-**Run ID:** `uc-exp-77b6f1d1a332` · **Generated:** 2026-12-31T20:49:27Z
+**Run ID:** `uc-exp-cb1ef1cc923b` · **Generated:** 2027-01-01T21:12:19Z
 
 > Automated QA only. Automated QA does NOT constitute clinical approval.
 
@@ -8,7 +8,7 @@
 
 | # | Check | Result | Detail |
 |---|---|---|---|
-| QA-01 | Every candidate claim references a known source | **PASS** | 441 claims / 524 sources |
+| QA-01 | Every candidate claim references a known source | **PASS** | 443 claims / 529 sources |
 | QA-02 | Every claim has a non-empty exact excerpt and locator | **PASS** | checked |
 | QA-03 | Every claim is marked mechanically extracted / abstract_only | **FAIL** | checked |
 | QA-04 | DOI (when present) is well-formed; every source has an identifier | **FAIL** | checked |

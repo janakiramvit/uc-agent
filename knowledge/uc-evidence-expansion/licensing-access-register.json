@@ -1,7 +1,7 @@
 {
   "schemaVersion": "uc-evidence-expansion-1.0.0",
-  "runId": "uc-exp-77b6f1d1a332",
-  "generatedAt": "2026-12-31T20:49:26Z",
+  "runId": "uc-exp-cb1ef1cc923b",
+  "generatedAt": "2027-01-01T21:12:18Z",
   "policyNotes": [
     "No paywalls, authentication, robots restrictions or rate limits were bypassed.",
     "A publicly reachable PDF was NOT assumed to be licensed for redistribution.",
@@ -11540,6 +11540,116 @@
       "redistributionPermitted": "not_established",
       "archivalStatus": "link_only",
       "acquisitionDate": "2026-12-31",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-678",
+      "title": "Patient Sentiments in a Japanese Ulcerative Colitis Online Community: Corticosteroid Tapering and Advanced Therapies",
+      "canonicalUrl": "https://doi.org/10.1016/j.gastha.2026.101143",
+      "doi": "10.1016/j.gastha.2026.101143",
+      "pubmedId": "43265047",
+      "statedLicence": "cc by",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2027-01-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-679",
+      "title": "Therapeutic drug monitoring in paediatric inflammatory bowel disease: An ESPGHAN position statement",
+      "canonicalUrl": "https://doi.org/10.1002/jpn3.70667",
+      "doi": "10.1002/jpn3.70667",
+      "pubmedId": "43263948",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2027-01-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-680",
+      "title": "MicroRNA-mediated immune cell fate remodeling in inflammatory bowel disease",
+      "canonicalUrl": "https://doi.org/10.3389/fimmu.2026.1921887",
+      "doi": "10.3389/fimmu.2026.1921887",
+      "pubmedId": "43264608",
+      "statedLicence": "cc by",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2027-01-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-681",
+      "title": "Purpurin ameliorates ulcerative colitis: experimental study and network pharmacology analysis",
+      "canonicalUrl": "https://doi.org/10.3389/fphar.2026.1969932",
+      "doi": "10.3389/fphar.2026.1969932",
+      "pubmedId": "43264371",
+      "statedLicence": "cc by",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "permitted_open_licence",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2027-01-01",
+      "retainedArtifacts": [
+        "citation metadata",
+        "DOI/PMID/NCT",
+        "public link",
+        "public abstract text"
+      ],
+      "notStored": [
+        "full text",
+        "publisher PDF"
+      ]
+    },
+    {
+      "sourceId": "SRC-682",
+      "title": "Impact of obesity on the clinical course of pediatric inflammatory bowel disease: a multicenter study on behalf of the SIGENP IBD working group",
+      "canonicalUrl": "https://doi.org/10.1093/ibd/izag278",
+      "doi": "10.1093/ibd/izag278",
+      "pubmedId": "43262262",
+      "statedLicence": "not stated in retrieved metadata",
+      "localArchivalPermitted": "no_not_established",
+      "redistributionPermitted": "not_established",
+      "archivalStatus": "link_only",
+      "acquisitionDate": "2027-01-01",
       "retainedArtifacts": [
         "citation metadata",
         "DOI/PMID/NCT",
